@@ -1,573 +1,802 @@
 [
   {
     "channel": "YouTube-AlAouni",
-    "text": "عاجل-استهداف مجتبى خامنئي ب300 مقاتلة وفي 19 مكانا محتملا في 3 مدن..",
-    "link": "https://www.youtube.com/watch?v=VCj9wON8Ago",
+    "text": "عاجل- نجاة مجتبى خامنئي بعد قصف اجتماع جمعه مع وحيدي و محسن رضائي يقود الخطط المعدة",
+    "link": "https://www.youtube.com/watch?v=IdL19WszFzk",
     "views": 0,
-    "time": "",
-    "date": "الجمعة 2 يناير 2027"
-  },
-  {
-    "channel": "YouTube-AlAouni",
-    "text": "عاجل-إصابة صاروخ إيراني ثقيل لشركة إسرائيل للكيماويات في تل أبيب..بعد 4 عمليات في خليج حيفا",
-    "link": "https://www.youtube.com/watch?v=aYbA609kdxg",
-    "views": 0,
-    "time": "",
-    "date": "الجمعة 2 يناير 2027"
+    "ts": "2027-01-02T06:20:13+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "06:20"
   },
   {
     "channel": "YouTube-AlAouni",
     "text": "محسن رضائي قبل الهجوم المحتمل بساعة: قدرات إيران الهجومية غير مسبوقة وينذر بأزمة اقتصادية عالمية",
     "link": "https://www.youtube.com/watch?v=wHPk_FZr6K8",
     "views": 0,
-    "time": "",
-    "date": "الجمعة 2 يناير 2027"
+    "ts": "2027-01-02T05:19:26+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "05:19"
   },
   {
     "channel": "YouTube-AlAouni",
-    "text": "عاجل- نجاة مجتبى خامنئي بعد قصف اجتماع جمعه مع وحيدي و محسن رضائي يقود الخطط المعدة",
-    "link": "https://www.youtube.com/watch?v=IdL19WszFzk",
+    "text": "عاجل-إصابة صاروخ إيراني ثقيل لشركة إسرائيل للكيماويات في تل أبيب..بعد 4 عمليات في خليج حيفا",
+    "link": "https://www.youtube.com/watch?v=aYbA609kdxg",
     "views": 0,
-    "time": "",
-    "date": "الجمعة 2 يناير 2027"
+    "ts": "2027-01-02T04:38:11+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "04:38"
+  },
+  {
+    "channel": "YouTube-AlAouni",
+    "text": "عاجل-استهداف مجتبى خامنئي ب300 مقاتلة وفي 19 مكانا محتملا في 3 مدن..",
+    "link": "https://www.youtube.com/watch?v=VCj9wON8Ago",
+    "views": 0,
+    "ts": "2027-01-02T03:04:35+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "03:04"
+  },
+  {
+    "channel": "YouTube-AlAouni",
+    "text": "خطير/ 6 تطورات لدى ترامب لإشعال الحرب و6 تقنيات إيرانية قد تهزمه لإنهاء اللعبة",
+    "link": "https://www.youtube.com/watch?v=7MqsWxy03f4",
+    "views": 0,
+    "ts": "2027-01-01T23:29:14+03:00",
+    "date": "الجمعة 1 يناير 2027",
+    "time": "23:29"
+  },
+  {
+    "channel": "YouTube-AlAouni",
+    "text": "إيران تقصف الصين..الرسالة التي زلزلت كل تفاهمات بكين وواشنطن",
+    "link": "https://www.youtube.com/watch?v=R6DRZiBa5uE",
+    "views": 0,
+    "ts": "2027-01-01T15:47:43+03:00",
+    "date": "الجمعة 1 يناير 2027",
+    "time": "15:47"
+  },
+  {
+    "channel": "YouTube-AlAouni",
+    "text": "عاجل- ترامب يتراجع عن ضربة وشيكة لإيران.. والحرس الثوري: سنضع حدا لهذه اللعبة",
+    "link": "https://www.youtube.com/watch?v=7LyyarHDEUA",
+    "views": 0,
+    "ts": "2027-01-01T13:57:43+03:00",
+    "date": "الجمعة 1 يناير 2027",
+    "time": "13:57"
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+    "text": "تستهدف إيران 7 دول على الأقل ردا على تجدد الضربات الأمريكية الإسرائيلية",
+    "link": "https://www.middleeastmonitor.com/20270102-iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/",
+    "views": 0,
+    "ts": "2027-01-02T10:59:05+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "10:59",
+    "original": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
+    "translated": true
+  },
+  {
+    "channel": "PressTV",
+    "text": "استشهاد الطفل نفس قاسمي البالغ من العمر عام واحد في غارة أمريكية إسرائيلية على مدينة بندر عباس جنوب إيران. @برس تي في",
+    "link": "https://t.me/presstv/221527",
+    "views": 633,
+    "ts": "2027-01-02T10:55:34+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "10:55",
+    "original": "One-year-old Nafas Ghasemi martyred in US-Israeli strikes in Bandar Abbas, southern Iran. @PressTV",
+    "translated": true
+  },
+  {
+    "channel": "MiddleEastMonitor",
+    "text": "تستأنف الولايات المتحدة وإسرائيل الضربات واسعة النطاق على إيران بينما ترد طهران بموجات من الهجمات الصاروخية",
+    "link": "https://www.middleeastmonitor.com/20270102-us-israel-resume-large-scale-strikes-on-iran-as-tehran-retaliates-with-waves-of-missile-attacks/",
+    "views": 0,
+    "ts": "2027-01-02T10:52:40+03:00",
+    "date": "السبت 2 يناير 2027",
     "time": "10:52",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "original": "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Press TV pinned a photo",
-    "time": "07:34",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "كبير مسؤولي الأمن الإيراني، محسن رضائي: اليد القوية للقوات المسلحة الإيرانية ستضرب بشدة مصالح الولايات المتحدة والنظام الصهيوني وجميع المشاركين في الحرب، حتى خارج المنطقة. @برس تي في",
+    "link": "https://t.me/presstv/221525",
+    "views": 3870,
+    "ts": "2027-01-02T09:38:47+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "09:38",
+    "original": "Iran’s top security official, Mohsen Rezaee: The powerful hand of IRAN's Armed Forces will strike hard at the interests of the U.S., the Zionist regime & all those engaged in the war, even beyond the region. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Iran’s top security official, Mohsen Rezaee: The powerful hand of IRAN's Armed Forces will strike hard at the interests of the U.S., the Zionist regime & all those engaged in the war, even beyond the region. @PressTV",
-    "time": "06:38",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "رسالة الرئيس الإيراني مسعود بيزشكيان عقب الهجمات الأمريكية الإسرائيلية على إيران: 🔹 شنت الولايات المتحدة، بتشجيع ودعم من النظام الإسرائيلي غير الشرعي، مرة أخرى عدوانًا على أرض إيران المقدسة. 🔹 إن هذا العدوان الغاشم، الذي يهدف إلى إجبار الشعب الإيراني العظيم على الاستسلام، لن يحقق أكثر مما حققه في المحاولات السابقة. 🔹 ستصمد القوات المسلحة الإيرانية الباسلة في الدفاع عن البلاد وستجعل المعتدين يندمون على هجومهم الوحشي. 🔹 يمكن للشعب الإيراني أن يطمئن إلى أن الحكومة والمسؤولين التنفيذيين يقفون إلى جانب القادة العسكريين والقوات، ويواصلون أداء واجباتهم بتصميم ويقظة. 🔹 رد إيران على المعتدين سيكون ساحقًا، وإرادة الشعب الإيراني غير قابلة للكسر. 🔹إلى جانب قوة مقاتلينا، فإن استمرار الخدمات العامة والحياة اليومية دون انقطاع هو مظهر آخر من مظاهر قوتنا الوطنية. @برس تي في",
+    "link": "https://t.me/presstv/221524",
+    "views": 4120,
+    "ts": "2027-01-02T09:31:32+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "09:31",
+    "original": "Iranian President Masoud Pezeshkian’s message following US-Israeli attacks on Iran: 🔹 The United States, encouraged and supported by the illegitimate Israeli regime, has once again launched an aggression against the sacred land of Iran. 🔹 This brutal aggression, aimed at forcing the great Iranian nation into submission, will achieve no more than it did in previous attempts. 🔹 Iran’s brave armed forces will stand firm in defending the country and make the aggressors regret their brutal attack. 🔹 The Iranian people can rest assured that the government and executive officials stand alongside military commanders and forces, continuing to fulfill their duties with determination and vigilance. 🔹 Iran’s response to the aggressors will be crushing, and the will of the Iranian nation is unbreakable. 🔹 Alongside the strength of our fighters, the uninterrupted continuation of public services and daily life is another manifestation of our national power. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Iranian President Masoud Pezeshkian’s message following US-Israeli attacks on Iran: 🔹 The United States, encouraged and supported by the illegitimate Israeli regime, has once again launched an aggression against the sacred land of Iran. 🔹 This brutal aggression, aimed at forcing the great Iranian nation into submission, will achieve no more than it did in previous attempts. 🔹 Iran’s brave armed forces will stand firm in defending the country and make the aggressors regret their brutal attack. 🔹 The Iranian people can rest assured that the government and executive officials stand alongside military commanders and forces, continuing to fulfill their duties with determination and vigilance. 🔹 Iran’s response to the aggressors will be crushing, and the will of the Iranian nation is unbreakable. 🔹 Alongside the strength of our fighters, the uninterrupted continuation of public services and daily life is another manifestation of our national power. @PressTV",
-    "time": "06:31",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "بيان وزارة الاستخبارات الإيرانية عقب العدوان الأمريكي الإسرائيلي: 🔹 لقد قامت القوات المسلحة لجمهورية إيران الإسلامية وستواصل تقديم رد قوي ومثير للأسف على الهجمات العسكرية الأمريكية الإسرائيلية على أهداف في جميع أنحاء البلاد. 🔹 وزارة الاستخبارات وأعضاء آخرون في مجتمع الاستخبارات في البلاد في حالة تأهب قصوى لمواجهة الأعمال العدائية الأمريكية الإسرائيلية وعملائها. 🔹في الأسابيع الأخيرة، تم التعرف على عدة خلايا مسلحة مرتبطة بالعدو واعتقالها أو وضعها تحت المراقبة. 🔹 سيتم التعامل بحزم مع أي نشاط عدائي من قبل أفراد يعملون مع العدو الأمريكي الإسرائيلي. 🔹الحرب النفسية والمعرفية تصاحب الهجمات العسكرية، قبلها وأثناءها وبعدها. ونحن نحث مواطنينا على عدم إعطاء مساحة لوسائل الإعلام المدعومة من العدو ومروجي الشائعات والمسيءين. 🔹نطلب من العائلات أن تهتم بشكل خاص بأطفالها وشبابها، الذين هم من الأهداف الأساسية لنفوذ العدو العدائي. @برس تي في",
+    "link": "https://t.me/presstv/221523",
+    "views": 4330,
+    "ts": "2027-01-02T09:17:43+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "09:17",
+    "original": "Iranian Intelligence Ministry statement following US-Israeli aggression: 🔹 The Islamic Republic of Iran’s armed forces have delivered and will continue to deliver a powerful and regret-inducing response to US-Israeli military attacks on targets across the country. 🔹 The Intelligence Ministry and other members of the country’s intelligence community are on full alert to counter hostile US-Israeli actions and their operatives. 🔹 In recent weeks, multiple armed cells linked to the enemy have been identified and arrested or placed under surveillance. 🔹 Any hostile activity by individuals working with the US-Israeli enemy will be dealt with firmly. 🔹 Psychological and cognitive warfare accompanies military attacks, before, during and after them. We urge our fellow citizens not to give space to enemy-backed media, rumor-mongers and ill-wishers. 🔹 We ask families to take particular care of their children and young people, who are among the primary targets of the enemy’s hostile influence. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Iranian Intelligence Ministry statement following US-Israeli aggression: 🔹 The Islamic Republic of Iran’s armed forces have delivered and will continue to deliver a powerful and regret-inducing response to US-Israeli military attacks on targets across the country. 🔹 The Intelligence Ministry and other members of the country’s intelligence community are on full alert to counter hostile US-Israeli actions and their operatives. 🔹 In recent weeks, multiple armed cells linked to the enemy have been identified and arrested or placed under surveillance. 🔹 Any hostile activity by individuals working with the US-Israeli enemy will be dealt with firmly. 🔹 Psychological and cognitive warfare accompanies military attacks, before, during and after them. We urge our fellow citizens not to give space to enemy-backed media, rumor-mongers and ill-wishers. 🔹 We ask families to take particular care of their children and young people, who are among the primary targets of the enemy’s hostile influence. @PressTV",
-    "time": "06:17",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "◀️ النيران تشتعل في القاعدة العسكرية الأمريكية في مطار أربيل الدولي بعد الضربات الانتقامية الإيرانية. @برس تي في",
+    "link": "https://t.me/presstv/221521",
+    "views": 4060,
+    "ts": "2027-01-02T09:07:27+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "09:07",
+    "original": "▶️ The US military base at Erbil International Airport is engulfed in flames following Iranian retaliatory strikes. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "▶️ The US military base at Erbil International Airport is engulfed in flames following Iranian retaliatory strikes. @PressTV",
-    "time": "06:07",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "أدانت حركة المقاومة الفلسطينية (حماس) الهجوم الأمريكي الإسرائيلي على إيران، ووصفته بأنه انتهاك صارخ للسيادة الوطنية وتصعيد خطير يهدد الأمن والاستقرار الإقليميين. 🔹 أعربت الحركة عن تضامنها الكامل مع الجمهورية الإسلامية الإيرانية وشعبها، وحملت الولايات المتحدة وإسرائيل المسؤولية الكاملة عن التبعات الخطيرة للعدوان. 🔹 ودعت حماس المجتمع الدولي والأمم المتحدة إلى اتخاذ إجراءات فورية لوقف الهجمات ومنع حدوث مواجهة إقليمية أوسع. @برس تي في",
+    "link": "https://t.me/presstv/221520",
+    "views": 4180,
+    "ts": "2027-01-02T09:00:04+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "09:00",
+    "original": "The Palestinian resistance movement Hamas condemned the US-Israeli attack on Iran, describing it as a blatant violation of national sovereignty and a dangerous escalation threatening regional security and stability. 🔹 The movement expressed full solidarity with the Islamic Republic of Iran and its people, holding the US and Israel fully responsible for the serious consequences of the aggression. 🔹 Hamas called on the international community and the United Nations to take immediate action to stop the attacks and prevent a wider regional confrontation. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "The Palestinian resistance movement Hamas condemned the US-Israeli attack on Iran, describing it as a blatant violation of national sovereignty and a dangerous escalation threatening regional security and stability. 🔹 The movement expressed full solidarity with the Islamic Republic of Iran and its people, holding the US and Israel fully responsible for the serious consequences of the aggression. 🔹 Hamas called on the international community and the United Nations to take immediate action to stop the attacks and prevent a wider regional confrontation. @PressTV",
-    "time": "06:00",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "كتب رئيس البرلمان الإيراني محمد باقر قاليباف في منشور على موقع X يوم السبت (2 يناير 2027): 🔹سنوجه ضربات مدمرة وغير محدودة وفعالة لأعدائنا المجرمين وحلفائهم في المنطقة وخارجها، وسننتقم لدماء إخواننا. 🔹 الشعب الإيراني يقف موحداً وثابتاً، وسيسقط أعداءه. اجلس وشاهد ماذا يعني الدفاع عن الوطن حتى النفس الأخير. @برس تي في",
+    "link": "https://t.me/presstv/221519",
+    "views": 4150,
+    "ts": "2027-01-02T08:53:34+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:53",
+    "original": "Iran's Parliament speaker Mohammad Bagher Ghalibaf wrote in a post on X on Saturday (January 2, 2027): 🔹 We will inflict unlimited and effective devastating blows on our criminal enemies and their allies in the region and beyond, and avenge the blood of our brothers. 🔹 The Iranian nation stands united and firm, and will bring its enemies down. Sit back and watch what it means to defend the homeland to the last breath. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Iran's Parliament speaker Mohammad Bagher Ghalibaf wrote in a post on X on Saturday (January 2, 2027): 🔹 We will inflict unlimited and effective devastating blows on our criminal enemies and their allies in the region and beyond, and avenge the blood of our brothers. 🔹 The Iranian nation stands united and firm, and will bring its enemies down. Sit back and watch what it means to defend the homeland to the last breath. @PressTV",
-    "time": "05:53",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "◀️ أعلنت قوات الدفاع الجوي التابعة للحرس الثوري الإيراني أنها أسقطت طائرة بدون طيار للعدو الإسرائيلي من طراز هيرميس 450 قبل دقائق، محذرة من أن إيران على استعداد تام لمواجهة خصومها وستجعلهم يواجهون القوة العسكرية للبلاد. @برس تي في",
+    "link": "https://t.me/presstv/221518",
+    "views": 4140,
+    "ts": "2027-01-02T08:50:08+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:50",
+    "original": "▶️ Iran’s IRGC Aerospace Defense Force says it shot down an Israeli enemy Hermes 450 drone minutes ago, warning that Iran is fully prepared to confront its adversaries and will make them face the country’s military strength. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "▶️ Iran’s IRGC Aerospace Defense Force says it shot down an Israeli enemy Hermes 450 drone minutes ago, warning that Iran is fully prepared to confront its adversaries and will make them face the country’s military strength. @PressTV",
-    "time": "05:50",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "◀️ طائرات مسيرة تابعة للجيش الإيراني تستهدف قاعدة المنهاد الجوية في الإمارات خلال المرحلة الثانية من عملية فجر، فيما تعلن طهران استمرار ضربات الطائرات بدون طيار ضد القواعد الأمريكية الإسرائيلية. @برس تي في",
+    "link": "https://t.me/presstv/221516",
+    "views": 4180,
+    "ts": "2027-01-02T08:42:30+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:42",
+    "original": "▶️ Iranian Army drones target Al Minhad Air Base in the UAE during the second phase of Operation Fajr, as Tehran announces continued drone strikes against US-Israeli bases. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "▶️ Iranian Army drones target Al Minhad Air Base in the UAE during the second phase of Operation Fajr, as Tehran announces continued drone strikes against US-Israeli bases. @PressTV",
-    "time": "05:42",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "◀️ لقطات من الهجوم الصاروخي الإيراني واسع النطاق على القواعد الأمريكية في الأردن. @برس تي في",
+    "link": "https://t.me/presstv/221515",
+    "views": 4180,
+    "ts": "2027-01-02T08:37:49+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:37",
+    "original": "▶️ Footage of Iran’s large-scale missile attack on US bases in Jordan. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "▶️ Footage of Iran’s large-scale missile attack on US bases in Jordan. @PressTV",
-    "time": "05:37",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "العميد سيد مجيد موسوي، قائد القوة الجوية للحرس الثوري الإيراني: \"لقد أهدى ترامب شعبه والدول الحليفة له البؤس وسوء الحظ في اليوم الأول من العام الجديد. سوف تركعون على ركبتيكم\". @برس تي في",
+    "link": "https://t.me/presstv/221514",
+    "views": 4270,
+    "ts": "2027-01-02T08:32:58+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:32",
+    "original": "Brigadier General Seyyed Majid Mousavi, commander of the IRGC Aerospace Force: “Trump has gifted his own people and allied nations misery and misfortune on the first day of the new year. You will be brought to your knees.” @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Brigadier General Seyyed Majid Mousavi, commander of the IRGC Aerospace Force: “Trump has gifted his own people and allied nations misery and misfortune on the first day of the new year. You will be brought to your knees.” @PressTV",
-    "time": "05:32",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "حذرت البحرية التابعة للحرس الثوري الإيراني من أنه سيتم استهداف السفن التي تنتهك القواعد، قائلة إن إيران ستضرب الموانئ والمنشآت التي يتم تحميل السفن المخالفة منها. كما أعلن الحرس الثوري الإيراني عن فرض حظر على ناقلات النفط التي ترسو في محطات النفط في الخليج العربي وخليج عمان بعد هجوم الليلة الماضية على الأراضي الإيرانية. @برس تي في",
+    "link": "https://t.me/presstv/221513",
+    "views": 4380,
+    "ts": "2027-01-02T08:26:33+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:26",
+    "original": "IRGC Navy warns that vessels violating regulations will be targeted, saying Iran will strike the ports and facilities from which offending vessels are loaded. IRGC also announces a ban on oil tankers docking at oil terminals in the Persian Gulf and Gulf of Oman following last night’s attack on Iranian territory. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "IRGC Navy warns that vessels violating regulations will be targeted, saying Iran will strike the ports and facilities from which offending vessels are loaded. IRGC also announces a ban on oil tankers docking at oil terminals in the Persian Gulf and Gulf of Oman following last night’s attack on Iranian territory. @PressTV",
-    "time": "05:26",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "ويقول البرلمان الإيراني إن جميع الخطط الدفاعية القوية جاهزة، محذرا من أن المسؤولين عن العدوان وكل من يدعمهم سيواجهون ردا مثيرا للندم، دون حدود جغرافية. @برس تي في",
+    "link": "https://t.me/presstv/221512",
+    "views": 4460,
+    "ts": "2027-01-02T08:20:45+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:20",
+    "original": "Iran’s Parliament says all plans for a strong defense are in place, warning that those responsible for the aggression and anyone supporting them will face a regret-inducing response, with no geographical limits. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Iran’s Parliament says all plans for a strong defense are in place, warning that those responsible for the aggression and anyone supporting them will face a regret-inducing response, with no geographical limits. @PressTV",
-    "time": "05:20",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "🔴 أمين مجلس الأمن القومي الإيراني اللواء رضائي: 🔺 سنضرب العدو بقوة لم يشهد التاريخ مثلها من قبل. 🔺الحفاظ على الوحدة والتماسك هو أهم الأولويات في ظل الظروف الحالية. 🔺 حددت القوات المسلحة الإيرانية جميع نقاط الضعف لدى العدو وقامت بتحديث قائمة أهدافها. 🔺 حتى الأهداف التي لا يعتقد العدو أننا نستطيع الوصول إليها هي من بين أهدافنا. @برس تي في",
+    "link": "https://t.me/presstv/221511",
+    "views": 4540,
+    "ts": "2027-01-02T08:19:31+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "08:19",
+    "original": "🔴 Iran's SNSC Secretary Major General Rezaei : 🔺 We will strike the enemy with such force that history has never seen anything like it. 🔺 Maintaining unity and cohesion is the most important priority under the current circumstances. 🔺 The Iranian armed forces have identified all of the enemy’s vulnerabilities and updated their list of targets. 🔺 Even targets the enemy would never believe we could reach are among our targets. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "🔴 Iran's SNSC Secretary Major General Rezaei : 🔺 We will strike the enemy with such force that history has never seen anything like it. 🔺 Maintaining unity and cohesion is the most important priority under the current circumstances. 🔺 The Iranian armed forces have identified all of the enemy’s vulnerabilities and updated their list of targets. 🔺 Even targets the enemy would never believe we could reach are among our targets. @PressTV",
-    "time": "05:19",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "تحاول أنظمة الدفاع الجوي الإسرائيلية اعتراض الصواريخ الانتقامية الإيرانية في سماء تل أبيب. @برس تي في",
+    "link": "https://t.me/presstv/221510",
+    "views": 5620,
+    "ts": "2027-01-02T07:33:32+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "07:33",
+    "original": "Israeli air defense systems attempt to intercept Iranian retaliatory missiles in the sky over Tel Aviv. @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Israeli air defense systems attempt to intercept Iranian retaliatory missiles in the sky over Tel Aviv. @PressTV",
-    "time": "04:33",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
+    "text": "إيران تحث دول المنطقة على حرمان الولايات المتحدة وإسرائيل من المساعدة والأراضي دعت وزارة الخارجية الإيرانية جميع دول المنطقة وجيرانها إلى الامتناع عن مساعدة الولايات المتحدة وإسرائيل ومنعهما من استخدام أراضيهما ومنشآتهما للعدوان على إيران، في أعقاب حرب عدوانية أمريكية إسرائيلية جديدة.⁮ @PressTV",
+    "link": "https://t.me/presstv/221509",
+    "views": 5580,
+    "ts": "2027-01-02T07:21:33+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "07:21",
+    "original": "Iran urges regional countries to deny US,﻿ Israel assistance and territory Iran's Foreign Ministry has called on all regional countries and neighbors to abstain from assisting the US and Israel and to prevent them from utilizing their territory and facilities for aggression against Iran, following a new US-Israeli war of aggression.⁮ @PressTV",
+    "translated": true
   },
   {
     "channel": "PressTV",
-    "text": "Iran urges regional countries to deny US,﻿ Israel assistance and territory Iran's Foreign Ministry has called on all regional countries and neighbors to abstain from assisting the US and Israel and to prevent them from utilizing their territory and facilities for aggression against Iran, following a new US-Israeli war of aggression.⁮ @PressTV",
-    "time": "04:21",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
-  },
-  {
-    "channel": "PressTV",
-    "text": "Photos show aftermath of US-Israeli strikes on a residential area in the Iranian city of Mashhad. @PressTV",
-    "time": "04:09",
-    "views": 0,
-    "date": "السبت 2 يناير 2027"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "#شاهد .. استهداف مجاهدي كتائب القسام لجنود العدو وآلياته في محاور القتال بمدينة رفح جنوب القطاع #طوفان_الأقصى",
-    "time": "03:26",
-    "views": 130,
-    "date": "السبت 2 يناير 2027"
+    "text": "تظهر الصور آثار الغارات الأمريكية الإسرائيلية على منطقة سكنية في مدينة مشهد الإيرانية. @برس تي في",
+    "link": "https://t.me/presstv/221504",
+    "views": 5720,
+    "ts": "2027-01-02T07:09:02+03:00",
+    "date": "السبت 2 يناير 2027",
+    "time": "07:09",
+    "original": "Photos show aftermath of US-Israeli strikes on a residential area in the Iranian city of Mashhad. @PressTV",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israel’s Arab Joint List condemns Gaza ‘massacre,’ demands immediate halt to attacks",
+    "text": "القائمة العربية المشتركة في إسرائيل تدين “مذبحة” غزة، وتطالب بالوقف الفوري للهجمات",
+    "link": "https://www.middleeastmonitor.com/20270101-israels-arab-joint-list-condemns-gaza-massacre-demands-immediate-halt-to-attacks/",
+    "views": 0,
+    "ts": "2027-01-01T21:50:22+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "21:50",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "https://www.haaretz.com/israel-news/2024-07-07/ty-article-magazine/.premium/idf-ordered-hannibal-directive-on-october-7-to-prevent-hamas-taking-soldiers-captive/00000190-89a2-d776-a3b1-fdbe45520000 \"There was crazy hysteria, with decisions made without any verified information\": IDF ordered Hannibal directive on October 7 to prevent Hamas taking soldiers captive",
-    "time": "21:46",
-    "views": 230,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israel’s Arab Joint List condemns Gaza ‘massacre,’ demands immediate halt to attacks",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Ethiopia’s premier accuses Egypt of using Arab League to undermine his country",
+    "text": "رئيس وزراء إثيوبيا يتهم مصر باستخدام الجامعة العربية لتقويض بلاده",
+    "link": "https://www.middleeastmonitor.com/20270101-ethiopias-premier-accuses-egypt-of-using-arab-league-to-undermine-his-country/",
+    "views": 0,
+    "ts": "2027-01-01T21:16:35+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "21:16",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Ethiopia’s premier accuses Egypt of using Arab League to undermine his country",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "US says it redirected 323 vessels, disabled 17 others under naval blockade of Iran in 2026",
+    "text": "تقول الولايات المتحدة إنها أعادت توجيه 323 سفينة وعطلت 17 أخرى في ظل الحصار البحري المفروض على إيران في عام 2026",
+    "link": "https://www.middleeastmonitor.com/20270101-us-says-it-redirected-323-vessels-disabled-17-others-under-naval-blockade-of-iran-in-2026/",
+    "views": 0,
+    "ts": "2027-01-01T21:11:32+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "21:11",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "US says it redirected 323 vessels, disabled 17 others under naval blockade of Iran in 2026",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "New Year’s Day death toll from Israeli attacks in Gaza rises to 20",
+    "text": "ارتفاع عدد شهداء العدوان الإسرائيلي على قطاع غزة في ليلة رأس السنة إلى 20 شهيدا",
+    "link": "https://www.middleeastmonitor.com/20270101-new-years-day-death-toll-from-israeli-attacks-in-gaza-rises-to-19/",
+    "views": 0,
+    "ts": "2027-01-01T21:06:30+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "21:06",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "New Year’s Day death toll from Israeli attacks in Gaza rises to 20",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Who blinks first? Trump’s second Iran war would be a bet against the clock",
+    "text": "من يومض أولاً؟ وستكون حرب ترامب الثانية على إيران بمثابة رهان ضد عقارب الساعة",
+    "link": "https://www.middleeastmonitor.com/20270101-who-blinks-first-trumps-second-iran-war-would-be-a-bet-against-the-clock/",
+    "views": 0,
+    "ts": "2027-01-01T20:40:39+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "20:40",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Who blinks first? Trump’s second Iran war would be a bet against the clock",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Cuba and the imperial circus: Fabricated threats, Fractured Trumpism",
+    "text": "كوبا والسيرك الإمبراطوري: التهديدات الملفقة، والترامبية الممزقة",
+    "link": "https://www.middleeastmonitor.com/20270101-cuba-and-the-imperial-circus-fabricated-threats-fractured-trumpism/",
+    "views": 0,
+    "ts": "2027-01-01T20:21:35+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "20:21",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Cuba and the imperial circus: Fabricated threats, Fractured Trumpism",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Energy efficiency and electricity security in the Middle East: The strategic value of reducing peak demand",
+    "text": "كفاءة الطاقة وأمن الكهرباء في الشرق الأوسط: القيمة الاستراتيجية لتقليل ذروة الطلب",
+    "link": "https://www.middleeastmonitor.com/20270101-energy-efficiency-and-electricity-security-in-the-middle-east-the-strategic-value-of-reducing-peak-demand/",
+    "views": 0,
+    "ts": "2027-01-01T20:10:10+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "20:10",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Energy efficiency and electricity security in the Middle East: The strategic value of reducing peak demand",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israeli forces fire toward farmland, advance with tanks in southeastern Syria",
+    "text": "القوات الإسرائيلية تطلق النار باتجاه الأراضي الزراعية وتتقدم بالدبابات في جنوب شرق سوريا",
+    "link": "https://www.middleeastmonitor.com/20270101-israeli-forces-fire-toward-farmland-advance-with-tanks-in-southeastern-syria/",
+    "views": 0,
+    "ts": "2027-01-01T19:59:45+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "19:59",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israeli forces fire toward farmland, advance with tanks in southeastern Syria",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israeli premier says war remains unfinished, objectives unmet on multiple fronts",
+    "text": "رئيس الوزراء الإسرائيلي يقول إن الحرب لا تزال غير منتهية، والأهداف لم تتحقق على جبهات متعددة",
+    "link": "https://www.middleeastmonitor.com/20270101-israeli-premier-says-war-remains-unfinished-objectives-unmet-on-multiple-fronts/",
+    "views": 0,
+    "ts": "2027-01-01T19:50:43+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "19:50",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israeli premier says war remains unfinished, objectives unmet on multiple fronts",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "From Gaza’s rubble to Istanbul’s Galata Bridge: The world cannot look away",
+    "text": "من أنقاض غزة إلى جسر غلطة في إسطنبول: لا يمكن للعالم أن ينظر بعيداً",
+    "link": "https://www.middleeastmonitor.com/20270101-from-gazas-rubble-to-istanbuls-galata-bridge-the-world-cannot-look-away/",
+    "views": 0,
+    "ts": "2027-01-01T19:11:00+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "19:11",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "From Gaza’s rubble to Istanbul’s Galata Bridge: The world cannot look away",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Why Israel’s flag keeps appearing in Papua",
+    "text": "لماذا يستمر علم إسرائيل في الظهور في بابوا؟",
+    "link": "https://www.middleeastmonitor.com/20270101-why-israels-flag-keeps-appearing-in-papua/",
+    "views": 0,
+    "ts": "2027-01-01T18:31:53+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "18:31",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Why Israel’s flag keeps appearing in Papua",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Podcast by Jasim Al-Azzawi with Mark Kimmitt: Cuba Strike, Iraq Raids & Targeted Killings: Who’s Next?",
+    "text": "بودكاست لجاسم العزاوي مع مارك كيميت: ضربة كوبا وغارات العراق وعمليات القتل المستهدف: من التالي؟",
+    "link": "https://www.middleeastmonitor.com/20270101-podcast-by-jasim-al-azzawi-with-mark-kimmitt-cuba-strike-iraq-raids-targeted-killings-whos-next/",
+    "views": 0,
+    "ts": "2027-01-01T18:22:59+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "18:22",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Podcast by Jasim Al-Azzawi with Mark Kimmitt: Cuba Strike, Iraq Raids & Targeted Killings: Who’s Next?",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Yemeni army says 593 Houthis ‘neutralized’ in 2,101 military operations",
+    "text": "الجيش اليمني يقول إنه تم تحييد 593 حوثيا في 2101 عملية عسكرية",
+    "link": "https://www.middleeastmonitor.com/20270101-yemeni-army-says-593-houthis-neutralized-in-2101-military-operations/",
+    "views": 0,
+    "ts": "2027-01-01T18:14:37+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "18:14",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Yemeni army says 593 Houthis ‘neutralized’ in 2,101 military operations",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israelis fear internal violence more than war with Iran: Poll",
+    "text": "الإسرائيليون يخشون العنف الداخلي أكثر من الحرب مع إيران: استطلاع",
+    "link": "https://www.middleeastmonitor.com/20270101-israelis-fear-internal-violence-more-than-war-with-iran-poll/",
+    "views": 0,
+    "ts": "2027-01-01T18:01:58+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "18:01",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israelis fear internal violence more than war with Iran: Poll",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israeli strike kills 7 members of Gaza family, leaves 14-year-old boy without immediate family",
+    "text": "غارة إسرائيلية تقتل 7 أفراد من عائلة في غزة، وتترك صبيا يبلغ من العمر 14 عاما بدون عائلة مباشرة",
+    "link": "https://www.middleeastmonitor.com/20270101-israeli-strike-kills-7-members-of-gaza-family-leaves-14-year-old-boy-without-immediate-family/",
+    "views": 0,
+    "ts": "2027-01-01T17:47:46+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "17:47",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israeli strike kills 7 members of Gaza family, leaves 14-year-old boy without immediate family",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Pro-Palestinian demonstrators forgo New Year celebrations in solidarity with Gaza in Stockholm",
+    "text": "متظاهرون مؤيدون للفلسطينيين يمتنعون عن الاحتفال بالعام الجديد تضامنا مع غزة في ستوكهولم",
+    "link": "https://www.middleeastmonitor.com/20270101-pro-palestinian-demonstrators-forgo-new-year-celebrations-in-solidarity-with-gaza-in-stockholm/",
+    "views": 0,
+    "ts": "2027-01-01T17:23:58+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "17:23",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Pro-Palestinian demonstrators forgo New Year celebrations in solidarity with Gaza in Stockholm",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Lebanese army says 24 security personnel injured during protests in Beirut",
+    "text": "الجيش اللبناني يقول إن 24 من أفراد الأمن أصيبوا خلال الاحتجاجات في بيروت",
+    "link": "https://www.middleeastmonitor.com/20270101-lebanese-army-says-24-security-personnel-injured-during-protests-in-beirut/",
+    "views": 0,
+    "ts": "2027-01-01T17:23:03+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "17:23",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Lebanese army says 24 security personnel injured during protests in Beirut",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
+    "text": "وتقول إيران إن النيران اشتعلت في ناقلتين نفطيتين بعد اصطدامهما بلغم بحري في مضيق هرمز",
+    "link": "https://www.middleeastmonitor.com/20270101-iran-says-2-oil-tankers-caught-fire-after-striking-naval-mine-in-strait-of-hormuz/",
+    "views": 0,
+    "ts": "2027-01-01T17:05:15+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "17:05",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "‘You will not be able to destroy Palestine or prevent Palestinian statehood,’ Bilal Erdogan warns Israel",
+    "text": "بلال أردوغان يحذر إسرائيل قائلاً: \"لن تتمكنوا من تدمير فلسطين أو منع قيام الدولة الفلسطينية\".",
+    "link": "https://www.middleeastmonitor.com/20270101-you-will-not-be-able-to-destroy-palestine-or-prevent-palestinian-statehood-bilal-erdogan-warns-israel/",
+    "views": 0,
+    "ts": "2027-01-01T16:53:32+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "16:53",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "‘You will not be able to destroy Palestine or prevent Palestinian statehood,’ Bilal Erdogan warns Israel",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israeli occupiers loot Palestinian home, set vehicle ablaze in West Bank",
+    "text": "الاحتلال الإسرائيلي ينهب منزلا فلسطينيا ويشعل النار في مركبة في الضفة الغربية",
+    "link": "https://www.middleeastmonitor.com/20270101-israeli-occupiers-loot-palestinian-home-set-vehicle-ablaze-in-west-bank/",
+    "views": 0,
+    "ts": "2027-01-01T16:15:39+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "16:15",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israeli occupiers loot Palestinian home, set vehicle ablaze in West Bank",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Gaza escalation shows Israeli government continuing genocidal policies under Eisenkot: Hamas",
+    "text": "يُظهر التصعيد في غزة استمرار الحكومة الإسرائيلية في سياسات الإبادة الجماعية في عهد آيزنكوت: حماس",
+    "link": "https://www.middleeastmonitor.com/20270101-gaza-escalation-shows-israeli-government-continuing-genocidal-policies-under-eisenkot-hamas/",
+    "views": 0,
+    "ts": "2027-01-01T16:01:02+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "16:01",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Gaza escalation shows Israeli government continuing genocidal policies under Eisenkot: Hamas",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Some things should keep working when we fall out",
+    "text": "يجب أن تستمر بعض الأشياء في العمل عندما نختلف",
+    "link": "https://www.middleeastmonitor.com/20270101-some-things-should-keep-working-when-we-fall-out/",
+    "views": 0,
+    "ts": "2027-01-01T15:53:43+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "15:53",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Some things should keep working when we fall out",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Sudan’s Burhan says attacks on eastern border launched from Ethiopian territory",
+    "text": "البرهان السوداني يقول إن الهجمات على الحدود الشرقية انطلقت من الأراضي الإثيوبية",
+    "link": "https://www.middleeastmonitor.com/20270101-sudans-burhan-says-attacks-on-eastern-border-launched-from-ethiopian-territory/",
+    "views": 0,
+    "ts": "2027-01-01T15:36:08+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "15:36",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Sudan’s Burhan says attacks on eastern border launched from Ethiopian territory",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Around 670,000 people rally in support of Palestine on Istanbul’s Galata Bridge",
+    "text": "حوالي 670 ألف شخص يتجمعون لدعم فلسطين على جسر غلطة في إسطنبول",
+    "link": "https://www.middleeastmonitor.com/20270101-around-670000-people-rally-in-support-of-palestine-on-istanbuls-galata-bridge/",
+    "views": 0,
+    "ts": "2027-01-01T15:06:44+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "15:06",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Around 670,000 people rally in support of Palestine on Istanbul’s Galata Bridge",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Hamas chief tells Abbas restoring Palestinian unity is a historic responsibility",
+    "text": "رئيس حماس يقول لعباس أن استعادة الوحدة الفلسطينية مسؤولية تاريخية",
+    "link": "https://www.middleeastmonitor.com/20270101-hamas-chief-tells-abbas-restoring-palestinian-unity-is-a-historic-responsibility/",
+    "views": 0,
+    "ts": "2027-01-01T14:44:20+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "14:44",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Hamas chief tells Abbas restoring Palestinian unity is a historic responsibility",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Iran to host 6-nation meeting of foreign ministers on regional security",
+    "text": "إيران تستضيف الاجتماع السداسي لوزراء الخارجية بشأن الأمن الإقليمي",
+    "link": "https://www.middleeastmonitor.com/20270101-iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/",
+    "views": 0,
+    "ts": "2027-01-01T14:39:36+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "14:39",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Iran to host 6-nation meeting of foreign ministers on regional security",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "5,200 children in Gaza await permission to travel abroad for treatment",
+    "text": "5,200 طفل في غزة ينتظرون الإذن بالسفر إلى الخارج لتلقي العلاج",
+    "link": "https://www.middleeastmonitor.com/20270101-5200-children-in-gaza-await-permission-to-travel-abroad-for-treatment/",
+    "views": 0,
+    "ts": "2027-01-01T13:29:57+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "13:29",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "5,200 children in Gaza await permission to travel abroad for treatment",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israeli forces kill child and woman in Gaza within an hour on New Year’s Eve",
+    "text": "قوات الاحتلال تقتل طفلاً وامرأة في غزة خلال ساعة واحدة ليلة رأس السنة",
+    "link": "https://www.middleeastmonitor.com/20270101-israeli-forces-kill-child-and-woman-in-gaza-within-an-hour-on-new-years-eve/",
+    "views": 0,
+    "ts": "2027-01-01T13:19:45+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "13:19",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israeli forces kill child and woman in Gaza within an hour on New Year’s Eve",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israel begins the new year by killing 15 Palestinians in Gaza",
+    "text": "إسرائيل تبدأ العام الجديد بقتل 15 فلسطينياً في غزة",
+    "link": "https://www.middleeastmonitor.com/20270101-israel-begins-the-new-year-by-killing-15-palestinians-in-gaza/",
+    "views": 0,
+    "ts": "2027-01-01T12:56:24+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "12:56",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Israel begins the new year by killing 15 Palestinians in Gaza",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "From Havana to Tehran: Can Trump restore US influence?",
+    "text": "من هافانا إلى طهران: هل يستطيع ترامب استعادة النفوذ الأمريكي؟",
+    "link": "https://www.middleeastmonitor.com/20270101-from-havana-to-tehran-can-trump-restore-us-influence/",
+    "views": 0,
+    "ts": "2027-01-01T11:29:17+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "11:29",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "From Havana to Tehran: Can Trump restore US influence?",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Egypt steps up diplomatic efforts amid Horn of Africa tensions",
+    "text": "مصر تكثف جهودها الدبلوماسية وسط التوترات في القرن الأفريقي",
+    "link": "https://www.middleeastmonitor.com/20270101-egypt-steps-up-diplomatic-efforts-amid-horn-of-africa-tensions/",
+    "views": 0,
+    "ts": "2027-01-01T11:14:57+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "11:14",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Egypt steps up diplomatic efforts amid Horn of Africa tensions",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
+    "text": "إيران تشدد سيطرتها على مضيق هرمز وتحذر السفن من استخدام طرق غير مصرح بها",
+    "link": "https://www.middleeastmonitor.com/20270101-iran-tightens-control-over-strait-of-hormuz-warns-ships-against-using-unauthorised-routes/",
+    "views": 0,
+    "ts": "2027-01-01T11:01:14+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "11:01",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "7,700 Palestinians arrested in West Bank in 2026",
+    "text": "اعتقال 7700 فلسطيني في الضفة الغربية عام 2026",
+    "link": "https://www.middleeastmonitor.com/20270101-7700-palestinians-arrested-in-west-bank-in-2026/",
+    "views": 0,
+    "ts": "2027-01-01T10:20:29+03:00",
+    "date": "الجمعة 1 يناير 2027",
     "time": "10:20",
-    "views": 0,
-    "date": "الجمعة 1 يناير 2027"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "BREAKING: Initial reports of at-least 100 Martyrs in an Israeli strike that targeted \"Al-Tabi'in\" school in Al-Daraj neighborhood in central Gaza City.",
-    "time": "02:56",
-    "views": 155,
-    "date": "الجمعة 1 يناير 2027"
+    "original": "7,700 Palestinians arrested in West Bank in 2026",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "The UAE’s exit from the Sudan Quad exposes a wider problem with international diplomacy",
+    "text": "يكشف خروج الإمارات العربية المتحدة من الرباعي السوداني عن مشكلة أوسع في الدبلوماسية الدولية",
+    "link": "https://www.middleeastmonitor.com/20261231-the-uaes-exit-from-the-sudan-quad-exposes-a-wider-problem-with-international-diplomacy/",
+    "views": 0,
+    "ts": "2026-12-31T23:00:16+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "23:00",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "The UAE’s exit from the Sudan Quad exposes a wider problem with international diplomacy",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Justice buried: The Algerian Genocide",
+    "text": "دفن العدالة: الإبادة الجماعية الجزائرية",
+    "link": "https://www.middleeastmonitor.com/20261231-justice-buried-the-algerian-genocide/",
+    "views": 0,
+    "ts": "2026-12-31T21:49:21+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "21:49",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Justice buried: The Algerian Genocide",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Podcast by Jasim Al-Azzawi with Col. William T. Keegan: No War, No Peace: Will Trump Strike Iran After Jan 3?",
+    "text": "بودكاست جاسم العزاوي مع العقيد ويليام تي كيغان: لا حرب ولا سلام: هل سيضرب ترامب إيران بعد 3 يناير؟",
+    "link": "https://www.middleeastmonitor.com/20261231-podcast-by-jasim-al-azzawi-with-col-william-t-keegan-no-war-no-peace-will-trump-strike-iran-after-jan-3/",
+    "views": 0,
+    "ts": "2026-12-31T19:54:47+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "19:54",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Podcast by Jasim Al-Azzawi with Col. William T. Keegan: No War, No Peace: Will Trump Strike Iran After Jan 3?",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israeli violations of Palestinian rights continued unabated through end of 2026: UN",
+    "text": "الأمم المتحدة: الانتهاكات الإسرائيلية لحقوق الفلسطينيين مستمرة بلا هوادة حتى نهاية عام 2026",
+    "link": "https://www.middleeastmonitor.com/20261231-israeli-violations-of-palestinian-rights-continued-unabated-through-end-of-2026-un/",
+    "views": 0,
+    "ts": "2026-12-31T19:37:45+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "19:37",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Israeli violations of Palestinian rights continued unabated through end of 2026: UN",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Trump envoy Kushner expected to visit Israel next week for Gaza talks: Report",
+    "text": "من المتوقع أن يزور مبعوث ترامب كوشنر إسرائيل الأسبوع المقبل لإجراء محادثات بشأن غزة: تقرير",
+    "link": "https://www.middleeastmonitor.com/20261231-trump-envoy-kushner-expected-to-visit-israel-next-week-for-gaza-talks-report/",
+    "views": 0,
+    "ts": "2026-12-31T19:03:32+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "19:03",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Trump envoy Kushner expected to visit Israel next week for Gaza talks: Report",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "B’Tselem documents Israel’s year in review",
+    "text": "بتسيلم توثق العام الذي مرت به إسرائيل",
+    "link": "https://www.middleeastmonitor.com/20261231-btselem-documents-israels-year-in-review/",
+    "views": 0,
+    "ts": "2026-12-31T18:55:43+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "18:55",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "B’Tselem documents Israel’s year in review",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "2 Israeli cities open public shelters amid reports of possible renewed US strikes on Iran",
+    "text": "مدينتان إسرائيليتان تفتحان ملاجئ عامة وسط تقارير عن احتمال تجدد الضربات الأمريكية على إيران",
+    "link": "https://www.middleeastmonitor.com/20261231-2-israeli-cities-open-public-shelters-amid-reports-of-possible-renewed-us-strikes-on-iran/",
+    "views": 0,
+    "ts": "2026-12-31T18:43:31+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "18:43",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "2 Israeli cities open public shelters amid reports of possible renewed US strikes on Iran",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israel approves 3,455 new West Bank settlement units, demolishes 53 Palestinian buildings in 3 weeks",
+    "text": "إسرائيل توافق على بناء 3455 وحدة استيطانية جديدة في الضفة الغربية وتهدم 53 مبنى فلسطينيا خلال 3 أسابيع",
+    "link": "https://www.middleeastmonitor.com/20261231-israel-approves-3455-new-west-bank-settlement-units-demolishes-53-palestinian-buildings-in-3-weeks/",
+    "views": 0,
+    "ts": "2026-12-31T18:30:30+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "18:30",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "They stole his joy. He went to obtain a birth certificate for the twins Aser and Aysel - 4 days later. He returned and they were martyred along with their mother. What pain does it have to hold the birth certificate and death certificate of your children on the same day? God is sufficient for us, and He is the best disposer of affairs 💔 💔 💔 💔",
-    "time": "18:26",
-    "views": 180,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Israel approves 3,455 new West Bank settlement units, demolishes 53 Palestinian buildings in 3 weeks",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026",
+    "text": "لا تزال حركة المرور في مضيق هرمز أقل بنسبة 81% من مستويات ما قبل الحرب وسط الحرب والحصار في عام 2026",
+    "link": "https://www.middleeastmonitor.com/20261231-strait-of-hormuz-traffic-remains-81-below-pre-war-levels-amid-war-blockades-in-2026/",
+    "views": 0,
+    "ts": "2026-12-31T18:16:46+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "18:16",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Gaza mural thanks Turkiye ahead of Istanbul solidarity march",
+    "text": "جدارية غزة تشكر تركيا قبل مسيرة التضامن في اسطنبول",
+    "link": "https://www.middleeastmonitor.com/20261231-gaza-mural-thanks-turkiye-ahead-of-istanbul-solidarity-march/",
+    "views": 0,
+    "ts": "2026-12-31T17:49:13+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "17:49",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Gaza mural thanks Turkiye ahead of Istanbul solidarity march",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Necropolitics in the age of artificial intelligence:  Case study of the Gaza war",
+    "text": "السياسة الميتة في عصر الذكاء الاصطناعي: دراسة حالة لحرب غزة",
+    "link": "https://www.middleeastmonitor.com/20261231-necropolitics-in-the-age-of-artificial-intelligence-case-study-of-the-gaza-war/",
+    "views": 0,
+    "ts": "2026-12-31T17:43:05+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "17:43",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Necropolitics in the age of artificial intelligence:  Case study of the Gaza war",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Hezbollah rejects Israeli claims of weapons on targeted passenger bus in northern Lebanon",
+    "text": "حزب الله يرفض المزاعم الإسرائيلية بوجود أسلحة على حافلة الركاب المستهدفة في شمال لبنان",
+    "link": "https://www.middleeastmonitor.com/20261231-hezbollah-rejects-israeli-claims-of-weapons-on-targeted-passenger-bus-in-northern-lebanon/",
+    "views": 0,
+    "ts": "2026-12-31T17:18:40+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "17:18",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Hezbollah rejects Israeli claims of weapons on targeted passenger bus in northern Lebanon",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Sudanese army thwarts attack involving more than 20 drones on Al-Qadarif",
+    "text": "الجيش السوداني يحبط هجوما بأكثر من 20 طائرة مسيرة على القضارف",
+    "link": "https://www.middleeastmonitor.com/20261231-sudanese-army-thwarts-attack-involving-more-than-20-drones-on-al-qadarif/",
+    "views": 0,
+    "ts": "2026-12-31T17:05:44+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "17:05",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "Sudanese army thwarts attack involving more than 20 drones on Al-Qadarif",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "PLO calls for accelerating implementation of second phase of Trump’s Gaza plan",
+    "text": "منظمة التحرير الفلسطينية تدعو إلى تسريع تنفيذ المرحلة الثانية من خطة ترامب لغزة",
+    "link": "https://www.middleeastmonitor.com/20261231-plo-calls-for-accelerating-implementation-of-second-phase-of-trumps-gaza-plan/",
+    "views": 0,
+    "ts": "2026-12-31T16:46:42+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "16:46",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
+    "original": "PLO calls for accelerating implementation of second phase of Trump’s Gaza plan",
+    "translated": true
   },
   {
     "channel": "MiddleEastMonitor",
-    "text": "Israeli settlers welcome Lieberman’s appointments to key defence ministry positions",
+    "text": "المستوطنون الإسرائيليون يرحبون بتعيين ليبرمان في مناصب رئيسية بوزارة الدفاع",
+    "link": "https://www.middleeastmonitor.com/20261231-israeli-settlers-welcome-liebermans-appointments-to-key-defence-ministry-positions/",
+    "views": 0,
+    "ts": "2026-12-31T16:20:10+03:00",
+    "date": "الخميس 31 ديسمبر 2026",
     "time": "16:20",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
-  },
-  {
-    "channel": "MiddleEastMonitor",
-    "text": "Can Turkiye’s floating power plants help revive Venezuela’s oil industry?",
-    "time": "16:06",
-    "views": 0,
-    "date": "الخميس 31 ديسمبر 2026"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "For forty days and nights, the Western media lamented the lie of Israeli children with their heads cut off, with which the occupation deceived the world, and they did not see a single picture confirming its claims... while every day the headless children of Gaza appear to us in painful pictures, without their weeping, and the media biased towards the occupation and complicit in the crime does not dare. 💔 💔 💔 💔 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭 😭",
-    "time": "04:39",
-    "views": 188,
-    "date": "الخميس 31 ديسمبر 2026"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "As usual, a large number are killed when the disaster strikes, and another number gradually succumbs to their wounds after it occurs. Omar Al-Jaabari, 13 years old, died of his wounds at Kamal Adwan Hospital. He was among the victims of the massacre at Al-Tabaeen School two days ago. Omar suffered severe burns as a result of the American missiles that produce very high temperatures, and he was not directly injured, otherwise he would have been turned into pieces and his body would have melted. 💔 💔 💔",
-    "time": "04:38",
-    "views": 173,
-    "date": "الخميس 31 ديسمبر 2026"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "Imagine for a moment in time that this is your child? How would you feel about the Zionists?",
-    "time": "20:57",
-    "views": 222,
-    "date": "الأربعاء 30 ديسمبر 2026"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "Oh the beauty of your eyes, this is the head of the angel child Osama Abu Al-Nada, which Israel cut off yesterday. Osama was martyred with his father, Taha Abu Al-Nada, his mother, Hoda, and his brothers, Nour, Dana, Ghani, and Jana.",
-    "time": "17:25",
-    "views": 393,
-    "date": "الأربعاء 30 ديسمبر 2026"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "Yesterday, Israel beheaded a Palestinian child in gaza 🔞 🔞 🔞 🔞",
-    "time": "17:24",
-    "views": 369,
-    "date": "الأربعاء 30 ديسمبر 2026"
-  },
-  {
-    "channel": "suppressednews",
-    "text": "This is how the beautiful child Tim was before Israel divided him into two halves. With the scale of the ugliness of those massacres, I hate.",
-    "time": "17:22",
-    "views": 291,
-    "date": "الأربعاء 30 ديسمبر 2026"
+    "original": "Israeli settlers welcome Lieberman’s appointments to key defence ministry positions",
+    "translated": true
   }
 ]
