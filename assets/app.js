@@ -79,7 +79,14 @@ function play(i){
   const f=el('iframe');f.src=i.link+'?embed=1';f.title='منشور من '+nameOf(i);f.allow='fullscreen; autoplay';
   $('player-box').replaceChildren(f);$('player-open').href=i.link;$('player').showModal();
 }
+// صور الضحايا تظهر مموّهة مع تنبيه
+const HARSH=/شهيد|شهداء|استشهاد|جثمان|جثامين|جثه|جثث|اشلاء|مجزره|ضحايا|قتيل|قتلي|مقتل/;
 function media(i){
+  const box=mediaBox(i);
+  if(box&&HARSH.test(norm(i.text))){box.classList.add('harsh');box.append(el('span','warn','قد يحتوي على مشاهد مؤلمة'))}
+  return box;
+}
+function mediaBox(i){
   if(!i.video)return picture(i.image,safe(i.link));
   const b=el('button','pic play',el('span','tri'),i.duration?el('span','len',i.duration):null);
   b.setAttribute('aria-label','شغّل الفيديو: '+short(i.text||nameOf(i),80));b.onclick=()=>play(i);

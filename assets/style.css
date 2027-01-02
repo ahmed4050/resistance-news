@@ -87,6 +87,9 @@ h1{font-size:1.75rem;line-height:1.35}
 .tri{position:absolute;inset:0;margin:auto;width:60px;height:60px;border-radius:50%;background:#0c3b35e0;display:grid;place-items:center}
 .tri::after{content:"";border:11px solid transparent;border-left:18px solid #fff;border-right:0;margin-left:5px}
 .play:hover .tri{background:var(--hot)}
+.pic{position:relative}
+.harsh img{filter:blur(22px) brightness(.6);transform:scale(1.15)}
+.warn{position:absolute;top:10px;right:10px;padding:0 10px;border-radius:5px;background:#000c;color:#fff;font-size:.84rem}
 .len{position:absolute;bottom:8px;left:8px;padding:0 8px;border-radius:5px;background:#000b;font-size:.82rem;direction:ltr}
 #player{margin:auto;width:min(94vw,560px);height:min(86vh,760px);border:0;border-radius:12px;background:var(--card);color:var(--text);padding:0;overflow:hidden}
 #player::backdrop{background:#000a}
