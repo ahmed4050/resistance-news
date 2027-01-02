@@ -72,6 +72,7 @@
 
 - **الأخبار**: 9 مصادر عربية عبر `fetch_general.py` وتُحفظ في `general.json`
 - **المقاومة**: `fetch_news.py` و`fetch_youtube.py` وتُحفظ في `news.json`
+- **تيليجرام**: منشورات وفيديوهات القنوات العامة عبر `fetch_telegram.py` وتُحفظ في `telegram.json`
 - **الطقس**: ولايات سلطنة عُمان من Open-Meteo مباشرة في المتصفح
 
 ## 🚀 التشغيل
@@ -86,6 +87,7 @@ pip install -r requirements.txt
 # تشغيل يدوياً
 python fetch_news.py
 python fetch_general.py
+python fetch_telegram.py
 ```
 
 ## ⚙️ الإعدادات
