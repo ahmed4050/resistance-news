@@ -1,5 +1,205 @@
 [
  {
+  "channel": "ajanews",
+  "text": "عاجل | وزير الدفاع الإسرائيلي: أهداف الهجمات على #إيران واضحة وسنواصل العمل بحزم لتحقيقها",
+  "link": "https://t.me/AjaNews/530436",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 1,
+  "ts": "2027-01-02T15:22:15+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "غزة: وزارة الصحة: 23 شهيداً و40 إصابة وصلوا إلى مشافي القطاع خلال الساعات الـ 24 الماضية",
+  "link": "https://t.me/almayadeen/413781",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 10,
+  "ts": "2027-01-02T15:22:07+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "غزة: مراسل الميادين: مصابون من جراء اعتداء طائرة مسيّرة إسرائيلية على مواطنين في بيت لاهيا شمالي القطاع",
+  "link": "https://t.me/almayadeen/413780",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 1340,
+  "ts": "2027-01-02T15:21:04+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ الإعلام الأمني العراقي: 28 شهيدا و120 مصابا من القوات الأمنية والمدنيين إثر الاعتداءات على البلاد\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528349",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 93,
+  "ts": "2027-01-02T15:20:47+04:00"
+ },
+ {
+  "channel": "newnewsontelegram",
+  "text": "عاجل:\nالأردن يعلن التعامل مع 18 بلاغ لسقوط شظايا وأجسام متساقطة دون إصابات.",
+  "link": "https://t.me/newnewsontelegram/34954",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 31,
+  "ts": "2027-01-02T15:20:45+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "إيران: التلفزيون الإيراني: العدوان يستهدف مجمّعات كارون ومارون وبندر الإمام الخميني ورازي للبتروكيماويات في رماهشه في خوزستان",
+  "link": "https://t.me/almayadeen/413779",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 1640,
+  "ts": "2027-01-02T15:20:33+04:00"
+ },
+ {
+  "channel": "newnewsontelegram",
+  "text": "‏الإمارات تعلن تعليق الدراسة في جميع أنحاء الدولة.",
+  "link": "https://t.me/newnewsontelegram/34953",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 34,
+  "ts": "2027-01-02T15:20:19+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "العراق: الأمين العام لكتائب حزب الله أحمد الحميداوي: اعتداءات العدو الصهيو - أميركي وانتهاك سيادة العراق تشكّل برهاناً دامغاً على صوابية خيار المقاومة",
+  "link": "https://t.me/almayadeen/413778",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 1640,
+  "ts": "2027-01-02T15:20:17+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | الإعلام الأمني العراقي: 28 قتيلا و120 مصابا من القوات الأمنية والمدنيين إثر الاعتداءات على البلاد",
+  "link": "https://t.me/AjaNews/530435",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 4090,
+  "ts": "2027-01-02T15:19:45+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | إذاعة الجيش الإسرائيلي: الهجوم على منشأة نطنز يمثل المرحلة الثالثة من الحملة العسكرية ضد #إيران",
+  "link": "https://t.me/AjaNews/530434",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 7120,
+  "ts": "2027-01-02T15:18:50+04:00"
+ },
+ {
+  "channel": "QudsN",
+  "text": "الأمين العام لكتائب حزب الله في العراق، الحاج أبو حسين الحميداوي:\n- الاعتداءات الآثمة التي أقدم عليها العدو الصهيوأميركي مجدداً، وانتهكت سيادة العراق، وطالت أماكن مقدسة ومواقع مدنية وأخرى خاضعة لإشراف الدولة، وأسفرت عن سقوط عدد كبير من الشهداء والجرحى في مناطق مختلفة من البلاد، تشكّل برهاناً دامغاً على صوابية خيار المقاومة وضرورته؛ فقد تجلّت همجية العدو ونكثه للعهود، كما عهدناه، واقعاً ملموساً لا يقبل الشك.\n- ما تلك الحملات التي تعرّضت لها المقاومة خلال الأشهر الماضية، من إساءات وافتراءات ومساعٍ للتشويه والتسقيط، إلا مقدمات لارتكاب عدوان جديد يستهدف العراق، فضلاً عن الجمهورية الإسلامية في إيران.\n- قرار الانخراط في هذه المواجهة لم يُحسم لدينا بعد، التزاماً منا بمقتضيات قرار اللجنة الرباعية التي أُنشئت للعمل المشترك وصياغة الموقف الملائم في حينه.",
+  "link": "https://t.me/QudsN/761929",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 1540,
+  "ts": "2027-01-02T15:18:49+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ هيئة الإذاعة والتلفزيون الإيرانية: تعرّض مجمّعات كارون ومارون ورازي للبتروكيماويات في ماهشهر ومیناء الإمام الخميني لعدوان\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528348",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 307,
+  "ts": "2027-01-02T15:18:20+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | الوكالة الدولية للطاقة الذرية: إيران أبلغتنا بعدم تسجيل أي ارتفاع بمستوى الإشعاع في المجمع النووي بأصفهان بعد تعرضه لهجمات",
+  "link": "https://t.me/AjaNews/530433",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 9180,
+  "ts": "2027-01-02T15:17:20+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ هيئة الإذاعة والتلفزيون الإيرانية: يتعارض هذا العمل مع القوانين والالتزامات الدولية بما في ذلك معاهدة عدم انتشار الأسلحة النووية (NPT) وسائر القواعد والمتطلبات المتعلقة بالسلامة والأمن النوويين\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528347",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 339,
+  "ts": "2027-01-02T15:17:16+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "وكالة الطاقة الذرية: لم يسجل ارتفاع في مستويات الإشعاع خارج الموقع وفقاً لإيران",
+  "link": "https://t.me/almayadeen/413777",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 4320,
+  "ts": "2027-01-02T15:16:41+04:00"
+ },
+ {
+  "channel": "PressTV",
+  "text": "◀️ بحسب نوار فائق من قناة Press TV، استهدفت الضربات الأمريكية مواقع الحشد الشعبي في جميع أنحاء العراق، بما في ذلك مواقع بالقرب من مرقد الإمام الحسين في كربلاء.\n@برس تي في",
+  "link": "https://t.me/presstv/221580",
+  "image": "https://cdn4.telesco.pe/file/hPlexhYzT3jagl9LRT5d9XPOgImylXh7rvfsa7o0z66MZ2Xpky0DfNU1thBj63xPUZBxhhEGRz3MniAzuQAM0sGI9CLWG5hE7wRHpb1ffW35tEIVPcNFPakQHqooeizO4avmYVdW_vMhQzrhj9491Kqn9Uj1ijjbCaDBiJA0J9uoATyBCYbnOn0D7IFlcXUmWLObmSsas0w8R3Fyye0l8rKSnZZy2v-l-ANZOzZBubNecOQ3wulDMJytGfkJDVOfETtLcxiaM0NbjVBVqmvWT8WLAfGd7DPZywjLI1UmuQUYI7nzoUDl-FK0t138dFNGQHVCnBeiN3p22sjCHAuWDQ",
+  "video": true,
+  "playable": true,
+  "duration": "1:04",
+  "views": 722,
+  "ts": "2027-01-02T15:16:35+04:00",
+  "original": "▶️ According to Press TV's Nawar Faeq, US strikes targeted Popular Mobilization positions across Iraq, including locations near the Holy Shrine of Imam Hossein in Karbala.\n@PressTV",
+  "translated": true
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ هيئة الإذاعة والتلفزيون الإيرانية: تعرّض مجمّع الشهيد أحمدي روشن لتخصيب اليورانيوم في نطنز ظهر اليوم لعدوان أمريكي صهيوني\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528346",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 370,
+  "ts": "2027-01-02T15:16:30+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "الطاقة الذرية: تلقينا إخطاراً منفصلاً من إيران حول تعرض مجمع أصفهان النووي لـ \"هجمات جوية وصاروخية\" في وقت مبكر من صباح اليوم",
+  "link": "https://t.me/almayadeen/413776",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 5630,
+  "ts": "2027-01-02T15:15:07+04:00"
+ },
+ {
   "channel": "alakhbar_news",
   "text": "وكالة «فارس» الإيرانية: العدوان الأميركي ـ الصهيوني يستهدف مجمّعات بندر الإمام وكارون للبتروكيماويات في ماهشهر ومجمّع البتروكيماويات في مدينة آبادان بمحافظة خوزستان جنوب غربي إيران",
   "link": "https://t.me/alakhbar_news/104883",
@@ -7,8 +207,19 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 39,
+  "views": 422,
   "ts": "2027-01-02T15:14:54+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "إيران: اللواء وحيدي: الشهيد باقري كني من الشخصيات المؤثرة في مجال الدبلوماسية وصون حقوق البلاد ومصالحها الوطنية",
+  "link": "https://t.me/almayadeen/413775",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 5620,
+  "ts": "2027-01-02T15:14:39+04:00"
  },
  {
   "channel": "QudsN",
@@ -18,7 +229,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 7,
+  "views": 3070,
   "ts": "2027-01-02T15:14:00+04:00"
  },
  {
@@ -29,7 +240,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 97,
+  "views": 465,
   "ts": "2027-01-02T15:13:11+04:00"
  },
  {
@@ -40,7 +251,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 933,
+  "views": 3390,
   "ts": "2027-01-02T15:12:37+04:00"
  },
  {
@@ -51,7 +262,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1330,
+  "views": 6980,
   "ts": "2027-01-02T15:12:10+04:00"
  },
  {
@@ -62,7 +273,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1550,
+  "views": 3400,
   "ts": "2027-01-02T15:11:45+04:00"
  },
  {
@@ -73,7 +284,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2640,
+  "views": 8290,
   "ts": "2027-01-02T15:11:38+04:00"
  },
  {
@@ -84,7 +295,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 189,
+  "views": 527,
   "ts": "2027-01-02T15:11:34+04:00"
  },
  {
@@ -95,7 +306,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2640,
+  "views": 8290,
   "ts": "2027-01-02T15:11:21+04:00"
  },
  {
@@ -106,7 +317,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 336,
+  "views": 1150,
   "ts": "2027-01-02T15:11:13+04:00",
   "original": "Iran’s Fordow uranium enrichment facility targeted in US-Israeli attacks\nThe Atomic Energy Organization of Iran (AEOI) says the Shahid Ali-Mohammadi (Fordow) uranium enrichment facility in the north-central province of Qom has been hit in the latest wave of US-Israeli military assaults on the country.\n@PressTV",
   "translated": true
@@ -119,7 +330,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 190,
+  "views": 527,
   "ts": "2027-01-02T15:11:11+04:00"
  },
  {
@@ -130,7 +341,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 7090,
+  "views": 16300,
   "ts": "2027-01-02T15:10:50+04:00"
  },
  {
@@ -141,7 +352,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 252,
+  "views": 558,
   "ts": "2027-01-02T15:10:21+04:00"
  },
  {
@@ -152,7 +363,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 351,
+  "views": 629,
   "ts": "2027-01-02T15:09:55+04:00"
  },
  {
@@ -163,7 +374,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 46,
+  "views": 102,
   "ts": "2027-01-02T15:09:48+04:00"
  },
  {
@@ -174,7 +385,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 373,
+  "views": 586,
   "ts": "2027-01-02T15:09:15+04:00"
  },
  {
@@ -185,7 +396,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 10200,
+  "views": 20400,
   "ts": "2027-01-02T15:08:50+04:00"
  },
  {
@@ -196,7 +407,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 371,
+  "views": 583,
   "ts": "2027-01-02T15:08:45+04:00"
  },
  {
@@ -207,7 +418,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4310,
+  "views": 9600,
   "ts": "2027-01-02T15:08:14+04:00"
  },
  {
@@ -218,7 +429,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4310,
+  "views": 9600,
   "ts": "2027-01-02T15:07:59+04:00"
  },
  {
@@ -229,7 +440,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5610,
+  "views": 9600,
   "ts": "2027-01-02T15:07:48+04:00"
  },
  {
@@ -240,7 +451,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 799,
+  "views": 1400,
   "ts": "2027-01-02T15:07:34+04:00",
   "original": "In Pictures: Aftermath of US-Israeli attack on residential areas in Mashhad\nUS-Israeli attacks have struck residential areas in the northeastern Iranian city of Mashhad, killing and injuring dozens of civilians and leaving a trail of destruction in the latest assault on civilian-populated areas.\n@PressTV",
   "translated": true
@@ -253,7 +464,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 433,
+  "views": 585,
   "ts": "2027-01-02T15:07:24+04:00"
  },
  {
@@ -264,7 +475,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2520,
+  "views": 4050,
   "ts": "2027-01-02T15:06:56+04:00"
  },
  {
@@ -275,7 +486,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 13200,
+  "views": 22400,
   "ts": "2027-01-02T15:06:49+04:00"
  },
  {
@@ -286,7 +497,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 578,
+  "views": 762,
   "ts": "2027-01-02T15:06:22+04:00"
  },
  {
@@ -297,7 +508,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 568,
+  "views": 750,
   "ts": "2027-01-02T15:05:51+04:00"
  },
  {
@@ -308,7 +519,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6940,
+  "views": 10900,
   "ts": "2027-01-02T15:05:45+04:00"
  },
  {
@@ -319,7 +530,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 14200,
+  "views": 21400,
   "ts": "2027-01-02T15:04:44+04:00"
  },
  {
@@ -330,7 +541,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 492,
+  "views": 614,
   "ts": "2027-01-02T15:04:34+04:00"
  },
  {
@@ -341,7 +552,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16300,
+  "views": 23400,
   "ts": "2027-01-02T15:03:49+04:00"
  },
  {
@@ -352,7 +563,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8280,
+  "views": 11200,
   "ts": "2027-01-02T15:03:21+04:00"
  },
  {
@@ -363,7 +574,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 523,
+  "views": 646,
   "ts": "2027-01-02T15:02:54+04:00"
  },
  {
@@ -374,7 +585,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 17300,
+  "views": 23400,
   "ts": "2027-01-02T15:02:49+04:00"
  },
  {
@@ -385,7 +596,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4150,
+  "views": 5080,
   "ts": "2027-01-02T15:02:36+04:00"
  },
  {
@@ -396,7 +607,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 17300,
+  "views": 24400,
   "ts": "2027-01-02T15:01:49+04:00"
  },
  {
@@ -407,7 +618,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4010,
+  "views": 4930,
   "ts": "2027-01-02T15:01:01+04:00"
  },
  {
@@ -418,7 +629,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 742,
+  "views": 887,
   "ts": "2027-01-02T15:00:02+04:00"
  },
  {
@@ -429,7 +640,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1420,
+  "views": 1870,
   "ts": "2027-01-02T14:59:53+04:00",
   "original": "US-Israeli enemy attacks Abadan oil refinery in southwestern Iran, Khuzestan’s Deputy Governor for Security and Law Enforcement Affairs confirms.\n@PressTV",
   "translated": true
@@ -442,7 +653,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 742,
+  "views": 849,
   "ts": "2027-01-02T14:59:53+04:00"
  },
  {
@@ -453,7 +664,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 616,
+  "views": 738,
   "ts": "2027-01-02T14:59:34+04:00"
  },
  {
@@ -464,7 +675,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 24400,
+  "views": 30500,
   "ts": "2027-01-02T14:59:14+04:00"
  },
  {
@@ -475,7 +686,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 9890,
+  "views": 12600,
   "ts": "2027-01-02T14:58:29+04:00"
  },
  {
@@ -486,7 +697,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 9620,
+  "views": 12600,
   "ts": "2027-01-02T14:58:10+04:00"
  },
  {
@@ -497,7 +708,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4530,
+  "views": 5150,
   "ts": "2027-01-02T14:57:31+04:00"
  },
  {
@@ -508,7 +719,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 25400,
+  "views": 32500,
   "ts": "2027-01-02T14:57:14+04:00"
  },
  {
@@ -519,7 +730,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 706,
+  "views": 828,
   "ts": "2027-01-02T14:56:39+04:00"
  },
  {
@@ -530,7 +741,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 706,
+  "views": 828,
   "ts": "2027-01-02T14:55:50+04:00"
  },
  {
@@ -541,7 +752,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 736,
+  "views": 829,
   "ts": "2027-01-02T14:55:03+04:00"
  },
  {
@@ -552,7 +763,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 737,
+  "views": 830,
   "ts": "2027-01-02T14:54:17+04:00"
  },
  {
@@ -563,7 +774,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 26400,
+  "views": 31500,
   "ts": "2027-01-02T14:53:48+04:00"
  },
  {
@@ -574,7 +785,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 11300,
+  "views": 13900,
   "ts": "2027-01-02T14:53:44+04:00"
  },
  {
@@ -585,7 +796,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 26500,
+  "views": 31600,
   "ts": "2027-01-02T14:53:18+04:00"
  },
  {
@@ -596,7 +807,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1880,
+  "views": 2180,
   "ts": "2027-01-02T14:52:01+04:00",
   "original": "US-Israeli enemy strikes residential building in Bandar Abbas, southern Iran\n🔹 Hormozgan Province’s Deputy Governor reported that a residential building in Bandar Abbas was struck, with debris removal operations underway.\n@PressTV",
   "translated": true
@@ -609,7 +820,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 27500,
+  "views": 32500,
   "ts": "2027-01-02T14:51:43+04:00"
  },
  {
@@ -620,7 +831,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 767,
+  "views": 859,
   "ts": "2027-01-02T14:50:37+04:00"
  },
  {
@@ -631,7 +842,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 27500,
+  "views": 32500,
   "ts": "2027-01-02T14:49:48+04:00"
  },
  {
@@ -642,7 +853,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 12600,
+  "views": 15200,
   "ts": "2027-01-02T14:49:09+04:00"
  },
  {
@@ -653,7 +864,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5450,
+  "views": 6360,
   "ts": "2027-01-02T14:48:29+04:00"
  },
  {
@@ -664,7 +875,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 798,
+  "views": 859,
   "ts": "2027-01-02T14:48:26+04:00"
  },
  {
@@ -675,7 +886,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2130,
+  "views": 2370,
   "ts": "2027-01-02T14:47:41+04:00",
   "original": "US-Israeli aggression will fail; Iran will defend itself with full force: FM\nForeign Minister Abbas Araghchi has expressed confidence that the new round unprovoked American-Israeli aggression against Iran will fail, pledging that the Islamic Republic will use its full capacity to defend itself against the aggressors.\n@PressTV",
   "translated": true
@@ -688,7 +899,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 13600,
+  "views": 15200,
   "ts": "2027-01-02T14:47:29+04:00"
  },
  {
@@ -699,7 +910,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5840,
+  "views": 6450,
   "ts": "2027-01-02T14:46:35+04:00"
  },
  {
@@ -710,7 +921,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31500,
+  "views": 34600,
   "ts": "2027-01-02T14:46:18+04:00"
  },
  {
@@ -721,7 +932,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 857,
+  "views": 918,
   "ts": "2027-01-02T14:44:28+04:00"
  },
  {
@@ -732,7 +943,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 30500,
+  "views": 34600,
   "ts": "2027-01-02T14:44:18+04:00"
  },
  {
@@ -743,7 +954,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5500,
+  "views": 6110,
   "ts": "2027-01-02T14:43:58+04:00"
  },
  {
@@ -754,7 +965,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 828,
+  "views": 889,
   "ts": "2027-01-02T14:43:50+04:00"
  },
  {
@@ -765,7 +976,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 768,
+  "views": 859,
   "ts": "2027-01-02T14:43:33+04:00"
  },
  {
@@ -776,7 +987,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 765,
+  "views": 826,
   "ts": "2027-01-02T14:42:36+04:00"
  },
  {
@@ -787,7 +998,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31500,
+  "views": 34600,
   "ts": "2027-01-02T14:42:17+04:00"
  },
  {
@@ -798,7 +1009,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 733,
+  "views": 794,
   "ts": "2027-01-02T14:42:12+04:00"
  },
  {
@@ -809,7 +1020,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 736,
+  "views": 767,
   "ts": "2027-01-02T14:41:47+04:00"
  },
  {
@@ -820,7 +1031,7 @@
   "video": true,
   "playable": false,
   "duration": "1:42",
-  "views": 1100,
+  "views": 1170,
   "ts": "2027-01-02T14:41:38+04:00"
  },
  {
@@ -831,7 +1042,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5470,
+  "views": 6080,
   "ts": "2027-01-02T14:41:32+04:00"
  },
  {
@@ -842,7 +1053,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 32500,
+  "views": 35600,
   "ts": "2027-01-02T14:40:47+04:00"
  },
  {
@@ -853,7 +1064,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31500,
+  "views": 34600,
   "ts": "2027-01-02T14:40:17+04:00"
  },
  {
@@ -864,7 +1075,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 735,
+  "views": 796,
   "ts": "2027-01-02T14:39:58+04:00"
  },
  {
@@ -875,7 +1086,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 15200,
+  "views": 16600,
   "ts": "2027-01-02T14:39:51+04:00"
  },
  {
@@ -886,7 +1097,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31500,
+  "views": 34600,
   "ts": "2027-01-02T14:39:48+04:00"
  },
  {
@@ -897,7 +1108,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2500,
+  "views": 2800,
   "ts": "2027-01-02T14:39:37+04:00",
   "original": "An OSINT account has published a map of locations targeted in Iranian retaliatory strikes as of this morning.\n@PressTV",
   "translated": true
@@ -910,7 +1121,7 @@
   "video": true,
   "playable": false,
   "duration": "0:26",
-  "views": 5460,
+  "views": 6080,
   "ts": "2027-01-02T14:39:28+04:00"
  },
  {
@@ -921,7 +1132,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 15300,
+  "views": 16900,
   "ts": "2027-01-02T14:37:37+04:00"
  },
  {
@@ -932,7 +1143,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31500,
+  "views": 34600,
   "ts": "2027-01-02T14:37:17+04:00"
  },
  {
@@ -943,7 +1154,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 735,
+  "views": 767,
   "ts": "2027-01-02T14:37:13+04:00"
  },
  {
@@ -954,7 +1165,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 704,
+  "views": 735,
   "ts": "2027-01-02T14:36:53+04:00"
  },
  {
@@ -965,7 +1176,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31500,
+  "views": 34600,
   "ts": "2027-01-02T14:36:47+04:00"
  },
  {
@@ -976,7 +1187,7 @@
   "video": true,
   "playable": false,
   "duration": "1:07",
-  "views": 5370,
+  "views": 5680,
   "ts": "2027-01-02T14:36:41+04:00"
  },
  {
@@ -987,7 +1198,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 30500,
+  "views": 32500,
   "ts": "2027-01-02T14:36:17+04:00"
  },
  {
@@ -998,7 +1209,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 704,
+  "views": 764,
   "ts": "2027-01-02T14:35:50+04:00"
  },
  {
@@ -1009,7 +1220,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 30500,
+  "views": 32600,
   "ts": "2027-01-02T14:35:47+04:00"
  },
  {
@@ -1020,7 +1231,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 736,
+  "views": 826,
   "ts": "2027-01-02T14:35:21+04:00"
  },
  {
@@ -1031,7 +1242,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 707,
+  "views": 800,
   "ts": "2027-01-02T14:34:34+04:00"
  },
  {
@@ -1042,7 +1253,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1090,
+  "views": 1130,
   "ts": "2027-01-02T14:34:07+04:00"
  },
  {
@@ -1053,7 +1264,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5390,
+  "views": 5700,
   "ts": "2027-01-02T14:34:04+04:00"
  },
  {
@@ -1064,7 +1275,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 15500,
+  "views": 17900,
   "ts": "2027-01-02T14:34:01+04:00"
  },
  {
@@ -1075,7 +1286,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 709,
+  "views": 802,
   "ts": "2027-01-02T14:33:28+04:00"
  },
  {
@@ -1086,7 +1297,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1080,
+  "views": 1150,
   "ts": "2027-01-02T14:33:17+04:00"
  },
  {
@@ -1097,7 +1308,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33600,
+  "views": 36600,
   "ts": "2027-01-02T14:32:47+04:00"
  },
  {
@@ -1108,7 +1319,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 708,
+  "views": 769,
   "ts": "2027-01-02T14:32:31+04:00"
  },
  {
@@ -1119,7 +1330,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 30500,
+  "views": 32600,
   "ts": "2027-01-02T14:31:47+04:00"
  },
  {
@@ -1130,7 +1341,7 @@
   "video": true,
   "playable": true,
   "duration": "0:27",
-  "views": 5920,
+  "views": 6530,
   "ts": "2027-01-02T14:31:38+04:00"
  },
  {
@@ -1141,7 +1352,7 @@
   "video": true,
   "playable": true,
   "duration": "1:22",
-  "views": 2710,
+  "views": 2950,
   "ts": "2027-01-02T14:30:50+04:00",
   "original": "▶️ Press TV’s Humaira Ahad says Iran has endured decades of Western sanctions, political pressure, and other destabilising measures, but these efforts have failed to undermine the Islamic Republic.\n@PressTV",
   "translated": true
@@ -1154,7 +1365,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 739,
+  "views": 769,
   "ts": "2027-01-02T14:30:13+04:00"
  },
  {
@@ -1165,7 +1376,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16500,
+  "views": 17900,
   "ts": "2027-01-02T14:30:03+04:00"
  },
  {
@@ -1176,7 +1387,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 30500,
+  "views": 32600,
   "ts": "2027-01-02T14:29:47+04:00"
  },
  {
@@ -1187,7 +1398,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16600,
+  "views": 17900,
   "ts": "2027-01-02T14:29:10+04:00"
  },
  {
@@ -1198,52 +1409,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16600,
+  "views": 17900,
   "ts": "2027-01-02T14:28:54+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴 عاجل\n⭕️ وزير الخارجية العُماني يعرب لعراقجي عن قلقه البالغ إزاء تداعيات انتهاك سيادة إيران الوطنية وسلامة أراضيها\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528313",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 737,
-  "ts": "2027-01-02T14:28:33+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴 عاجل\n⭕️ وزير الخارجية العُماني لعراقجي: سلطنة عُمان لن تدخر جهداً للمساعدة في الحيلولة دون تصعيد الأوضاع\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528314",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 740,
-  "ts": "2027-01-02T14:28:33+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴 عاجل\n⭕️ عراقجي لنظيره العماني: إيران ستستهدف في إطار دفاعها عن نفسها مصادر العدوان والقواعد والمنشآت والمصالح الأمريكية\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528311",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 708,
-  "ts": "2027-01-02T14:28:32+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴 عاجل\n⭕️ الخارجية الإيرانية: وزير الخارجية العُماني يدين في محادثة هاتفية مع عراقجي الهجمات العدوانية على إيران\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528312",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 708,
-  "ts": "2027-01-02T14:28:32+04:00"
  },
  {
   "channel": "almayadeen",
@@ -1253,7 +1420,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16500,
+  "views": 17900,
   "ts": "2027-01-02T14:28:31+04:00"
  },
  {
@@ -1264,7 +1431,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5890,
+  "views": 5910,
   "ts": "2027-01-02T14:27:44+04:00"
  },
  {
@@ -1275,7 +1442,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2840,
+  "views": 3080,
   "ts": "2027-01-02T14:26:28+04:00",
   "original": "Iran calls for emergency UN Security Council session over US-Israeli aggression\nIran’s ambassador and permanent representative to the UN has demanded a Security Council session to be convened with Iran’s participation to address the latest round of US-Israeli aggression against the country.\n@PressTV",
   "translated": true
@@ -1288,7 +1455,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6420,
+  "views": 6730,
   "ts": "2027-01-02T14:24:31+04:00"
  },
  {
@@ -1299,7 +1466,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16500,
+  "views": 17900,
   "ts": "2027-01-02T14:24:25+04:00"
  },
  {
@@ -1310,7 +1477,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16500,
+  "views": 17900,
   "ts": "2027-01-02T14:22:29+04:00"
  },
  {
@@ -1321,7 +1488,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6420,
+  "views": 6430,
   "ts": "2027-01-02T14:22:09+04:00"
  },
  {
@@ -1332,7 +1499,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 34600,
+  "views": 35600,
   "ts": "2027-01-02T14:20:46+04:00"
  },
  {
@@ -1343,7 +1510,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33600,
+  "views": 35600,
   "ts": "2027-01-02T14:19:51+04:00"
  },
  {
@@ -1354,7 +1521,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5950,
+  "views": 6260,
   "ts": "2027-01-02T14:19:45+04:00"
  },
  {
@@ -1365,7 +1532,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6440,
+  "views": 6750,
   "ts": "2027-01-02T14:18:45+04:00"
  },
  {
@@ -1376,7 +1543,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3210,
+  "views": 3450,
   "ts": "2027-01-02T14:17:23+04:00",
   "original": "Dr. Ali Bagheri Kani, Deputy Secretary of Iran’s Supreme National Security Council, martyred in US-Israeli attacks.\n@PressTV",
   "translated": true
@@ -1389,7 +1556,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33600,
+  "views": 35600,
   "ts": "2027-01-02T14:17:21+04:00"
  },
  {
@@ -1400,7 +1567,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33600,
+  "views": 35600,
   "ts": "2027-01-02T14:16:46+04:00"
  },
  {
@@ -1411,7 +1578,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16600,
+  "views": 17900,
   "ts": "2027-01-02T14:16:41+04:00"
  },
  {
@@ -1422,7 +1589,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6510,
+  "views": 6820,
   "ts": "2027-01-02T14:15:20+04:00"
  },
  {
@@ -1433,7 +1600,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1280,
+  "views": 1350,
   "ts": "2027-01-02T14:15:02+04:00"
  },
  {
@@ -1444,7 +1611,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16900,
+  "views": 17900,
   "ts": "2027-01-02T14:12:50+04:00"
  },
  {
@@ -1455,7 +1622,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 35600,
+  "views": 38600,
   "ts": "2027-01-02T14:12:15+04:00"
  },
  {
@@ -1466,7 +1633,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16600,
+  "views": 17900,
   "ts": "2027-01-02T14:12:08+04:00"
  },
  {
@@ -1477,19 +1644,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16500,
+  "views": 17900,
   "ts": "2027-01-02T14:10:48+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | الرئيس العراقي: ندين بشدة الاعتداءات على مناطق في البلاد والتي أسفرت عن مقتل عدد من المواطنين",
-  "link": "https://t.me/AjaNews/530401",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 35600,
-  "ts": "2027-01-02T14:10:46+04:00"
  },
  {
   "channel": "almayadeen",
@@ -1499,7 +1655,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16500,
+  "views": 17800,
   "ts": "2027-01-02T14:10:29+04:00"
  },
  {
@@ -1510,7 +1666,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1290,
+  "views": 1330,
   "ts": "2027-01-02T14:10:27+04:00"
  },
  {
@@ -1521,7 +1677,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1290,
+  "views": 1300,
   "ts": "2027-01-02T14:10:18+04:00"
  },
  {
@@ -1532,30 +1688,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1250,
+  "views": 1290,
   "ts": "2027-01-02T14:10:07+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | موقع واللا عن مسؤول إسرائيلي: المبنى الذي مكث فيه خامنئي دمر بالكامل والنتائج تبدو جيدة وننتظر تأكيدا نهائيا",
-  "link": "https://t.me/AjaNews/530400",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 39700,
-  "ts": "2027-01-02T14:08:50+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | بيان مشترك لرئيسة المفوضية الأوروبية ورئيس المجلس الأوروبي: حرية الملاحة وأمن الطاقة لهما تأثير مباشر على صناعتنا الأوروبية وسبل عيشنا",
-  "link": "https://t.me/AjaNews/530399",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 35600,
-  "ts": "2027-01-02T14:07:45+04:00"
  },
  {
   "channel": "QudsN",
@@ -1565,19 +1699,8 @@
   "video": true,
   "playable": false,
   "duration": "3:31",
-  "views": 6900,
+  "views": 6910,
   "ts": "2027-01-02T14:07:16+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | بيان مشترك لرئيسة المفوضية الأوروبية ورئيس المجلس الأوروبي: ندعو للعودة إلى الدبلوماسية لمعالجة برامج #إيران النووية والصاروخية",
-  "link": "https://t.me/AjaNews/530397",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 35600,
-  "ts": "2027-01-02T14:06:45+04:00"
  },
  {
   "channel": "QudsN",
@@ -1587,7 +1710,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6930,
+  "views": 7240,
   "ts": "2027-01-02T14:06:26+04:00"
  },
  {
@@ -1598,7 +1721,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 16800,
+  "views": 18200,
   "ts": "2027-01-02T14:02:33+04:00"
  },
  {
@@ -1609,7 +1732,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1340,
+  "views": 1380,
   "ts": "2027-01-02T14:01:40+04:00"
  },
  {
@@ -1620,7 +1743,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3670,
+  "views": 3850,
   "ts": "2027-01-02T14:01:31+04:00",
   "original": "Iranian Armed Forces will not leave evildoers unpunished: Military spox\nIran started retaliatory strikes on several key sites in Israeli-occupied territories and US bases across the region, says the spokesperson of Khatam al-Anbiya Central Headquarters Colonel Ebrahim Zolfaghari, adding that the Iranian Armed Forces will not leave Washington and Tel Aviv unpunished.\n@PressTV",
   "translated": true
@@ -1633,7 +1756,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1080,
+  "views": 1120,
   "ts": "2027-01-02T14:00:33+04:00"
  },
  {
@@ -1644,19 +1767,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1110,
+  "views": 1120,
   "ts": "2027-01-02T14:00:25+04:00"
- },
- {
-  "channel": "almayadeen",
-  "text": "ألمانيا: المتحدث باسم الحكومة: ينبغي على أميركا وإيران العودة سريعاً إلى المفاوضات الدبلوماسية",
-  "link": "https://t.me/almayadeen/413746",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 16900,
-  "ts": "2027-01-02T13:59:09+04:00"
  },
  {
   "channel": "QudsN",
@@ -1666,41 +1778,8 @@
   "video": true,
   "playable": false,
   "duration": "1:25",
-  "views": 7910,
+  "views": 8210,
   "ts": "2027-01-02T13:57:34+04:00"
- },
- {
-  "channel": "almayadeen",
-  "text": "إيران: العدوان الأميركي الإسرائيلي استهدف فجر اليوم هيئة الإذاعة والتلفزيون في محافظة أذربيجان الشرقية",
-  "link": "https://t.me/almayadeen/413745",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 16900,
-  "ts": "2027-01-02T13:57:10+04:00"
- },
- {
-  "channel": "almayadeen",
-  "text": "إيران: العدوان الأميركي الإسرائيلي استهدف فجر اليوم مطارات مهرآباد وبيام وأصفهان وتشابهار وكنارك",
-  "link": "https://t.me/almayadeen/413744",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 16500,
-  "ts": "2027-01-02T13:56:51+04:00"
- },
- {
-  "channel": "almayadeen",
-  "text": "العراق: مراسل الميادين: سماع دوي انفجار جديد في أجواء كربلاء جنوب بغداد",
-  "link": "https://t.me/almayadeen/413743",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 16500,
-  "ts": "2027-01-02T13:56:26+04:00"
  },
  {
   "channel": "PressTV",
@@ -1710,21 +1789,10 @@
   "video": true,
   "playable": true,
   "duration": "0:19",
-  "views": 3780,
+  "views": 3930,
   "ts": "2027-01-02T13:55:46+04:00",
   "original": "▶️ Video shows the moment a US-Israeli enemy missile strikes Kadhimiya, northwestern Baghdad, as panicked residents scream and flee.\n@PressTV",
   "translated": true
- },
- {
-  "channel": "almayadeen",
-  "text": "فلسطين المحتلة: أبو عبيدة: أراد المعتدون أن يفتتحوا العام بإخضاع إيران واستكمال مخططاتهم للقضاء على قوى أمتنا الحية لكنهم أخطأوا في حساباتهم",
-  "link": "https://t.me/almayadeen/413742",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 16500,
-  "ts": "2027-01-02T13:55:32+04:00"
  },
  {
   "channel": "alakhbar_news",
@@ -1734,30 +1802,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1210,
+  "views": 1240,
   "ts": "2027-01-02T13:52:35+04:00"
- },
- {
-  "channel": "almayadeen",
-  "text": "فلسطين المحتلة: أبو عبيدة: نحن على ثقة بأن القوات الإيرانية وحرس الثورة سيُلقّنان المعتدين دروساً قاسية",
-  "link": "https://t.me/almayadeen/413741",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 16500,
-  "ts": "2027-01-02T13:52:11+04:00"
- },
- {
-  "channel": "almayadeen",
-  "text": "فلسطين المحتلة: أبو عبيدة: نحن على ثقة بأنّ هذا الإجرام لن يزيد الجمهورية إلا قوة وصلابة وتلاحماً بين الشعب وقيادته",
-  "link": "https://t.me/almayadeen/413740",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 16500,
-  "ts": "2027-01-02T13:52:00+04:00"
  },
  {
   "channel": "QudsN",
@@ -1767,7 +1813,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8030,
+  "views": 8330,
   "ts": "2027-01-02T13:50:50+04:00"
  },
  {
@@ -1778,7 +1824,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3800,
+  "views": 3920,
   "ts": "2027-01-02T13:50:42+04:00",
   "original": "Islamic Jihad: Iran’s retaliation will thwart fresh US-Israeli aggression\nThe Palestinian Islamic Jihad resistance movement has denounced the latest US-Israeli aggression against Iran, stressing that Iran's swift retaliatory operations will thwart the aggressors’ renewed onslaught.\n@PressTV",
   "translated": true
@@ -1791,7 +1837,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8360,
+  "views": 8370,
   "ts": "2027-01-02T13:49:34+04:00"
  },
  {
@@ -1802,7 +1848,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1200,
+  "views": 1210,
   "ts": "2027-01-02T13:49:09+04:00"
  },
  {
@@ -1813,7 +1859,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1170,
+  "views": 1210,
   "ts": "2027-01-02T13:48:59+04:00"
  },
  {
@@ -1824,7 +1870,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1170,
+  "views": 1210,
   "ts": "2027-01-02T13:48:48+04:00"
  },
  {
@@ -1835,7 +1881,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 7550,
+  "views": 7870,
   "ts": "2027-01-02T13:48:43+04:00"
  },
  {
@@ -1846,7 +1892,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1210,
+  "views": 1220,
   "ts": "2027-01-02T13:48:39+04:00"
  },
  {
@@ -1857,7 +1903,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1190,
+  "views": 1220,
   "ts": "2027-01-02T13:48:32+04:00"
  },
  {
@@ -1868,7 +1914,7 @@
   "video": true,
   "playable": true,
   "duration": "0:06",
-  "views": 3860,
+  "views": 3980,
   "ts": "2027-01-02T13:46:59+04:00",
   "original": "▶️ US strikes Karbala again, targeting rescuers and media personnel\nUS forces bombed the same site in the Al-Buwaybat area of holy Karbala again, minutes after the initial strike, while rescue teams and media crews were at the scene covering the incident and helping victims.\n@PressTV",
   "translated": true
@@ -1881,7 +1927,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1240,
+  "views": 1250,
   "ts": "2027-01-02T13:44:22+04:00"
  },
  {
@@ -1892,7 +1938,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 7940,
+  "views": 8250,
   "ts": "2027-01-02T13:41:46+04:00"
  },
  {
@@ -1914,7 +1960,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1280,
+  "views": 1310,
   "ts": "2027-01-02T13:38:45+04:00"
  },
  {
@@ -1925,7 +1971,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4250,
+  "views": 4370,
   "ts": "2027-01-02T13:37:50+04:00",
   "original": "US has suspended security support for vessels seeking to transit the Strait of Hormuz following the resumption of airstrikes against Iran, Bloomberg reports.\nThe US military has warned shipping companies against transiting the strait, saying it cannot currently guarantee the safety of vessels or their crews.\n@PressTV",
   "translated": true
@@ -1949,7 +1995,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8980,
+  "views": 9290,
   "ts": "2027-01-02T13:33:25+04:00"
  },
  {
@@ -2004,7 +2050,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1350,
+  "views": 1380,
   "ts": "2027-01-02T13:31:50+04:00"
  },
  {
@@ -2015,7 +2061,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4070,
+  "views": 4160,
   "ts": "2027-01-02T13:28:22+04:00",
   "original": "🔹 He fails to understand that these lies, like his previous claims, will also be exposed. Nations have awakened, regard the White House leadership and US officials as the most deceitful rulers in history, and will not stop taking to the streets, expressing their outrage at the US army’s killing of children, and demanding the dismantling of its bases in various countries.\n🔹 The issue is clear: an unjustified act of aggression and the merciless killing of civilians, aimed at fulfilling expansionist ambitions and dominating a nation. These ambitions will never be realized. Instead, this aggression will be met with a historic and regret-inducing response, leaving the US president even more trapped and helpless.\n@PressTV",
   "translated": true
@@ -2039,7 +2085,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4150,
+  "views": 4240,
   "ts": "2027-01-02T13:26:27+04:00",
   "original": "IRGC statement following US-Israeli strikes on Iran:\n🔹 The lying US president, who, as always, initiated a war against Iran without any credible justification, has once again resorted to new lies to justify his illegal war and escape the wave of hatred and outrage among American public opinion and people around the world, who have repeatedly expressed their opposition to warmongering in various ways, including in the recent elections.\n🔹 Having realized that the claim that Iran is seeking to build a nuclear bomb has been thoroughly discredited and is no longer effective, he has now come up with new lies, including claims that Iran is developing chemical weapons and plotting to assassinate all American figures.\n@PressTV",
   "translated": true
@@ -2063,7 +2109,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8340,
+  "views": 8350,
   "ts": "2027-01-02T13:24:28+04:00"
  },
  {
@@ -2074,19 +2120,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1410,
+  "views": 1440,
   "ts": "2027-01-02T13:23:00+04:00"
- },
- {
-  "channel": "QudsN",
-  "text": "عاجل| الاحتلال يحذر المستوطنين من موجة صاروخية جديدة قادمة من إيران",
-  "link": "https://t.me/QudsN/761891",
-  "image": "https://cdn4.telesco.pe/file/W3zGx2xiN1kt8bo_dLNX6zZBoezGeoTe1bMyCPp9BweiTzVImA3paX-cPDhGagCYDVUTXKPvQ10RCWpebr6FbnSl943R4hsp_StSewbvw8vt7Z8QVW794TR1QeOx5cB4eRhrYLhIeekBh-iLxuNxzWRD_UM9uin2knBkQyh7cYfMKGbwLCYduDIx851LJk6bcIGVbJRoPtKcKUEHJqe7JNdn4I9Ip5A3eXI3PaB-BmXd96qqyGjTheGTitUFrDOx1AOBy-Ln9xveN3QWXnppxUxPOqBaw5YgSycuVGWxOo9mePN1RizWeA-bN8U6RxhXUygZcv0uVLtOdpfindDJLQ.jpg",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 8250,
-  "ts": "2027-01-02T13:21:17+04:00"
  },
  {
   "channel": "alakhbar_news",
@@ -2096,7 +2131,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1410,
+  "views": 1450,
   "ts": "2027-01-02T13:21:00+04:00"
  },
  {
@@ -2107,7 +2142,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1470,
+  "views": 1510,
   "ts": "2027-01-02T13:13:13+04:00"
  },
  {
@@ -2118,7 +2153,7 @@
   "video": true,
   "playable": true,
   "duration": "2:19",
-  "views": 4400,
+  "views": 4490,
   "ts": "2027-01-02T13:08:27+04:00",
   "original": "▶️ Press TV's Marzieh Hashemi describes the remarkable presence and unity of ordinary Iranians in the streets during wartime, emphasizing their determination to support and protect their country despite ongoing attacks.",
   "translated": true
@@ -2131,7 +2166,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1600,
+  "views": 1630,
   "ts": "2027-01-02T13:08:05+04:00"
  },
  {
@@ -2142,7 +2177,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1430,
+  "views": 1460,
   "ts": "2027-01-02T13:06:54+04:00"
  },
  {
@@ -2153,7 +2188,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1470,
+  "views": 1500,
   "ts": "2027-01-02T13:05:08+04:00"
  },
  {
@@ -2164,7 +2199,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4540,
+  "views": 4690,
   "ts": "2027-01-02T13:01:22+04:00",
   "original": "IRGC Commander-in-Chief Major General Ahmad Vahidi:\n“Once again, we will hear you pleading and begging for the war to end. But with trust in Almighty God, only the Iranian people will determine when the war ends.”\n@PressTV",
   "translated": true
@@ -2177,7 +2212,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4540,
+  "views": 4630,
   "ts": "2027-01-02T12:56:30+04:00",
   "original": "Scenes from the holy city of Karbala following the US-Israeli aggression.\n@PressTV",
   "translated": true
@@ -2190,22 +2225,9 @@
   "video": true,
   "playable": true,
   "duration": "0:08",
-  "views": 4250,
+  "views": 4310,
   "ts": "2027-01-02T12:50:53+04:00",
   "original": "▶️ Footage from Erbil and Baghdad shows plumes of smoke rising from US interests across Iraq.\n@PressTV",
-  "translated": true
- },
- {
-  "channel": "PressTV",
-  "text": "◀️ لقطات مفجعة تظهر رجال الإنقاذ وهم ينتشلون جثة طفل يبلغ من العمر أربع سنوات قُتل في هجوم أمريكي إسرائيلي في بندر عباس، جنوب إيران.\n@برس تي في",
-  "link": "https://t.me/presstv/221540",
-  "image": "https://cdn4.telesco.pe/file/uVPzWZbdY63tuuVjTxFmubDyjuVjYI3dnq88qUvJHgO7MejY1DHTJc_lFTmbZyyME7kI3iNC4jp5Bx8M8cErM5sYjKa4Y3spslBL3c4ZUfjngBTsXmGNpwVvJOjvDRR2sOIVXg_prX3RO4lK6maIAasb8MpQwkmJ_jvfkocvjUNHw3Tcx9PnfqDrsy_6dRZxPTAy8P0DnOaWe2-LwEyInjtSI5Prr8xxTxge2utTq6wXzfRmtq3yHQ6HFxE1W1ISFm_Wpsb9W-5Bpj3zNkReQjYow9tNFqRH_tzuhB54lH7DA3n-ifAy9hyaIIH78N8tCo-xJZphoivN8u0QXeQRFg",
-  "video": true,
-  "playable": true,
-  "duration": "0:09",
-  "views": 4420,
-  "ts": "2027-01-02T12:45:13+04:00",
-  "original": "▶️ Heartbreaking footage shows rescuers recovering the body of a four-year-old child killed in a US-Israeli attack in Bandar Abbas, southern Iran.\n@PressTV",
   "translated": true
  },
  {
@@ -2216,7 +2238,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 556,
+  "views": 582,
   "ts": "2027-01-02T06:42:54+04:00"
  },
  {
@@ -2227,7 +2249,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 713,
+  "views": 729,
   "ts": "2027-01-02T04:25:08+04:00"
  },
  {
@@ -2238,7 +2260,7 @@
   "video": true,
   "playable": true,
   "duration": "0:23",
-  "views": 732,
+  "views": 745,
   "ts": "2027-01-02T04:16:09+04:00"
  },
  {
@@ -2249,7 +2271,7 @@
   "video": true,
   "playable": true,
   "duration": "0:34",
-  "views": 671,
+  "views": 683,
   "ts": "2027-01-02T04:14:16+04:00"
  },
  {
@@ -2260,7 +2282,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 646,
+  "views": 658,
   "ts": "2027-01-02T03:59:47+04:00"
  },
  {
@@ -2271,7 +2293,7 @@
   "video": true,
   "playable": true,
   "duration": "0:04",
-  "views": 620,
+  "views": 630,
   "ts": "2027-01-02T03:57:49+04:00"
  },
  {
@@ -2282,7 +2304,7 @@
   "video": true,
   "playable": true,
   "duration": "0:03",
-  "views": 569,
+  "views": 580,
   "ts": "2027-01-02T03:57:23+04:00"
  },
  {
@@ -2293,7 +2315,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 539,
+  "views": 548,
   "ts": "2027-01-02T03:54:20+04:00"
  },
  {
@@ -2304,7 +2326,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 532,
+  "views": 541,
   "ts": "2027-01-02T03:53:47+04:00"
  },
  {
@@ -2315,7 +2337,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 564,
+  "views": 577,
   "ts": "2027-01-02T03:40:51+04:00"
  },
  {
@@ -2326,7 +2348,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 568,
+  "views": 583,
   "ts": "2027-01-02T03:40:30+04:00"
  },
  {
@@ -2337,7 +2359,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 611,
+  "views": 625,
   "ts": "2027-01-02T03:26:02+04:00"
  },
  {
@@ -2348,7 +2370,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 609,
+  "views": 620,
   "ts": "2027-01-02T03:24:02+04:00"
  },
  {
@@ -2359,7 +2381,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 638,
+  "views": 647,
   "ts": "2027-01-02T03:22:24+04:00"
  },
  {
@@ -2370,7 +2392,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 639,
+  "views": 646,
   "ts": "2027-01-02T03:18:57+04:00"
  },
  {
@@ -2381,7 +2403,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 622,
+  "views": 628,
   "ts": "2027-01-02T03:14:13+04:00"
  },
  {
@@ -2392,7 +2414,7 @@
   "video": true,
   "playable": true,
   "duration": "0:12",
-  "views": 627,
+  "views": 634,
   "ts": "2027-01-02T03:13:28+04:00"
  },
  {
@@ -2403,7 +2425,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 555,
+  "views": 561,
   "ts": "2027-01-02T03:10:24+04:00"
  },
  {
@@ -2414,7 +2436,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 576,
+  "views": 585,
   "ts": "2027-01-02T03:08:49+04:00"
  },
  {
@@ -2425,7 +2447,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 620,
+  "views": 629,
   "ts": "2027-01-02T03:05:19+04:00"
  },
  {
@@ -2436,7 +2458,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 602,
+  "views": 611,
   "ts": "2027-01-02T03:00:53+04:00"
  },
  {
@@ -2447,7 +2469,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 575,
+  "views": 583,
   "ts": "2027-01-02T02:57:15+04:00"
  },
  {
@@ -2458,7 +2480,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 557,
+  "views": 564,
   "ts": "2027-01-02T02:56:54+04:00"
  },
  {
@@ -2469,7 +2491,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 548,
+  "views": 555,
   "ts": "2027-01-02T02:56:39+04:00"
  },
  {
@@ -2480,7 +2502,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 556,
+  "views": 564,
   "ts": "2027-01-02T02:51:30+04:00"
  },
  {
@@ -2491,7 +2513,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 521,
+  "views": 528,
   "ts": "2027-01-02T02:50:40+04:00"
  },
  {
@@ -2502,7 +2524,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 529,
+  "views": 537,
   "ts": "2027-01-02T02:49:36+04:00"
  },
  {
@@ -2513,7 +2535,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 512,
+  "views": 520,
   "ts": "2027-01-02T02:32:19+04:00"
  },
  {
@@ -2524,7 +2546,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 546,
+  "views": 556,
   "ts": "2027-01-02T02:29:58+04:00"
  },
  {
@@ -2535,7 +2557,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 685,
+  "views": 694,
   "ts": "2027-01-02T00:46:03+04:00"
  },
  {
@@ -2546,7 +2568,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 674,
+  "views": 679,
   "ts": "2027-01-02T00:45:40+04:00"
  },
  {
@@ -2557,29 +2579,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 629,
+  "views": 635,
   "ts": "2027-01-02T00:44:58+04:00"
- },
- {
-  "channel": "newnewsontelegram",
-  "text": "15 شهيدا في غزة منذ الفجر",
-  "link": "https://t.me/newnewsontelegram/34918",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 746,
-  "ts": "2027-01-01T13:53:06+04:00"
- },
- {
-  "channel": "newnewsontelegram",
-  "text": "خلال الساعات الماضية ..\nالتحالف:\n- الدفاعات الجوية اعترضت ودمرت صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.\n- قوات التحالف البحرية اعترضت ودمرت زورق مفخخ بجنوب البحر الأحمر أطلقته الميليشيا الحوثية الإرهابية.\n- الدفاعات الجوية اعترضت ودمرت طائرة مسيّرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه غرب المملكة.\n- الدفاعات الجوية اعترضت ودمرت طائرة مسيّرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.",
-  "link": "https://t.me/newnewsontelegram/34917",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 852,
-  "ts": "2027-01-01T00:58:40+04:00"
  }
 ]
