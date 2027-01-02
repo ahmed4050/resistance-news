@@ -1,6 +1,6 @@
 'use strict';
 const SOURCES={aljazeera:'الجزيرة',bbc:'BBC عربي',skynews:'سكاي نيوز',rt:'RT عربي',france24:'فرانس 24',aawsat:'الشرق الأوسط',arabi21:'عربي21',alquds:'القدس العربي',almasirah:'المسيرة',
-  ajanews:'الجزيرة',almayadeen:'الميادين',QudsN:'شبكة قدس',alalamarabic:'العالم',
+  ajanews:'الجزيرة',almayadeen:'الميادين',QudsN:'شبكة قدس',alalamarabic:'العالم',alakhbar_news:'الأخبار',newnewsontelegram:'أخبار عاجلة',
   PressTV:'Press TV',MiddleEastMonitor:'Middle East Monitor',suppressednews:'Suppressed News','YouTube-AlAouni':'عبد الحميد العوني'};
 const FOCUS='موقع يركّز على أخبار المقاومة والمنطقة';
 const TABS={resistance:{title:'أخبار المقاومة والمنطقة'},telegram:{title:'من تيليجرام'},news:{title:'كل الأخبار'}};
@@ -66,11 +66,12 @@ async function share(i,b){
     b.textContent='تم النسخ';setTimeout(()=>b.textContent='مشاركة',2000);
   }catch(e){if(e.name!=='AbortError')b.textContent='تعذرت المشاركة'}
 }
+function alsoIn(i){const a=(i.also||[]).filter(x=>safe(x.link));return a.length?el('p','also','أيضًا في:',...a.map(x=>link(x.link,nameOf(x)))):null}
 function story(i){
-  const url=safe(i.link),also=(i.also||[]).filter(a=>safe(a.link));
+  const url=safe(i.link);
   const body=el('div','body',el('div','meta',el('span','src',nameOf(i)),el('span','',when(i,true))),
     el('h3','',url?link(url,i.text):i.text),i.desc?el('p','desc',i.desc):null);
-  if(also.length)body.append(el('p','also','أيضًا في:',...also.map(a=>link(a.link,nameOf(a)))));
+  const more=alsoIn(i);if(more)body.append(more);
   body.append(el('div','acts',...actions(i)));
   return el('article','card',picture(i.image,url),body);
 }
@@ -105,7 +106,7 @@ function post(i){
   if(i.original){const o=el('button','','النص الأصلي');let on=false;
     o.onclick=()=>{on=!on;t.textContent=on?i.original:i.text;o.textContent=on?'الترجمة':'النص الأصلي'};acts.append(o)}
   acts.append(...actions(i));
-  const c=el('article','card post',i.video||i.image?media(i):null,el('div','body',meta,t,acts));
+  const c=el('article','card post',i.video||i.image?media(i):null,el('div','body',meta,t,alsoIn(i),acts));
   c.fit=()=>{open.hidden=t.scrollHeight<=t.clientHeight+2};return c;
 }
 function video(i){
@@ -160,13 +161,41 @@ function ticker(items){
 // الاختيار بالموضوع فقط، أيًا كان الطرف الذي يخدمه الخبر
 const TOPIC=/فلسطين|غزه(?![ا-ي])|القدس|الضفه|الاقصي|حماس(?![ا-ي])|الجهاد الاسلامي|لبنان|حزب الله|بيروت|اليمن|يمني|صنعاء|حوثي|انصار الله|ايران|طهران|خامنئي|المقاومه|اسرائيل|تل ابيب|هرمز|الحشد الشعبي/;
 const onTopic=i=>isVideo(i)||TOPIC.test(norm([i.text,i.desc].join(' ')).replace(/القدس العربي/g,''));
+/* حذف المتكرر: يبقى خبر واحد ومعه روابط المصادر الأخرى */
+const STOP=new Set('من الي علي في عن مع هذا هذه ذلك التي الذي ان كان كانت قد لا ما لم لن بعد قبل حتي ثم او كل بين ضد حول خلال قال قالت اكد اعلن اعلنت عاجل خبر مصادر اعلاميه وسائل اعلام مراسل فيديو شاهد'.split(' ').concat(Object.keys(SOURCES).map(k=>k.toLowerCase())));
+// أماكن مختلفة أو أرقام مختلفة تعني خبرين مختلفين، مثل «صافرات في الكويت» و«صافرات في البحرين»
+const PLACES='الكويت البحرين قطر الدوحه الامارات دبي ابوظبي الشارقه السعوديه الرياض الخرج جده الظهران عمان مسقط صلاله الاردن العراق بغداد اربيل البصره كربلاء كركوك سوريا دمشق حلب لبنان بيروت صيدا صور اليمن صنعاء صعده الحديده عدن غزه رفح خانيونس جباليا جنين نابلس الخليل القدس طولكرم تل حيفا ايلات الجولان الجليل النقب طهران مشهد اصفهان شيراز تبريز قم كرج بوشهر قبرص مصر تركيا'.split(' ');
+function sign(i){
+  const words=norm(i.text).replace(/https?:\S+|@\S+/g,' ').replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).slice(0,45);
+  const w=new Set(),places=new Set();
+  words.forEach(x=>{const bare=x.replace(/^[وبفلك](?=ال)|^لل/,m=>m==='لل'?'ال':'');const p=PLACES.find(p=>bare===p||x==='ب'+p||x==='ل'+p||x==='و'+p);if(p)places.add(p);if((x.length>2||/\d/.test(x))&&!STOP.has(x))w.add(bare)});
+  return{w,places:[...places].sort().join(),nums:[...w].filter(x=>/^\d+$/.test(x)).sort().join()};
+}
+function same(a,b){
+  if(!a.w.size||!b.w.size)return false;
+  let n=0;a.w.forEach(x=>{if(b.w.has(x))n++});
+  const score=n/Math.sqrt(a.w.size*b.w.size);
+  if(score>=.95)return a.places===b.places&&a.nums===b.nums;
+  return score>=.64&&n>=3&&a.places===b.places&&(!a.nums||!b.nums||a.nums===b.nums);
+}
+function dedupe(items){
+  const out=[];
+  items.forEach(src=>{
+    const i={...src,also:[]},s=sign(i),hit=isVideo(i)?null:out.find(o=>!isVideo(o.i)&&Math.abs(time(o.i)-time(i))<432e5&&same(o.s,s));
+    if(!hit){out.push({i,s});return}
+    let lead=hit.i,dup=i;
+    if(i.video&&!lead.video){i.also=lead.also;i.ts=lead.ts;hit.i=i;[lead,dup]=[i,lead]} // الأفضلية لما معه فيديو
+    if(!lead.video&&!lead.image&&dup.image&&!dup.video)lead.image=dup.image;
+    if(dup.channel!==lead.channel&&!lead.also.some(a=>a.channel===dup.channel)&&safe(dup.link))lead.also.push({channel:dup.channel,link:dup.link});
+  });
+  return out.map(o=>o.i);
+}
 function build(general,news){
-  const seen=new Set(),all=[...general,...news].filter(i=>!seen.has(keyOf(i))&&seen.add(keyOf(i))).sort((a,b)=>time(b)-time(a));
+  const all=dedupe([...general,...news].sort((a,b)=>time(b)-time(a)));
   const main=all.filter(onTopic),rest=all.filter(i=>!onTopic(i)),front=[];
   // الواجهة: خبر واحد من بقية الأخبار بعد كل 9 أخبار من الموضوع
   main.forEach((i,n)=>{front.push(i);if(n%9===8&&rest[(n-8)/9])front.push({...rest[(n-8)/9],other:true})});
-  const extra=new Set(news.filter(i=>!onTopic(i))),g=new Set(general);
-  return{telegram:(raw.telegram||[]).slice(),resistance:front,news:all.filter(i=>g.has(i)||extra.has(i))};
+  return{telegram:dedupe(raw.telegram||[]),resistance:front,news:all.filter(i=>'desc' in i||!onTopic(i))};
 }
 function accept(name){const T=TABS[name];if(T.pending)T.items=T.pending;T.pending=null;if(name==='resistance')ticker(T.items);if(name===tab)render()}
 function freshLabel(T){$('fresh').textContent=`عرض الأخبار الجديدة (${T.count})`;$('fresh').hidden=!T.pending}

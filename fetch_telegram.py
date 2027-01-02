@@ -13,7 +13,8 @@ from bs4 import BeautifulSoup
 
 import fetch_news
 
-CHANNELS = ["ajanews", "almayadeen", "QudsN", "alalamarabic", "PressTV"]
+CHANNELS = ["ajanews", "almayadeen", "QudsN", "alalamarabic", "PressTV",
+            "alakhbar_news", "newnewsontelegram"]
 OUTPUT_FILE = "telegram.json"
 TZ = timezone(timedelta(hours=4))  # توقيت مسقط
 PAGES, PER_CHANNEL, HOURS = 2, 35, 48

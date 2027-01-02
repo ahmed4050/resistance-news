@@ -5,10 +5,8 @@
 """
 import html
 import json
-import math
 import re
 import xml.etree.ElementTree as ET
-from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -30,9 +28,6 @@ FEEDS = {
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 TZ = timezone(timedelta(hours=4))  # توقيت مسقط
 PER_SOURCE, MAX_ITEMS, HOURS = 30, 180, 48
-SIMILARITY = 0.5
-STOP = set("من إلى على في عن مع هذا هذه ذلك التي الذي الذين هو هي أن إن كان كانت قد لا ما لم لن بعد قبل "
-           "حتى ثم أو كل بين ضد حول خلال بسبب رغم قال أكد أعلن يوم عام".split())
 
 
 def clean(text):
@@ -129,33 +124,6 @@ def fetch(channel, url, previous):
     return kept
 
 
-def vector(title):
-    words = re.sub(r"[^\w\s]", " ", title.lower()).split()
-    return Counter(w for w in words if len(w) > 2 and w not in STOP)
-
-
-def similarity(a, b):
-    dot = sum(n * b[w] for w, n in a.items())
-    size = math.sqrt(sum(n * n for n in a.values()) * sum(n * n for n in b.values()))
-    return dot / size if size else 0
-
-
-def group(items):
-    """يجمع تغطية المصادر المختلفة للخبر نفسه في خبر واحد."""
-    out = []
-    for item in items:
-        vec = vector(item["text"])
-        for lead, lead_vec in out:
-            names = {lead["channel"], *(a["channel"] for a in lead["also"])}
-            if item["channel"] not in names and similarity(vec, lead_vec) >= SIMILARITY:
-                lead["also"].append({k: item[k] for k in ("channel", "text", "link", "ts")})
-                lead["image"] = lead["image"] or item["image"]
-                break
-        else:
-            out.append(({**item, "also": []}, vec))
-    return [lead for lead, _ in out]
-
-
 def load_previous():
     try:
         with open(OUTPUT_FILE, encoding="utf-8") as f:
@@ -164,8 +132,8 @@ def load_previous():
         return []
     flat = []
     for i in data:
-        flat.append({**i, "also": []})
-        flat += [{"desc": "", "image": "", **a} for a in i.get("also", [])]
+        flat.append({k: v for k, v in i.items() if k != "also"})
+        flat += [{"desc": "", "image": "", **a} for a in i.get("also", [])]  # صيغة الملف القديمة
     return flat
 
 
@@ -183,10 +151,10 @@ def main():
     if not items:
         print("No general news. Keeping the existing file.")
         return
-    result = group(items)[:MAX_ITEMS]
+    result = items[:MAX_ITEMS]
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=1)
-    print(f"  {len(result)} stories from {len(items)} items")
+    print(f"  {len(result)} items saved")
 
 
 if __name__ == "__main__":
