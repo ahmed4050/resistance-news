@@ -51,6 +51,8 @@ def parse(html, channel):
             "link": "https://t.me/" + msg["data-post"],
             "image": background(photo),
             "video": bool(video),
+            # المقاطع الكبيرة لا يشغّلها تيليجرام خارج تطبيقه، فتأتي بلا وسم video
+            "playable": bool(video and video.select_one("video[src]")),
             "duration": duration.get_text(strip=True) if duration else "",
             "views": fetch_news.parse_views(msg),
             "ts": datetime.fromisoformat(when["datetime"]).astimezone(TZ).isoformat(),

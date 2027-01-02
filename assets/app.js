@@ -89,8 +89,9 @@ function media(i){
 }
 function mediaBox(i){
   if(!i.video)return picture(i.image,safe(i.link));
-  const b=el('button','pic play',el('span','tri'),i.duration?el('span','len',i.duration):null);
-  b.setAttribute('aria-label','شغّل الفيديو: '+short(i.text||nameOf(i),80));b.onclick=()=>play(i);
+  const inside=i.playable!==false,kids=[el('span','tri'),i.duration?el('span','len',i.duration):null,inside?null:el('span','ext','يفتح في تيليجرام')];
+  const b=inside?el('button','',...kids):link(i.link,...kids.filter(Boolean));b.className='pic play';
+  b.setAttribute('aria-label',(inside?'شغّل الفيديو: ':'شاهد الفيديو في تيليجرام: ')+short(i.text||nameOf(i),80));if(inside)b.onclick=()=>play(i);
   if(safe(i.image)){const im=el('img');im.alt='';im.loading='lazy';im.onerror=()=>im.remove();im.src=i.image;b.prepend(im)}
   return b;
 }
