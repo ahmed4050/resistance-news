@@ -1,12 +1,14 @@
 'use strict';
 const SOURCES={aljazeera:'الجزيرة',bbc:'BBC عربي',skynews:'سكاي نيوز',rt:'RT عربي',france24:'فرانس 24',aawsat:'الشرق الأوسط',arabi21:'عربي21',alquds:'القدس العربي',almasirah:'المسيرة',
   PressTV:'Press TV',MiddleEastMonitor:'Middle East Monitor',suppressednews:'Suppressed News','YouTube-AlAouni':'عبد الحميد العوني'};
-const TABS={news:{title:'آخر الأخبار',file:'general.json'},resistance:{title:'أخبار المقاومة',file:'news.json'}};
+const FOCUS='موقع يركّز على أخبار المقاومة والمنطقة';
+const TABS={resistance:{title:'أخبار المقاومة والمنطقة'},news:{title:'كل الأخبار'}};
+const SITE='https://ahmed4050.github.io/resistance-news/', MAX_PICKS=10;
 const PAGE=24, LOC='ar-u-nu-latn-ca-gregory', EVERY=300000;
 const $=id=>document.getElementById(id);
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 for(const t of Object.values(TABS))Object.assign(t,{items:null,pending:null,updated:null,error:false});
-let tab='news',source='',shown=PAGE;
+let tab='resistance',source='',shown=PAGE;
 
 function el(tag,cls,...kids){const e=document.createElement(tag);if(cls)e.className=cls;e.append(...kids.filter(k=>k!=null));return e}
 function link(href,...kids){const a=el('a','',...kids);a.href=href;a.target='_blank';a.rel='noopener';return a}
@@ -16,6 +18,7 @@ const nameOf=i=>SOURCES[i.channel]||i.channel;
 const norm=s=>(s||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
 const isVideo=i=>(i.channel||'').startsWith('YouTube');
 const keyOf=i=>i.link||i.channel+(i.original||i.text);
+const time=i=>i.ts?Date.parse(i.ts):0;
 const dayOf=i=>i.ts?new Date(i.ts).toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'}):(i.date||'');
 function when(i,withDay){
   if(!i.ts)return i.time||'';
@@ -34,7 +37,26 @@ function picture(src,href){
   if(href){box.tabIndex=-1;box.setAttribute('aria-hidden','true')}
   im.onerror=()=>box.remove();im.src=src;return box;
 }
-function shareBtn(i){const b=el('button','','مشاركة');b.onclick=()=>share(i,b);return b}
+/* واتساب والنشرة */
+const picks=new Map();
+const short=(t,n)=>{t=t.replace(/\s+/g,' ').trim();return t.length>n?t.slice(0,n).replace(/\s\S*$/,'')+'…':t};
+const bold=t=>'*'+short(t.replace(/\*/g,''),180)+'*';
+const waUrl=t=>'https://wa.me/?text='+encodeURIComponent(t);
+const oneText=i=>[bold(i.text),'المصدر: '+nameOf(i),safe(i.link)].filter(Boolean).join('\n');
+const digest=()=>['*موجز الأخبار* | '+new Date().toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'}),
+  ...[...picks.values()].map(i=>'• '+[bold(i.text)+' ('+nameOf(i)+')',safe(i.link)].filter(Boolean).join('\n')),'المزيد: '+SITE].join('\n\n');
+function actions(i){
+  const wa=link(waUrl(oneText(i)),'واتساب'),k=keyOf(i),pick=el('button','pick'),more=el('button','','مشاركة');
+  pick.dataset.key=k;mark(pick);
+  pick.onclick=()=>{if(picks.has(k))picks.delete(k);else if(picks.size<MAX_PICKS)picks.set(k,i);else{$('tray-note').textContent=`الحد الأقصى ${MAX_PICKS} أخبار`;return}tray()};
+  more.onclick=()=>share(i,more);return[wa,pick,more];
+}
+function mark(b){const on=picks.has(b.dataset.key);b.textContent=on?'✓ في النشرة':'أضف للنشرة';b.setAttribute('aria-pressed',on)}
+function tray(){
+  document.querySelectorAll('.pick').forEach(mark);
+  $('tray').hidden=!picks.size;document.body.classList.toggle('has-tray',!!picks.size);
+  $('tray-note').textContent=`في النشرة: ${picks.size}`;$('tray-send').href=waUrl(digest());
+}
 async function share(i,b){
   const text=i.text.slice(0,200),url=safe(i.link)||location.href;
   try{
@@ -48,12 +70,12 @@ function story(i){
   const body=el('div','body',el('div','meta',el('span','src',nameOf(i)),el('span','',when(i,true))),
     el('h3','',url?link(url,i.text):i.text),i.desc?el('p','desc',i.desc):null);
   if(also.length)body.append(el('p','also','أيضًا في:',...also.map(a=>link(a.link,nameOf(a)))));
-  body.append(el('div','acts',shareBtn(i)));
+  body.append(el('div','acts',...actions(i)));
   return el('article','card',picture(i.image,url),body);
 }
 function post(i){
   const url=safe(i.link),t=el('p','text clip',i.text);t.dir='auto';
-  const meta=el('div','meta',el('span','src',nameOf(i)),el('span','',when(i)));
+  const meta=el('div','meta',el('span','src',nameOf(i)),el('span','',when(i,true)));
   if(i.translated)meta.append(el('span','','ترجمة آلية'));
   if(i.views>0)meta.append(el('span','',i.views.toLocaleString(LOC)+' مشاهدة'));
   const open=el('button','','اقرأ النص كاملًا'),acts=el('div','acts',open);open.hidden=true;
@@ -61,14 +83,15 @@ function post(i){
   if(url)acts.append(link(url,isVideo(i)?'شاهد الفيديو':'افتح المصدر'));
   if(i.original){const o=el('button','','النص الأصلي');let on=false;
     o.onclick=()=>{on=!on;t.textContent=on?i.original:i.text;o.textContent=on?'الترجمة':'النص الأصلي'};acts.append(o)}
-  acts.append(shareBtn(i));
-  const c=el('article','card',meta,t,acts);
+  acts.append(...actions(i));
+  const c=el('article','card post',meta,t,acts);
   c.fit=()=>{open.hidden=t.scrollHeight<=t.clientHeight+2};return c;
 }
 function video(i){
   const id=(i.link||'').match(/(?:v=|shorts\/)([\w-]{11})/);
   return link(safe(i.link)||'#',picture(id&&`https://i.ytimg.com/vi/${id[1]}/mqdefault.jpg`),el('span','cap',i.text));
 }
+const cardOf=i=>'desc' in i?story(i):post(i);
 function chips(items){
   const n={};items.forEach(i=>[i,...(i.also||[])].forEach(x=>n[x.channel]=(n[x.channel]||0)+1));
   if(source&&!n[source])source='';
@@ -80,54 +103,72 @@ function message(text,retry){const m=el('div','empty',text);if(retry){const b=el
 function render(){
   const T=TABS[tab];if(!T)return;
   $('title').textContent=T.title;
+  $('focus').textContent=tab==='resistance'?FOCUS:'';
   $('status').textContent=T.updated?'آخر تحديث: '+T.updated.toLocaleString(LOC,{weekday:'long',hour:'2-digit',minute:'2-digit'}):'';
   $('lead').hidden=$('videos').hidden=$('more').hidden=true;$('fresh').hidden=!T.pending;
   if(!T.items){
     $('chips').replaceChildren();
-    $('list').replaceChildren(T.error?message('تعذر تحميل الأخبار. تحقق من اتصالك بالإنترنت ثم أعد المحاولة.',()=>load(tab)):el('div','grid',...Array.from({length:6},()=>el('div','skel'))));return}
+    $('list').replaceChildren(T.error?message('تعذر تحميل الأخبار. تحقق من اتصالك بالإنترنت ثم أعد المحاولة.',load):el('div','grid',...Array.from({length:6},()=>el('div','skel'))));return}
   chips(T.items);
   const q=norm($('q').value.trim()),plain=!q&&!source;
   let hit=T.items.filter(i=>(!source||i.channel===source||(i.also||[]).some(a=>a.channel===source))&&(!q||norm([i.text,i.desc,i.original].join(' ')).includes(q)));
   if(!hit.length){$('list').replaceChildren(message(T.items.length?'لا توجد نتائج. جرّب كلمة أخرى أو مصدرًا آخر.':'لا توجد أخبار حاليًا.'));return}
-  if(tab==='news'){
-    if(plain&&hit.length>8){
+  if(plain){
+    const v=hit.filter(isVideo);hit=hit.filter(i=>!isVideo(i));
+    $('videos').hidden=!v.length;$('videos').querySelector('.strip').replaceChildren(...v.map(video));
+    const pool=hit.filter(i=>'desc' in i);
+    if(pool.length>8){
       // الخبر الرئيسي: الأكثر تغطية بين أحدث الأخبار المصورة
-      const top=hit.slice(0,30).filter(i=>i.image).sort((a,b)=>b.also.length-a.also.length||(b.ts>a.ts?1:-1))[0]||hit[0];
-      const side=hit.filter(i=>i!==top).slice(0,5),t=story(top);t.classList.add('top');
+      const top=pool.slice(0,25).filter(i=>i.image&&!i.other).sort((a,b)=>b.also.length-a.also.length||time(b)-time(a))[0]||pool[0];
+      const side=pool.filter(i=>i!==top).slice(0,4),t=story(top);t.classList.add('top');
       const im=t.querySelector('img');if(im)im.loading='eager';
       $('lead').replaceChildren(t,el('div','side',...side.map(story)));$('lead').hidden=false;
       hit=hit.filter(i=>i!==top&&!side.includes(i));
     }
-    $('list').replaceChildren(el('div','grid',...hit.slice(0,shown).map(story)));
-  }else{
-    if(plain){const v=hit.filter(isVideo);hit=hit.filter(i=>!isVideo(i));
-      $('videos').hidden=!v.length;$('videos').querySelector('.strip').replaceChildren(...v.map(video))}
-    const out=[];let last=null,box;
-    hit.slice(0,shown).forEach(i=>{const d=dayOf(i);if(d!==last){out.push(el('h2','day',d),box=el('div','posts'));last=d}box.append(post(i))});
-    $('list').replaceChildren(...out);$('list').querySelectorAll('.card').forEach(c=>c.fit());
   }
+  $('list').replaceChildren(el('div','grid',...hit.slice(0,shown).map(cardOf)));
+  $('list').querySelectorAll('.post').forEach(c=>c.fit());
   $('more').hidden=hit.length<=shown;
 }
 function ticker(items){
-  const run=$('ticker').querySelector('.run'),top=items.slice(0,12);
-  const copy=hide=>top.map(i=>{const a=link(safe(i.link)||'#',i.text);if(hide){a.tabIndex=-1;a.setAttribute('aria-hidden','true')}return a});
+  const run=$('ticker').querySelector('.run'),top=items.filter(i=>!isVideo(i)).slice(0,12);
+  const copy=hide=>top.map(i=>{const a=link(safe(i.link)||'#',short(i.text,110));if(hide){a.tabIndex=-1;a.setAttribute('aria-hidden','true')}return a});
   run.replaceChildren(...copy(false),...copy(true));$('ticker').hidden=!top.length;
 }
-function accept(name,d){const T=TABS[name];T.items=d;T.pending=null;if(name==='news')ticker(d);if(name===tab)render()}
-function freshLabel(T){$('fresh').textContent=`عرض الأخبار الجديدة (${T.count})`;$('fresh').hidden=!T.pending}
-async function load(name){
-  const T=TABS[name];
-  try{
-    const r=await fetch(T.file,{cache:'no-cache'});if(!r.ok)throw new Error(r.status);
-    const d=await r.json(),lm=r.headers.get('last-modified');T.error=false;if(lm)T.updated=new Date(lm);
-    if(!T.items)return accept(name,d);
-    // لا نغيّر الصفحة أثناء القراءة، بل نعرض زرًا بعدد الأخبار الجديدة
-    const old=new Set(T.items.map(keyOf)),n=d.filter(i=>!old.has(keyOf(i))).length;
-    if(n){T.pending=d;T.count=n}
-    if(name===tab)freshLabel(T);
-  }catch(e){T.error=true;if(!T.items&&name===tab)render()}
+// الاختيار بالموضوع فقط، أيًا كان الطرف الذي يخدمه الخبر
+const TOPIC=/فلسطين|غزه(?![ا-ي])|القدس|الضفه|الاقصي|حماس(?![ا-ي])|الجهاد الاسلامي|لبنان|حزب الله|بيروت|اليمن|يمني|صنعاء|حوثي|انصار الله|ايران|طهران|خامنئي|المقاومه|اسرائيل|تل ابيب|هرمز|الحشد الشعبي/;
+const onTopic=i=>isVideo(i)||TOPIC.test(norm([i.text,i.desc].join(' ')).replace(/القدس العربي/g,''));
+function build(general,news){
+  const seen=new Set(),all=[...general,...news].filter(i=>!seen.has(keyOf(i))&&seen.add(keyOf(i))).sort((a,b)=>time(b)-time(a));
+  const main=all.filter(onTopic),rest=all.filter(i=>!onTopic(i)),front=[];
+  // الواجهة: خبر واحد من بقية الأخبار بعد كل 9 أخبار من الموضوع
+  main.forEach((i,n)=>{front.push(i);if(n%9===8&&rest[(n-8)/9])front.push({...rest[(n-8)/9],other:true})});
+  const extra=new Set(news.filter(i=>!onTopic(i))),g=new Set(general);
+  return{resistance:front,news:all.filter(i=>g.has(i)||extra.has(i))};
 }
-$('fresh').onclick=()=>{accept(tab,TABS[tab].pending);scrollTo({top:0})};
+function accept(name){const T=TABS[name];if(T.pending)T.items=T.pending;T.pending=null;if(name==='resistance')ticker(T.items);if(name===tab)render()}
+function freshLabel(T){$('fresh').textContent=`عرض الأخبار الجديدة (${T.count})`;$('fresh').hidden=!T.pending}
+const raw={};
+async function load(){
+  let updated=0;
+  await Promise.all(['general','news'].map(async f=>{try{
+    const r=await fetch(f+'.json',{cache:'no-cache'});if(!r.ok)throw new Error(r.status);
+    raw[f]=await r.json();updated=Math.max(updated,Date.parse(r.headers.get('last-modified'))||0);
+  }catch(e){}}));
+  const ok=raw.general||raw.news,views=ok&&build(raw.general||[],raw.news||[]);
+  for(const [name,T] of Object.entries(TABS)){
+    T.error=!ok;if(updated)T.updated=new Date(updated);
+    if(!ok){if(!T.items&&name===tab)render();continue}
+    if(!T.items){T.pending=views[name];accept(name);continue}
+    // لا نغيّر الصفحة أثناء القراءة، بل نعرض زرًا بعدد الأخبار الجديدة
+    const old=new Set(T.items.map(keyOf)),n=views[name].filter(i=>!old.has(keyOf(i))).length;
+    if(n){T.pending=views[name];T.count=n}
+    if(name===tab)freshLabel(T);
+  }
+}
+$('tray-copy').onclick=async()=>{try{await navigator.clipboard.writeText(digest());$('tray-note').textContent='تم نسخ النشرة'}catch(e){$('tray-note').textContent='تعذر النسخ'}};
+$('tray-clear').onclick=()=>{picks.clear();tray()};
+$('fresh').onclick=()=>{accept(tab);scrollTo({top:0})};
 $('more').onclick=()=>{shown+=PAGE;render()};
 let typing;$('q').oninput=()=>{clearTimeout(typing);typing=setTimeout(()=>{shown=PAGE;render()},150)};
 
@@ -197,7 +238,7 @@ $('city').onchange=()=>{city=$('city').value;store.set('city',city);$('wx').repl
 
 /* ---------- التنقل والتشغيل ---------- */
 function route(){
-  const name=location.hash.slice(1);tab=['news','resistance','weather'].includes(name)?name:'news';
+  const name=location.hash.slice(1);tab=['news','resistance','weather'].includes(name)?name:'resistance';
   document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   $('feed').hidden=tab==='weather';$('view-weather').hidden=tab!=='weather';
   source='';shown=PAGE;$('q').value='';
@@ -209,6 +250,6 @@ $('theme').onclick=()=>{
   r.dataset.theme=dark?'light':'dark';store.set('theme',r.dataset.theme);
 };
 addEventListener('hashchange',route);route();
-const refresh=()=>{load('news');load('resistance');weather()};
+const refresh=()=>{load();weather()};
 refresh();setInterval(refresh,EVERY);
 fetch('https://api.counterapi.dev/v1/news-aggregator-oman/visits/up').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count){$('visits').textContent='عدد الزيارات: '+d.count.toLocaleString(LOC);$('visits').hidden=false}}).catch(()=>{});
