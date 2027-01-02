@@ -1,13 +1,239 @@
 [
  {
   "channel": "alakhbar_news",
+  "text": "المجلس السياسي الأعلى في اليمن: نحمل أميركا والكيان الصهيوني كامل المسؤولية عن التصعيد وتداعياته ونؤيد حق إيران المشروع في الدفاع عن نفسها وسيادتها واستقلالها",
+  "link": "https://t.me/alakhbar_news/104955",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 35,
+  "ts": "2027-01-02T21:13:44+04:00"
+ },
+ {
+  "channel": "PressTV",
+  "text": "◀️ \"شعبنا يقف خلف الجمهورية الإسلامية الإيرانية\"\nوقال حسين شافعي إن على إيران أن تستمر في المقاومة حتى يتم تفكيك القدرات العسكرية الإسرائيلية، مؤكدا إصرار الشعب الإيراني على دعم الجمهورية الإسلامية.\n@برس تي في",
+  "link": "https://t.me/presstv/221649",
+  "image": "https://cdn4.telesco.pe/file/mecOEgQDeupldvlBMtZBMcVGqAiU40sGxkjcQ32IJ2X0_0SG44JATrdGA9xG-VGDyrQK7ajMGiU7i_Mi-xUBma-oTQgLaiRHm9_JkhUqsKtsdT4N4SVTl0WCB4PSKYLZZ_GliafZWxwuqYXI_KomyJZCrn3E1JIoa_FNEfdEMypCuBOeq7vjXnltOx3peVVhecQAbMOTXlArnk8TI1dpW7dNdX6Pe-57_4d5vKYp5RjOGB9dl2Pexqme_OdzY8k8FZisEbXQ3s3i1t8q48xXXDuYxFzg1IY7GcypFqtPjQX9ZgYxdsv-ON4iBpNDj2VrHd6r8dOCEglNlHPy7GXhxg",
+  "video": true,
+  "playable": true,
+  "duration": "2:06",
+  "views": 206,
+  "ts": "2027-01-02T21:13:22+04:00",
+  "original": "▶️ “Our people are behind the Islamic Republic of Iran”\nHussain Shafiei says that Iran should continue to resist until Israel's military capabilities are dismantled, emphasizing the Iranian people's determination to support the Islamic Republic.\n@PressTV",
+  "translated": true
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | الخارجية الروسية: لافروف أكد في اتصالات مع وزراء خارجية بالشرق الأوسط أن ضرب البنية التحتية المدنية في #إيران غير مقبول",
+  "link": "https://t.me/AjaNews/530681",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 1030,
+  "ts": "2027-01-02T21:12:52+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ البعثة الروسية بالأمم المتحدة: روسيا والصين طلبتا عقد اجتماع لمجلس الأمن غدا لمناقشة العدوان الأمريكي الإسرائيلي على #إيران\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528580",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 63,
+  "ts": "2027-01-02T21:11:40+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | البعثة الروسية بالأمم المتحدة: روسيا والصين طلبتا عقد اجتماع لمجلس الأمن غدا لمناقشة الهجوم الأمريكي الإسرائيلي على #إيران",
+  "link": "https://t.me/AjaNews/530680",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 4060,
+  "ts": "2027-01-02T21:10:51+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ المتحدث بإسم مقر خاتم الأنبياء: وصلنا أمر من قائد الثورة السيد مجتبى خامنئي باستمرار الضربات وعدم وقف إطلاق النار\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528579",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 183,
+  "ts": "2027-01-02T21:10:22+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | مقر خاتم الأنبياء المركزي: تلقينا توجيهات من القائد العام للقوات المسلحة بأن لا نوقف إطلاق النار على العدو",
+  "link": "https://t.me/AjaNews/530679",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 5150,
+  "ts": "2027-01-02T21:10:21+04:00"
+ },
+ {
+  "channel": "almayadeen",
+  "text": "إيران: المتحدث بإسم مقر خاتم الأنبياء: وصلنا أمر من قائد الثورة السيد مجتبى خامنئي باستمرار الضربات وعدم وقف إطلاق النار",
+  "link": "https://t.me/almayadeen/413954",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 2670,
+  "ts": "2027-01-02T21:09:32+04:00"
+ },
+ {
+  "channel": "alakhbar_news",
+  "text": "مقرّ «خاتم الأنبياء»: سنضع أوامر القائد الأعلى للقوات المسلحة الإمام السيد خامنئي بمواصلة الهجمات المتتالية على العدو نصب أعيننا في تحركاتنا",
+  "link": "https://t.me/alakhbar_news/104954",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 343,
+  "ts": "2027-01-02T21:09:22+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | الديوان الأميري القطري: أمير دولة #قطر شدد على أن الالتزام بمبادئ القانون الدولي يشكل ركيزة أساسية لترسيخ الاستقرار وتعزيز الأمن العالمي",
+  "link": "https://t.me/AjaNews/530678",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 7150,
+  "ts": "2027-01-02T21:09:21+04:00"
+ },
+ {
+  "channel": "alakhbar_news",
+  "text": "مقرّ «خاتم الأنبياء» المركزي نقلاً عن رئيس هيئة الأركان العامة للقوات المسلحة الإيرانية اللواء عبد اللهي: العدو الإرهابي الأميركي ـ الصهيوني سيختبر الهزيمة مجدداً هذه المرة أيضاً",
+  "link": "https://t.me/alakhbar_news/104953",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 308,
+  "ts": "2027-01-02T21:09:21+04:00"
+ },
+ {
+  "channel": "PressTV",
+  "text": "◀️ لقطات تظهر قيام الحرس الثوري الإيراني بتدمير طائرة إسرائيلية بدون طيار من طراز هيرميس 450 فوق الأجواء الإيرانية.\n@برس تي في",
+  "link": "https://t.me/presstv/221647",
+  "image": "https://cdn4.telesco.pe/file/cgO6oOJxV8tutf-Tvvxfd10sS76mav5FcHPxzyZLC-4Ule3lBzxkduEAyuRd2tF0d9Ajb2tUxJzWMmiApzKj7l2gjYWSW0zyVhLmmEeeaVe21z05-fzZ-L8O97qE9kDFdC7SN_3TyauSfU3EvAsz437jK27M3oHmbtjjJ4c7Iy1Vox2Im7N4g4iy23x7TZvQQTd82LnqumLaN0ejcD2GZhyhBEOYOmDEzOhVivP7gnp3341BXItLh5BcqjkDhKH4TskvXd2xj4yggjjK0IfLQ8WUBbNVXkK4b9Xf4iC4pb-1jOjC3bBLN1nkuTeefwUMugN5Y-v8gEQgG4sHeDPbYw",
+  "video": true,
+  "playable": true,
+  "duration": "0:37",
+  "views": 760,
+  "ts": "2027-01-02T21:09:19+04:00",
+  "original": "▶️ Footage shows the IRGC destroying an Israeli Hermes 450 drone over Iranian airspace.\n@PressTV",
+  "translated": true
+ },
+ {
+  "channel": "PressTV",
+  "text": "🔴 انفجار في منشأة أرامكو شرق السعودية\n@برس تي في",
+  "link": "https://t.me/presstv/221648",
+  "image": "https://cdn4.telesco.pe/file/nkYoFtF2sMFOAHaQ4noL32KmBezcU00i2Zo0MPx-4O8IflAU0N0_jrWbaowyJUqcOgEsoYjvxMtMuUClHrJuDhPPXxliFJ-RP4HxF431IG0gRuUubBkO8W2wUcOxiSB6C3jnESxFw7Jol9ush4omUAfCLfi4dI6RT11Lgfe88DA4egAZlo6yLxRR6WUsyBC-VMIRsqvbzEsalGpqxkBh4l6y0-vvXETTM_5sHqULt2Ub2QdfY42QGCAzBS-Q9xdkOm5uhwJaNm3o0T_Ae6nLTuruIlMofTB_AOFZ8JXHYMU7klFYAwAPMfsW95km06WO_3fp8x2fOK0fy0uZOyLm_g.jpg",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 1260,
+  "ts": "2027-01-02T21:09:19+04:00",
+  "original": "🔴 Explosion at Aramco facility in Eastern Saudi Arabia\n@PressTV",
+  "translated": true
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | الديوان الأميري القطري: أمير دولة #قطر أكد ضرورة الحيلولة دون انزلاق المنطقة إلى مزيد من الصراعات",
+  "link": "https://t.me/AjaNews/530677",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 7150,
+  "ts": "2027-01-02T21:08:51+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | الديوان الأميري القطري: أمير دولة #قطر والرئيس الفرنسي استعرضا في الاتصال مساعي احتواء الأزمة واستئناف المفاوضات بما يفضي إلى تسوية مستدامة",
+  "link": "https://t.me/AjaNews/530676",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 8180,
+  "ts": "2027-01-02T21:08:21+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ الخارجية الإيرانية: لافروف اكد ضرورة مواصلة الحوار الإقليمي لتعزيز الثقة وضمان الأمن والاستقرار\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528578",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 277,
+  "ts": "2027-01-02T21:08:19+04:00"
+ },
+ {
+  "channel": "QudsN",
+  "text": "عاجل | المتحدث باسم مقر \"خاتم الأنبياء\": بعد الهجمات على إيران.. وصلنا أمر من المرشد \"مجتبى الخامنئي\" باستمرار ضرباتنا وعدم وقف إطلاق النار.",
+  "link": "https://t.me/QudsN/762085",
+  "image": "https://cdn4.telesco.pe/file/JRGz5w76xLdgvtn_5k6WU3Rx8IF5wLq-AmyOK74a0dZlVnD8o6yRL6OQTJ9yzpydToW0FVW0RR3UysSzVfJtdZDFHP8liuK1Bppxy1j80dAKMpSbbxEMlA05qkuXpTa3Yei7qJig6NMBKCoViPP-kGSlLBEiHGRj5-Z3FINZomMsKwZNuB2hV7ozGUZ1X2ltd3eBJC-KYO4pntN9wcI95NN87iY2G7M-WpxfyuRV5k8AkSeduea0F9HaMi9EBXTUMlIvNNXG6BRXHlXqKVe_BKTMPc5PcDP-MMAtTact_Oqo6YLw8BaMGOUbvDI0UaAzoFOuZTWL7o8c__DQE8MzFg.jpg",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 2540,
+  "ts": "2027-01-02T21:07:38+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ الخارجية الإيرانية: لافروف اكد ان موسكو سبق أن حذّرت دول المنطقة من مخاطر التعاون مع قوى من خارج المنطقة\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528577",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 277,
+  "ts": "2027-01-02T21:07:30+04:00"
+ },
+ {
+  "channel": "ajanews",
+  "text": "عاجل | الديوان الأميري القطري: أمير دولة #قطر تلقى اتصالا من الرئيس الفرنسي ناقش التطورات وانعكاساتها الخطيرة على الأمن والسلم الإقليمي والدولي",
+  "link": "https://t.me/AjaNews/530675",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 9210,
+  "ts": "2027-01-02T21:07:21+04:00"
+ },
+ {
+  "channel": "alalamarabic",
+  "text": "🔴 عاجل\n⭕️ الخارجية الإيرانية: لافروف أعرب عن أسفه لسقوط أطفال ومواطنين إيرانيين بين شهيد وجريح وكذلك اغتيال مسؤولين إيرانيين بارزين\n🆔 @alalamarabic",
+  "link": "https://t.me/alalamarabic/528576",
+  "image": "",
+  "video": false,
+  "playable": false,
+  "duration": "",
+  "views": 368,
+  "ts": "2027-01-02T21:05:48+04:00"
+ },
+ {
+  "channel": "alakhbar_news",
   "text": "▪️لم يبقَ من «المتهم البريء» (1928)، أول فيلم روائي سوري، سوى دقيقتين. واليوم، يواجه الأرشيف السينمائي السوري مصيراً ملتبساً، وسط مخاوف من ترحيله أو إتلافه تحت ذرائع سياسية.\nمن «كفر قاسم» لبرهان علوية و«نجوم النهار» لأسامة محمد و«الليل» لمحمد ملص، إلى وثائقيات عمر أميرالاي، تختزن السينما السورية ذاكرة مجتمع بأكمله، لا يجوز اختزالها بتاريخ النظام الذي أُنتجت في عهده.\nلقراءة المقال كاملاً👇\nمروة جردي | أرشيف السينما السورية في خطر؟\nhttps://www.al-akhbar.com/NewspaperArticles/culture/915674/",
   "link": "https://t.me/alakhbar_news/104952",
   "image": "https://cdn4.telesco.pe/file/SLKZozEaaYCdPh-6UC4jl6o_ipZAtF7Dgs6cxW4iQacrdmb11WL-Mq60ahDPGb4RYVATQfuIAu5nGqK4py4aqsl4cYvD5JCPLb85JPM_s4hf7PdNwdhg-MlF2ah5KpeN4Ej_g3U5PTAvdQELIx3SaVRVPUS--COnhw0V7Kn8DVLIMc3871CgbtoCC97HXJq6t-JzPA-vPLCGttw4dDLL553D-8G8I7aHkDILV2eZCQufk9tRpljJXRc057OxsPSlB9SkmkTXMUHM9XoTA-UXU74Y-mHTgRe58mW02UpAJIM6JQ_27fOeRzNCpGcXASWhZHm-ra0wV9StGmhb-YJnwA.jpg",
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2,
+  "views": 451,
   "ts": "2027-01-02T21:05:25+04:00"
  },
  {
@@ -18,7 +244,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 62,
+  "views": 399,
   "ts": "2027-01-02T21:04:59+04:00"
  },
  {
@@ -29,7 +255,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 110,
+  "views": 451,
   "ts": "2027-01-02T21:04:27+04:00"
  },
  {
@@ -40,7 +266,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1,
+  "views": 12300,
   "ts": "2027-01-02T21:04:21+04:00"
  },
  {
@@ -51,7 +277,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4,
+  "views": 5070,
   "ts": "2027-01-02T21:04:20+04:00"
  },
  {
@@ -62,7 +288,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 91,
+  "views": 395,
   "ts": "2027-01-02T21:04:00+04:00"
  },
  {
@@ -73,7 +299,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1030,
+  "views": 13300,
   "ts": "2027-01-02T21:03:51+04:00"
  },
  {
@@ -84,7 +310,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4090,
+  "views": 13300,
   "ts": "2027-01-02T21:02:21+04:00"
  },
  {
@@ -95,7 +321,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 244,
+  "views": 553,
   "ts": "2027-01-02T21:02:19+04:00"
  },
  {
@@ -106,7 +332,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2380,
+  "views": 5410,
   "ts": "2027-01-02T21:01:52+04:00"
  },
  {
@@ -117,7 +343,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 242,
+  "views": 555,
   "ts": "2027-01-02T21:01:38+04:00"
  },
  {
@@ -128,7 +354,7 @@
   "video": true,
   "playable": false,
   "duration": "0:35",
-  "views": 1550,
+  "views": 4110,
   "ts": "2027-01-02T21:01:12+04:00"
  },
  {
@@ -139,7 +365,7 @@
   "video": true,
   "playable": false,
   "duration": "0:35",
-  "views": 1550,
+  "views": 3660,
   "ts": "2027-01-02T21:01:04+04:00"
  },
  {
@@ -150,7 +376,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 213,
+  "views": 488,
   "ts": "2027-01-02T21:01:04+04:00"
  },
  {
@@ -161,7 +387,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1550,
+  "views": 3590,
   "ts": "2027-01-02T20:59:56+04:00"
  },
  {
@@ -172,7 +398,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8150,
+  "views": 16400,
   "ts": "2027-01-02T20:59:51+04:00"
  },
  {
@@ -183,7 +409,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8180,
+  "views": 16400,
   "ts": "2027-01-02T20:59:21+04:00"
  },
  {
@@ -194,7 +420,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 334,
+  "views": 547,
   "ts": "2027-01-02T20:59:06+04:00"
  },
  {
@@ -205,7 +431,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 9180,
+  "views": 16400,
   "ts": "2027-01-02T20:58:50+04:00"
  },
  {
@@ -216,7 +442,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 334,
+  "views": 547,
   "ts": "2027-01-02T20:58:38+04:00"
  },
  {
@@ -227,7 +453,7 @@
   "video": true,
   "playable": true,
   "duration": "0:52",
-  "views": 2150,
+  "views": 3580,
   "ts": "2027-01-02T20:58:14+04:00"
  },
  {
@@ -238,7 +464,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4030,
+  "views": 7740,
   "ts": "2027-01-02T20:58:08+04:00"
  },
  {
@@ -249,7 +475,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 9240,
+  "views": 17400,
   "ts": "2027-01-02T20:57:50+04:00"
  },
  {
@@ -260,7 +486,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 9210,
+  "views": 17400,
   "ts": "2027-01-02T20:57:20+04:00"
  },
  {
@@ -271,7 +497,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 12300,
+  "views": 18400,
   "ts": "2027-01-02T20:55:51+04:00"
  },
  {
@@ -282,7 +508,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 396,
+  "views": 608,
   "ts": "2027-01-02T20:55:26+04:00"
  },
  {
@@ -293,7 +519,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5390,
+  "views": 9100,
   "ts": "2027-01-02T20:55:20+04:00"
  },
  {
@@ -304,7 +530,7 @@
   "video": true,
   "playable": true,
   "duration": "0:26",
-  "views": 2790,
+  "views": 4060,
   "ts": "2027-01-02T20:55:20+04:00"
  },
  {
@@ -315,7 +541,7 @@
   "video": true,
   "playable": true,
   "duration": "0:26",
-  "views": 79,
+  "views": 119,
   "ts": "2027-01-02T20:53:42+04:00"
  },
  {
@@ -326,7 +552,7 @@
   "video": true,
   "playable": true,
   "duration": "3:06",
-  "views": 1250,
+  "views": 1880,
   "ts": "2027-01-02T20:53:15+04:00"
  },
  {
@@ -337,7 +563,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 488,
+  "views": 640,
   "ts": "2027-01-02T20:52:41+04:00"
  },
  {
@@ -348,7 +574,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 15400,
+  "views": 21500,
   "ts": "2027-01-02T20:52:21+04:00"
  },
  {
@@ -359,7 +585,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 520,
+  "views": 671,
   "ts": "2027-01-02T20:50:37+04:00"
  },
  {
@@ -370,7 +596,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 103,
+  "views": 142,
   "ts": "2027-01-02T20:50:31+04:00"
  },
  {
@@ -381,7 +607,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 7730,
+  "views": 10400,
   "ts": "2027-01-02T20:50:28+04:00"
  },
  {
@@ -392,7 +618,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 17400,
+  "views": 23500,
   "ts": "2027-01-02T20:49:50+04:00"
  },
  {
@@ -403,7 +629,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 8070,
+  "views": 10700,
   "ts": "2027-01-02T20:48:30+04:00"
  },
  {
@@ -414,7 +640,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 124,
+  "views": 158,
   "ts": "2027-01-02T20:48:22+04:00"
  },
  {
@@ -425,7 +651,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 579,
+  "views": 700,
   "ts": "2027-01-02T20:48:09+04:00"
  },
  {
@@ -436,7 +662,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 20400,
+  "views": 24500,
   "ts": "2027-01-02T20:45:50+04:00"
  },
  {
@@ -447,7 +673,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 681,
+  "views": 855,
   "ts": "2027-01-02T20:45:42+04:00"
  },
  {
@@ -458,7 +684,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 20500,
+  "views": 24500,
   "ts": "2027-01-02T20:45:20+04:00"
  },
  {
@@ -469,7 +695,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 20500,
+  "views": 24500,
   "ts": "2027-01-02T20:44:55+04:00"
  },
  {
@@ -480,7 +706,7 @@
   "video": true,
   "playable": true,
   "duration": "0:09",
-  "views": 5570,
+  "views": 6290,
   "ts": "2027-01-02T20:44:52+04:00"
  },
  {
@@ -491,7 +717,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 10400,
+  "views": 12100,
   "ts": "2027-01-02T20:44:29+04:00"
  },
  {
@@ -502,7 +728,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5580,
+  "views": 6310,
   "ts": "2027-01-02T20:43:42+04:00"
  },
  {
@@ -513,7 +739,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 646,
+  "views": 767,
   "ts": "2027-01-02T20:43:25+04:00"
  },
  {
@@ -524,7 +750,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 10700,
+  "views": 13100,
   "ts": "2027-01-02T20:42:59+04:00"
  },
  {
@@ -535,7 +761,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 676,
+  "views": 737,
   "ts": "2027-01-02T20:42:43+04:00"
  },
  {
@@ -546,7 +772,7 @@
   "video": true,
   "playable": true,
   "duration": "0:30",
-  "views": 4950,
+  "views": 5760,
   "ts": "2027-01-02T20:42:25+04:00"
  },
  {
@@ -557,7 +783,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 676,
+  "views": 766,
   "ts": "2027-01-02T20:41:23+04:00"
  },
  {
@@ -568,7 +794,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5570,
+  "views": 6160,
   "ts": "2027-01-02T20:39:42+04:00"
  },
  {
@@ -579,7 +805,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 706,
+  "views": 766,
   "ts": "2027-01-02T20:39:18+04:00"
  },
  {
@@ -590,7 +816,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 24500,
+  "views": 28600,
   "ts": "2027-01-02T20:38:25+04:00"
  },
  {
@@ -601,7 +827,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 12100,
+  "views": 14400,
   "ts": "2027-01-02T20:37:37+04:00"
  },
  {
@@ -612,7 +838,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 862,
+  "views": 969,
   "ts": "2027-01-02T20:37:11+04:00"
  },
  {
@@ -623,7 +849,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5590,
+  "views": 6580,
   "ts": "2027-01-02T20:36:58+04:00"
  },
  {
@@ -634,7 +860,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 26600,
+  "views": 29600,
   "ts": "2027-01-02T20:36:25+04:00"
  },
  {
@@ -645,7 +871,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2310,
+  "views": 2810,
   "ts": "2027-01-02T20:36:09+04:00",
   "original": "🔴 IRGC targeted the US destroyer USS Paul Hamilton, located 290 kilometers south of Iran’s Chabahar port.\n@PressTV",
   "translated": true
@@ -658,7 +884,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 743,
+  "views": 803,
   "ts": "2027-01-02T20:36:04+04:00"
  },
  {
@@ -669,7 +895,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 680,
+  "views": 770,
   "ts": "2027-01-02T20:35:47+04:00"
  },
  {
@@ -680,7 +906,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5840,
+  "views": 6530,
   "ts": "2027-01-02T20:34:51+04:00"
  },
  {
@@ -691,7 +917,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 693,
+  "views": 783,
   "ts": "2027-01-02T20:34:33+04:00"
  },
  {
@@ -702,7 +928,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 27600,
+  "views": 30600,
   "ts": "2027-01-02T20:34:25+04:00"
  },
  {
@@ -713,7 +939,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 13100,
+  "views": 14800,
   "ts": "2027-01-02T20:34:10+04:00"
  },
  {
@@ -724,7 +950,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 928,
+  "views": 1030,
   "ts": "2027-01-02T20:33:58+04:00"
  },
  {
@@ -735,7 +961,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 927,
+  "views": 1030,
   "ts": "2027-01-02T20:33:57+04:00"
  },
  {
@@ -746,7 +972,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 13100,
+  "views": 14500,
   "ts": "2027-01-02T20:33:31+04:00"
  },
  {
@@ -757,7 +983,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6190,
+  "views": 6640,
   "ts": "2027-01-02T20:32:47+04:00"
  },
  {
@@ -768,7 +994,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5990,
+  "views": 6200,
   "ts": "2027-01-02T20:32:03+04:00"
  },
  {
@@ -779,7 +1005,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5010,
+  "views": 5560,
   "ts": "2027-01-02T20:31:34+04:00"
  },
  {
@@ -790,7 +1016,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2600,
+  "views": 2990,
   "ts": "2027-01-02T20:30:22+04:00",
   "original": "🔴 Pete Hegseth comments on US strikes against Iran:\n“We dropped the mother of all bombs last night.”\n@PressTV",
   "translated": true
@@ -803,7 +1029,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 13400,
+  "views": 15800,
   "ts": "2027-01-02T20:30:21+04:00"
  },
  {
@@ -814,7 +1040,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5500,
+  "views": 6110,
   "ts": "2027-01-02T20:30:11+04:00"
  },
  {
@@ -825,7 +1051,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5510,
+  "views": 5670,
   "ts": "2027-01-02T20:29:45+04:00"
  },
  {
@@ -836,7 +1062,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 779,
+  "views": 839,
   "ts": "2027-01-02T20:29:01+04:00"
  },
  {
@@ -847,7 +1073,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 14400,
+  "views": 15800,
   "ts": "2027-01-02T20:28:26+04:00"
  },
  {
@@ -858,7 +1084,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 14400,
+  "views": 15800,
   "ts": "2027-01-02T20:27:48+04:00"
  },
  {
@@ -869,7 +1095,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5020,
+  "views": 5640,
   "ts": "2027-01-02T20:27:25+04:00"
  },
  {
@@ -880,7 +1106,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 14400,
+  "views": 15800,
   "ts": "2027-01-02T20:26:12+04:00"
  },
  {
@@ -891,7 +1117,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2780,
+  "views": 3110,
   "ts": "2027-01-02T20:25:27+04:00",
   "original": "Iran's security chief, Major General Mohsen Rezaei:\nA gambler whose mouth writes checks should know his army can’t cash them. Iran’s lionhearted men will make him tremble at the name IRAN all his life.\n@PressTV",
   "translated": true
@@ -904,7 +1130,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31600,
+  "views": 33700,
   "ts": "2027-01-02T20:25:24+04:00"
  },
  {
@@ -915,7 +1141,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 14400,
+  "views": 15800,
   "ts": "2027-01-02T20:25:03+04:00"
  },
  {
@@ -926,7 +1152,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 840,
+  "views": 930,
   "ts": "2027-01-02T20:24:43+04:00"
  },
  {
@@ -937,7 +1163,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 14400,
+  "views": 15700,
   "ts": "2027-01-02T20:24:34+04:00"
  },
  {
@@ -948,7 +1174,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31700,
+  "views": 33700,
   "ts": "2027-01-02T20:24:19+04:00"
  },
  {
@@ -970,7 +1196,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1060,
+  "views": 1170,
   "ts": "2027-01-02T20:23:19+04:00"
  },
  {
@@ -981,7 +1207,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 884,
+  "views": 914,
   "ts": "2027-01-02T20:22:30+04:00"
  },
  {
@@ -992,7 +1218,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 31700,
+  "views": 33700,
   "ts": "2027-01-02T20:22:24+04:00"
  },
  {
@@ -1003,7 +1229,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 2860,
+  "views": 3220,
   "ts": "2027-01-02T20:21:00+04:00",
   "original": "Pezeshkian vows 'crushing response' to US-Israeli aggression\nThe Iranian president says the nation will remain steadfast and unbreakable in the face of aggressor enemies.\n@PressTV",
   "translated": true
@@ -1016,7 +1242,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6160,
+  "views": 6620,
   "ts": "2027-01-02T20:20:44+04:00"
  },
  {
@@ -1027,7 +1253,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 894,
+  "views": 924,
   "ts": "2027-01-02T20:19:43+04:00"
  },
  {
@@ -1038,7 +1264,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1130,
+  "views": 1170,
   "ts": "2027-01-02T20:18:32+04:00"
  },
  {
@@ -1049,7 +1275,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 32700,
+  "views": 35800,
   "ts": "2027-01-02T20:18:18+04:00"
  },
  {
@@ -1060,7 +1286,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 901,
+  "views": 931,
   "ts": "2027-01-02T20:17:51+04:00"
  },
  {
@@ -1071,7 +1297,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1130,
+  "views": 1200,
   "ts": "2027-01-02T20:16:56+04:00"
  },
  {
@@ -1082,7 +1308,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1100,
+  "views": 1140,
   "ts": "2027-01-02T20:16:55+04:00"
  },
  {
@@ -1093,7 +1319,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33700,
+  "views": 35800,
   "ts": "2027-01-02T20:16:53+04:00"
  },
  {
@@ -1104,7 +1330,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 934,
+  "views": 964,
   "ts": "2027-01-02T20:16:22+04:00"
  },
  {
@@ -1115,7 +1341,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33700,
+  "views": 35800,
   "ts": "2027-01-02T20:15:53+04:00"
  },
  {
@@ -1126,7 +1352,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3030,
+  "views": 3320,
   "ts": "2027-01-02T20:15:47+04:00",
   "original": "🔴 IRGC targeted and heavily struck the US Akrotiri base in Cyprus. It also targeted a camp housing US troops near the Al-Kharj Air Base in Saudi Arabia, killing and wounding a large number of American military personnel.\n@PressTV",
   "translated": true
@@ -1139,7 +1365,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 7070,
+  "views": 7270,
   "ts": "2027-01-02T20:15:36+04:00"
  },
  {
@@ -1150,7 +1376,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 928,
+  "views": 988,
   "ts": "2027-01-02T20:14:48+04:00"
  },
  {
@@ -1161,7 +1387,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33700,
+  "views": 35800,
   "ts": "2027-01-02T20:14:23+04:00"
  },
  {
@@ -1172,7 +1398,7 @@
   "video": true,
   "playable": false,
   "duration": "2:52",
-  "views": 6700,
+  "views": 7150,
   "ts": "2027-01-02T20:13:57+04:00"
  },
  {
@@ -1194,7 +1420,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5800,
+  "views": 6220,
   "ts": "2027-01-02T20:12:43+04:00"
  },
  {
@@ -1205,7 +1431,7 @@
   "video": true,
   "playable": false,
   "duration": "1:09",
-  "views": 6480,
+  "views": 6650,
   "ts": "2027-01-02T20:11:18+04:00"
  },
  {
@@ -1216,7 +1442,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 15800,
+  "views": 17100,
   "ts": "2027-01-02T20:10:44+04:00"
  },
  {
@@ -1227,7 +1453,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1160,
+  "views": 1230,
   "ts": "2027-01-02T20:10:15+04:00"
  },
  {
@@ -1238,7 +1464,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 35800,
+  "views": 36900,
   "ts": "2027-01-02T20:09:52+04:00"
  },
  {
@@ -1249,7 +1475,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33800,
+  "views": 36800,
   "ts": "2027-01-02T20:09:22+04:00"
  },
  {
@@ -1260,7 +1486,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33800,
+  "views": 36800,
   "ts": "2027-01-02T20:07:52+04:00"
  },
  {
@@ -1271,7 +1497,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 33800,
+  "views": 36800,
   "ts": "2027-01-02T20:07:18+04:00"
  },
  {
@@ -1282,7 +1508,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1010,
+  "views": 1040,
   "ts": "2027-01-02T20:07:16+04:00"
  },
  {
@@ -1293,19 +1519,8 @@
   "video": true,
   "playable": false,
   "duration": "3:15",
-  "views": 6380,
+  "views": 6690,
   "ts": "2027-01-02T20:06:39+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | الخارجية الإيرانية: عراقجي بحث مع نظيره الروسي تطورات الهجمات العدوانية الأمريكية الصهيونية",
-  "link": "https://t.me/AjaNews/530646",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 34800,
-  "ts": "2027-01-02T20:03:52+04:00"
  },
  {
   "channel": "QudsN",
@@ -1315,7 +1530,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5910,
+  "views": 6440,
   "ts": "2027-01-02T20:03:38+04:00"
  },
  {
@@ -1326,19 +1541,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1020,
+  "views": 1090,
   "ts": "2027-01-02T20:03:27+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | الخارجية القطرية: رئيس الوزراء وزير الخارجية بحث في اتصال مع وزير خارجية روسيا جهود خفض التصعيد بالمنطقة",
-  "link": "https://t.me/AjaNews/530645",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 33700,
-  "ts": "2027-01-02T20:03:17+04:00"
  },
  {
   "channel": "almayadeen",
@@ -1359,7 +1563,7 @@
   "video": true,
   "playable": true,
   "duration": "1:00",
-  "views": 3350,
+  "views": 3580,
   "ts": "2027-01-02T20:01:53+04:00",
   "original": "▶️ Iran will “deliver a historic and unforgettable lesson to a desperate enemy”\n@PressTV",
   "translated": true
@@ -1372,7 +1576,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6280,
+  "views": 6970,
   "ts": "2027-01-02T20:01:16+04:00"
  },
  {
@@ -1383,7 +1587,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6740,
+  "views": 7590,
   "ts": "2027-01-02T20:00:26+04:00"
  },
  {
@@ -1394,7 +1598,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1050,
+  "views": 1140,
   "ts": "2027-01-02T19:59:51+04:00"
  },
  {
@@ -1405,7 +1609,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6020,
+  "views": 6510,
   "ts": "2027-01-02T19:59:30+04:00"
  },
  {
@@ -1416,7 +1620,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6410,
+  "views": 7060,
   "ts": "2027-01-02T19:58:56+04:00"
  },
  {
@@ -1427,7 +1631,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 17100,
+  "views": 18400,
   "ts": "2027-01-02T19:58:18+04:00"
  },
  {
@@ -1438,7 +1642,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 7330,
+  "views": 7640,
   "ts": "2027-01-02T19:56:15+04:00"
  },
  {
@@ -1449,7 +1653,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1140,
+  "views": 1180,
   "ts": "2027-01-02T19:54:13+04:00"
  },
  {
@@ -1460,7 +1664,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1110,
+  "views": 1180,
   "ts": "2027-01-02T19:54:11+04:00"
  },
  {
@@ -1471,7 +1675,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1110,
+  "views": 1180,
   "ts": "2027-01-02T19:53:58+04:00"
  },
  {
@@ -1482,19 +1686,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 6540,
+  "views": 7010,
   "ts": "2027-01-02T19:52:24+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | المكتب الإعلامي لحكومة #دبي: الأصوات المسموعة بمناطق مختلفة من #دبي ناجمة عن اعتراضات ناجحة",
-  "link": "https://t.me/AjaNews/530644",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 37900,
-  "ts": "2027-01-02T19:52:22+04:00"
  },
  {
   "channel": "QudsN",
@@ -1504,7 +1697,7 @@
   "video": true,
   "playable": true,
   "duration": "0:12",
-  "views": 6900,
+  "views": 7460,
   "ts": "2027-01-02T19:52:11+04:00"
  },
  {
@@ -1519,17 +1712,6 @@
   "ts": "2027-01-02T19:50:44+04:00"
  },
  {
-  "channel": "ajanews",
-  "text": "عاجل | يديعوت أحرونوت: المجلس الوزاري الإسرائيلي المصغر يعقد اجتماعا أمنيا عبر الهاتف",
-  "link": "https://t.me/AjaNews/530643",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 37900,
-  "ts": "2027-01-02T19:50:21+04:00"
- },
- {
   "channel": "PressTV",
   "text": "✍️رأي- العدوان الجديد على إيران يفضح النزعة الأمريكية المتهورة للحرب ويعمق الفوضى الإقليمية\nإن العدوان الأمريكي الإسرائيلي المتجدد ضد إيران يكشف افتقار واشنطن إلى الأهداف الاستراتيجية، ويعمق عدم الاستقرار الإقليمي ويعزز حق طهران في الدفاع عن سيادتها ضد الهجمات غير القانونية.\nبقلم إقبال جاسات\n@برس تي في",
   "link": "https://t.me/presstv/221639",
@@ -1537,21 +1719,10 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3720,
+  "views": 3890,
   "ts": "2027-01-02T19:50:14+04:00",
   "original": "✍️ Opinion- New aggression against Iran exposes US reckless warmongering and deepens regional chaos\nRenewed US-Israeli aggression against Iran exposes Washington’s lack of strategic objectives, deepens regional instability and reinforces Tehran’s right to defend its sovereignty against unlawful attacks.\nBy Iqbal Jassat\n@PressTV",
   "translated": true
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | الداخلية البحرينية: تنبيه بوجود خطر وندعو المواطنين والمقيمين إلى التوجه إلى أقرب مكان آمن",
-  "link": "https://t.me/AjaNews/530642",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 37800,
-  "ts": "2027-01-02T19:49:46+04:00"
  },
  {
   "channel": "alalamarabic",
@@ -1561,19 +1732,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1140,
+  "views": 1200,
   "ts": "2027-01-02T19:49:17+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | المتحدث باسم البيت الأبيض: النظام الإيراني يحاول إظهار نفسه أقوى مما هو عليه للحفاظ على سيطرته على الإيرانيين",
-  "link": "https://t.me/AjaNews/530641",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 36800,
-  "ts": "2027-01-02T19:49:16+04:00"
  },
  {
   "channel": "almayadeen",
@@ -1594,32 +1754,10 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3640,
+  "views": 3780,
   "ts": "2027-01-02T19:47:29+04:00",
   "original": "🔴 Eight vessels targeted in Persian Gulf and Gulf of Oman after IRGC warning\n@PressTV",
   "translated": true
- },
- {
-  "channel": "QudsN",
-  "text": "عاجل | بحرية الحرس الثوري الإيراني: تدمير 8 سفن مخالفة في الخليج وبحر عُمان عقب انتهاء مهلة حددتها قواتنا.",
-  "link": "https://t.me/QudsN/762043",
-  "image": "https://cdn4.telesco.pe/file/dzN3gfwWA--LcMrPPjb6xAE1OQ1NdD-ldy7hF1RQ3fgNvDvY4zsBP9CKw9Bdm4Yih8NpR51-gkdGv6tJZoX1tN1-5iyIx-Jf3dJLeVXPgzUd7-JTKWJ3uHCCpNDle6Bi2utTXou0AGoYT6Y4Ei-oGxXdbkvtptKef9381blnzXos1moCUlPTefUHmoWfU-2ULntYDTMmXYaYQLSUqGIXuK5AoNWSOCQn2FYbDEvhR1CBZbIr3845PdewI-7CFdmoydsZ037dQYtlqc_eRxK86YHbLKbMtwfwjm83ed1poGwAuasPqVf1GGr5Cxj8CJicuZ36af5ikmjJb9nPC8xxHw.jpg",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 7450,
-  "ts": "2027-01-02T19:47:24+04:00"
- },
- {
-  "channel": "ajanews",
-  "text": "عاجل | إذاعة الجيش الإسرائيلي: استدعاء فرق الدفاع المحلية في البلدات الحدودية الشمالية لاحتمال استئناف المواجهة مع #حزب_الله",
-  "link": "https://t.me/AjaNews/530640",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 36800,
-  "ts": "2027-01-02T19:47:16+04:00"
  },
  {
   "channel": "almayadeen",
@@ -1640,7 +1778,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1250,
+  "views": 1290,
   "ts": "2027-01-02T19:46:17+04:00"
  },
  {
@@ -1651,7 +1789,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 18400,
+  "views": 18500,
   "ts": "2027-01-02T19:45:51+04:00"
  },
  {
@@ -1662,7 +1800,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1130,
+  "views": 1190,
   "ts": "2027-01-02T19:44:56+04:00"
  },
  {
@@ -1673,7 +1811,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1190,
+  "views": 1260,
   "ts": "2027-01-02T19:44:22+04:00"
  },
  {
@@ -1684,7 +1822,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1140,
+  "views": 1170,
   "ts": "2027-01-02T19:43:39+04:00"
  },
  {
@@ -1706,19 +1844,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1070,
+  "views": 1130,
   "ts": "2027-01-02T19:42:21+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴عاجل\n⭕️ اللواء أمير حاتمي: أي عدوان جديد على إيران سيُواجَه برد حاسم وقاسٍ يجعل العدو يندم على فعلته\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528544",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 992,
-  "ts": "2027-01-02T19:41:30+04:00"
  },
  {
   "channel": "almayadeen",
@@ -1739,7 +1866,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 18200,
+  "views": 18500,
   "ts": "2027-01-02T19:41:05+04:00"
  },
  {
@@ -1750,7 +1877,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3800,
+  "views": 3970,
   "ts": "2027-01-02T19:40:47+04:00",
   "original": "Three soldiers killed, 14 wounded in airstrikes targeting army base in western Iraq\nIraq’s Defense Ministry denounces the attack on an army base in the western Anbar province as “a flagrant violation” of the country’s sovereignty, and “a serious transgression of international laws and norms.”\n@PressTV",
   "translated": true
@@ -1763,7 +1890,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1190,
+  "views": 1230,
   "ts": "2027-01-02T19:40:14+04:00"
  },
  {
@@ -1774,52 +1901,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1230,
+  "views": 1290,
   "ts": "2027-01-02T19:40:14+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴عاجل\n⭕️ القائد العام للجيش الإيراني اللواء أمير حاتمي: الشعب الإيراني مطمئن بأن العدو سيواجه هزيمة كبرى وذلا كبيرا\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528543",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 985,
-  "ts": "2027-01-02T19:40:04+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴عاجل\n⭕️ البعثة الإيرانية في فيينا: الهجمات على المنشآت الإيرانية ألحقت أضراراً جسيمة بحق الاستخدام السلمي للطاقة النووية\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528542",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 979,
-  "ts": "2027-01-02T19:39:16+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴عاجل\n⭕️ البعثة الإيرانية: الهجمات غير القانونية ضد المنشآت النووية الخاضعة للضمانات جعلت التنفيذ الاعتيادي للضمانات في #إيران مستحيلاً\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528541",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 946,
-  "ts": "2027-01-02T19:38:49+04:00"
- },
- {
-  "channel": "alalamarabic",
-  "text": "🔴عاجل\n⭕️ البعثة الإيرانية لدى الأمم المتحدة في فيينا: ندين الأعمال العدوانية على #إيران بما فيها الهجمات على منشآت نووية سلمية\n🆔 @alalamarabic",
-  "link": "https://t.me/alalamarabic/528540",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 906,
-  "ts": "2027-01-02T19:38:09+04:00"
  },
  {
   "channel": "almayadeen",
@@ -1829,7 +1912,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 18200,
+  "views": 18500,
   "ts": "2027-01-02T19:38:07+04:00"
  },
  {
@@ -1851,7 +1934,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1190,
+  "views": 1230,
   "ts": "2027-01-02T19:36:56+04:00"
  },
  {
@@ -1873,7 +1956,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3750,
+  "views": 3910,
   "ts": "2027-01-02T19:35:14+04:00",
   "original": "🔴 Two young choir members, Helma and Hosna Afshar, were martyred early this morning in the US-Israeli attack on a residential area in Pardis, Iran.\n@PressTV",
   "translated": true
@@ -1908,21 +1991,10 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 3790,
+  "views": 3960,
   "ts": "2027-01-02T19:30:34+04:00",
   "original": "IRGC chief: Enemy will regret its miscalculation; Iran in control of battlefield\nThe IRGC chief dismisses enemy’s claims about his assassination alongside the Leader of the Islamic Revolution during the third US-Israel war.\n@PressTV",
   "translated": true
- },
- {
-  "channel": "almayadeen",
-  "text": "إيران: \"تسنيم\": استشهاد طفلتين في عدوان أميركي إسرائيلي استهدف منطقة سكنية في مدينة برديس شرقي طهران",
-  "link": "https://t.me/almayadeen/413919",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 18500,
-  "ts": "2027-01-02T19:28:11+04:00"
  },
  {
   "channel": "PressTV",
@@ -1932,7 +2004,7 @@
   "video": true,
   "playable": true,
   "duration": "1:28",
-  "views": 3830,
+  "views": 3960,
   "ts": "2027-01-02T19:27:51+04:00",
   "original": "▶️ Large crowds took to the streets of Berlin, Germany, to express solidarity with Iran and Palestine and denounce the latest US-Israeli attacks on Iran.\n@PressTV",
   "translated": true
@@ -1945,7 +2017,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4020,
+  "views": 4180,
   "ts": "2027-01-02T19:20:06+04:00",
   "original": "🔴 Sirens sound across Tel Aviv and 119 other locations in the occupied territories.\n@PressTV",
   "translated": true
@@ -1958,7 +2030,7 @@
   "video": true,
   "playable": false,
   "duration": "0:55",
-  "views": 3920,
+  "views": 4050,
   "ts": "2027-01-02T19:19:25+04:00",
   "original": "▶️ Footage shows the fifth wave of Iran’s Operation Fath al-Mobin targeting US and Israeli targets in the region.\n@PressTV",
   "translated": true
@@ -1971,7 +2043,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4100,
+  "views": 4230,
   "ts": "2027-01-02T19:11:49+04:00",
   "original": "✍️ Profile: Saeed Jalili – a lifetime of sacrifice, service, resistance and revolutionary commitment\nDr. Saeed Jalili, a veteran political figure and former chief nuclear negotiator, was martyred in a US-Israeli terrorist attack on Sunday, leaving a legacy of sacrifice, resistance and unwavering revolutionary commitment.\nBy Yousef Ramazani\n@PressTV",
   "translated": true
@@ -1984,7 +2056,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1380,
+  "views": 1410,
   "ts": "2027-01-02T19:10:40+04:00"
  },
  {
@@ -1995,7 +2067,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1420,
+  "views": 1450,
   "ts": "2027-01-02T19:07:02+04:00"
  },
  {
@@ -2006,7 +2078,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4130,
+  "views": 4230,
   "ts": "2027-01-02T19:06:14+04:00",
   "original": "📷 Iran's Foreign Minister on his X account on X:\nIran is entitled to self-defense under Article 51 of UN Charter, using every means at our disposal.\n@PressTV",
   "translated": true
@@ -2019,7 +2091,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1240,
+  "views": 1280,
   "ts": "2027-01-02T19:04:07+04:00"
  },
  {
@@ -2030,7 +2102,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 326,
+  "views": 346,
   "ts": "2027-01-02T19:03:57+04:00"
  },
  {
@@ -2041,7 +2113,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1270,
+  "views": 1280,
   "ts": "2027-01-02T19:02:16+04:00"
  },
  {
@@ -2052,7 +2124,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1240,
+  "views": 1270,
   "ts": "2027-01-02T19:02:15+04:00"
  },
  {
@@ -2063,7 +2135,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1210,
+  "views": 1220,
   "ts": "2027-01-02T19:02:13+04:00"
  },
  {
@@ -2074,7 +2146,7 @@
   "video": true,
   "playable": true,
   "duration": "1:03",
-  "views": 4140,
+  "views": 4270,
   "ts": "2027-01-02T19:01:50+04:00",
   "original": "▶️ Reza Vedadi says that the United States only accepts a win-lose approach to international relations, while Iran's civilizational history and religious beliefs inspire its people to resist.\n@PressTV",
   "translated": true
@@ -2087,7 +2159,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1250,
+  "views": 1280,
   "ts": "2027-01-02T18:55:59+04:00"
  },
  {
@@ -2098,7 +2170,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1250,
+  "views": 1310,
   "ts": "2027-01-02T18:52:48+04:00"
  },
  {
@@ -2109,7 +2181,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1280,
+  "views": 1350,
   "ts": "2027-01-02T18:52:48+04:00"
  },
  {
@@ -2120,7 +2192,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1190,
+  "views": 1250,
   "ts": "2027-01-02T18:52:37+04:00"
  },
  {
@@ -2131,30 +2203,8 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 1120,
+  "views": 1160,
   "ts": "2027-01-02T18:52:36+04:00"
- },
- {
-  "channel": "alakhbar_news",
-  "text": "الجيش الإيراني: استهدفنا «منظومة باتريوت» و«رادار الإنذار المبكر» و«منظومة صواريخ هيمارس» في قاعدة «عريفجان» بالكويت و«خزانات الوقود» التابعة للجيش الأميركي في ميناء الفجيرة بالإمارات بصواريخ أرض ـ جو",
-  "link": "https://t.me/alakhbar_news/104920",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 1120,
-  "ts": "2027-01-02T18:52:28+04:00"
- },
- {
-  "channel": "alakhbar_news",
-  "text": "الجيش الإيراني: هاجمنا «المنظومات الرادارية» و«هوائيات الاتصالات والأقمار الصناعية» و«مركز التحكم بالاتصالات عبر الأقمار الصناعية» التابع للجيش الأميركي في قاعدة «العديري» بالكويت بطائرات مسيّرة قتالية انتحارية",
-  "link": "https://t.me/alakhbar_news/104919",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 1150,
-  "ts": "2027-01-02T18:52:27+04:00"
  },
  {
   "channel": "PressTV",
@@ -2164,7 +2214,7 @@
   "video": true,
   "playable": true,
   "duration": "0:23",
-  "views": 4460,
+  "views": 4590,
   "ts": "2027-01-02T18:49:16+04:00",
   "original": "▶️ Iranian Army said it targeted US radar and satellite communication systems at Kuwait’s Al-Adiri base with combat drones, while Patriot and HIMARS systems at Kuwait’s Arifjan base and US military fuel tanks at the UAE’s Fujairah port were also struck with missiles.\n@PressTV",
   "translated": true
@@ -2177,21 +2227,10 @@
   "video": true,
   "playable": true,
   "duration": "0:28",
-  "views": 4410,
+  "views": 4500,
   "ts": "2027-01-02T18:44:33+04:00",
   "original": "▶️ Residents in Iran’s capital, Tehran, performed their night prayers at Enghelab Square. Following US-Israeli airstrikes on Iran, large crowds took to the streets to express support for the country’s government and armed forces.\n@PressTV",
   "translated": true
- },
- {
-  "channel": "alakhbar_news",
-  "text": "الجبهة الداخلية الإسرائيلية: رصد إطلاق صواريخ من إيران باتجاه وسط إسرائيل وعلى المستوطنين الدخول فوراً إلى الملاجئ",
-  "link": "https://t.me/alakhbar_news/104918",
-  "image": "",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 1220,
-  "ts": "2027-01-02T18:44:21+04:00"
  },
  {
   "channel": "PressTV",
@@ -2201,7 +2240,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4480,
+  "views": 4570,
   "ts": "2027-01-02T18:38:07+04:00",
   "original": "Iran’s response to US-Israeli aggression will be unexpected: Judiciary chief\nIran’s judiciary chief says the US-Israeli aggression against Iran is a violation of the UN Charter and the fundamental rules of international law.\n@PressTV",
   "translated": true
@@ -2214,7 +2253,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4590,
+  "views": 4660,
   "ts": "2027-01-02T18:28:16+04:00",
   "original": "One-year-old girl becomes youngest victim of renewed US-Israeli aggression against Iran\nThe latest aggression comes almost a year after the previous US-Israeli war of aggression, which began in February 2026.\n@PressTV",
   "translated": true
@@ -2227,7 +2266,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4690,
+  "views": 4760,
   "ts": "2027-01-02T18:22:38+04:00",
   "original": "In Pictures: Iranians rally in support of Armed Forces amid US-Israeli aggression\nIranians have taken to the streets of Tehran following the latest US-Israeli aggression against the country, gathering at Enghelab Square and the University of Tehran to express support for the Islamic Republic and its Armed Forces.\n@PressTV",
   "translated": true
@@ -2240,7 +2279,7 @@
   "video": true,
   "playable": true,
   "duration": "0:19",
-  "views": 4870,
+  "views": 4930,
   "ts": "2027-01-02T18:12:52+04:00",
   "original": "▶️ Hospital in Karbala overwhelmed by casualties of US-Israeli strikes on Iraq.\nVideo: RT\n@PressTV",
   "translated": true
@@ -2253,7 +2292,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4830,
+  "views": 4930,
   "ts": "2027-01-02T18:07:14+04:00",
   "original": "Iran Army strikes US al-Minhad base in UAE with explosive drones\nThe Iranian Army says it began targeting “enemy bases” across the region.\n@PressTV",
   "translated": true
@@ -2266,7 +2305,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 4880,
+  "views": 4950,
   "ts": "2027-01-02T18:02:29+04:00",
   "original": "Iran’s military chief: US-Israeli interests will be hit in ‘waves of lethal strikes’\nMajor General Ali Abdollahi says the Armed Forces have strengthened their offensive capabilities and launched large-scale missile and drone strikes in response to renewed US-Israeli aggression.\n@PressTV",
   "translated": true
@@ -2279,7 +2318,7 @@
   "video": true,
   "playable": true,
   "duration": "1:01",
-  "views": 5110,
+  "views": 5200,
   "ts": "2027-01-02T17:52:58+04:00",
   "original": "▶️ New footage captures the drone attack on the US Embassy in Baghdad, with Iraqis cheering after the strike.\nVideo: Naya\n@PressTV",
   "translated": true
@@ -2292,7 +2331,7 @@
   "video": true,
   "playable": true,
   "duration": "0:30",
-  "views": 5580,
+  "views": 5650,
   "ts": "2027-01-02T17:45:33+04:00",
   "original": "▶️ Israeli military forces use civilian shelters to protect themselves from Iranian missile attacks.\n@PressTV",
   "translated": true
@@ -2305,7 +2344,7 @@
   "video": true,
   "playable": true,
   "duration": "2:12",
-  "views": 4970,
+  "views": 5090,
   "ts": "2027-01-02T17:38:54+04:00",
   "original": "▶️ Press TV's Nahid Poureisa says that the US and the Israeli regime seek to achieve regime change in Iran while failing to understand the country's political and strategic position.\n@PressTV",
   "translated": true
@@ -2318,7 +2357,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 451,
+  "views": 466,
   "ts": "2027-01-02T17:37:55+04:00"
  },
  {
@@ -2329,7 +2368,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5280,
+  "views": 5340,
   "ts": "2027-01-02T17:32:03+04:00",
   "original": "🔴 Hezbollah Chief: Assassination of top commander Abu Issa clear escalation by Israel",
   "translated": true
@@ -2342,7 +2381,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5580,
+  "views": 5610,
   "ts": "2027-01-02T17:28:20+04:00",
   "original": "🔴 IRGC says it targeted petrochemical facilities in Saudi Arabia’s Jubail, the UAE’s Ruwais refinery, and Saudi Arabia’s Ras Tanura refinery in retaliation for their aggression against Iran, destroying the facilities.\n@PressTV",
   "translated": true
@@ -2355,48 +2394,9 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 5380,
+  "views": 5390,
   "ts": "2027-01-02T17:20:14+04:00",
   "original": "IRGC Aerospace Force detects, destroys intruding Israeli Hermes 450 drone\nThe IRGC says the incident occurred on Saturday morning when the drone penetrated the Iranian skies.\n@PressTV",
-  "translated": true
- },
- {
-  "channel": "PressTV",
-  "text": "🔴 استشهاد نائب وزير الدفاع الإيراني الأسبق العميد ماجد بن الرضا أثناء العدوان الأمريكي الإسرائيلي على إيران.\n@برس تي في",
-  "link": "https://t.me/presstv/221614",
-  "image": "https://cdn4.telesco.pe/file/MT5OGCng5eY0PqrsQhsSPZPEO1WRDbBnXzedZYooLqzIRRamur5K_VdUvhi94MDIL5Q6oKJm42RUxBnAhCTARze4oQR_3s9ubKRMPxsfJ6DpkA1e5H65oUDqQCrrRG_NDauF36V6xYJt-vz6GCIAF4tbDScsyzYisdr0EaZMNbvvhpRznnfvZzODgbK0FZuMus9icOnBaHi511gSDnqf2DsJ80zWLKEYIATr8MRC6Jvy_UURW_TnYs0JluMJcXMK-hil0kAqZTeWVXiZ0AM2QO_eOwwkm6rM9pczRJcmHanbEuBqRfgVGI8PZgk3SbxUNQNxSJ_rNxTK-LXnXeDj_Q.jpg",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 5480,
-  "ts": "2027-01-02T17:11:20+04:00",
-  "original": "🔴 Iran’s former Deputy Defense Minister, Brigadier General Majid Ibn Al-Reza, was martyred during the US-Israeli aggression against Iran.\n@PressTV",
-  "translated": true
- },
- {
-  "channel": "PressTV",
-  "text": "◀️ لقطات ترصد لحظة استهداف طائرة بدون طيار للسفارة الأمريكية في بغداد.\n@برس تي في",
-  "link": "https://t.me/presstv/221613",
-  "image": "https://cdn4.telesco.pe/file/LbWbVtSjVhMdimX6r3YTtX0FtWo07dY-wTqaFQIFjiyVzx649V6ZYOFg4EibrmY9DMnSDlMrjf_abk3BGhPont20u203EDVS1Gc6nFw5sCHflXvv6wO0nkCMxagoU14WFGzgNbBwr_TlyzXqF0FOOVH_MV0xf8uZl4dQ-3aAb_HwDZd5mPFF6z2I2BL9KTETnyj4QtWTQnJy4Z6TR-O-kXlFKVRVCBENskjdEFAgJtu14jPXYcJIERg5TtbcqEveOJ9v5KkxZlP92jzlfPWQnwKfZdkED-vb2Vooyc86sjVluxEz0cWY-KdXEw9olEY37X_9AoO7FrD-maH_FA7QKg",
-  "video": true,
-  "playable": true,
-  "duration": "0:12",
-  "views": 5390,
-  "ts": "2027-01-02T17:08:33+04:00",
-  "original": "▶️ Footage captures the moment a drone struck the US Embassy in Baghdad.\n@PressTV",
-  "translated": true
- },
- {
-  "channel": "PressTV",
-  "text": "🔴 البحرية التابعة للحرس الثوري الإيراني تحذر من أن جميع ناقلات النفط لديها أقل من ساعة واحدة للابتعاد عن الأرصفة في الخليج العربي وخليج عمان، مع الحفاظ على مسافة آمنة تبلغ 20 ميلا بحريا.\n@برس تي في",
-  "link": "https://t.me/presstv/221612",
-  "image": "https://cdn4.telesco.pe/file/D0uzuPeHRhkE-fwjulFD4J3u0AH7pMlRaWXDZFi3PtlMYWJEzkL2mU58U2eDHcFb-D-8Dsnqi0tZbQ82bSZC3zj58RGHLKAWlHaeTCYnw7E0xpCsiFmfD_ofvV1iZy_Ne4BkUb8Z7b5RRQWY7QqTvOGO8tt_D3aREOO0pYohBgxSjHJ0xTthIwMyabT-m8tciB6bKzexbXbh2yq189ZIUws3oTm3Ew8mJjlkjvQKIjLrDF9Fw1eK6XF7St94HyVNWgQwsPT60eiFS5qyjIIe99BSKKIHd-HpGWgDDf1ZifXDagqHIvSB5X0m3LEcfNWIlW-W6rKsw8VUAb_MxQ8D9Q.jpg",
-  "video": false,
-  "playable": false,
-  "duration": "",
-  "views": 5330,
-  "ts": "2027-01-02T17:03:01+04:00",
-  "original": "🔴 The IRGC Navy warns that all oil tankers have less than one hour to move away from docks in the Persian Gulf and the Gulf of Oman, maintaining a safe distance of 20 nautical miles.\n@PressTV",
   "translated": true
  },
  {
@@ -2407,7 +2407,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 539,
+  "views": 550,
   "ts": "2027-01-02T16:12:29+04:00"
  },
  {
@@ -2418,7 +2418,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 572,
+  "views": 582,
   "ts": "2027-01-02T16:04:40+04:00"
  },
  {
@@ -2429,7 +2429,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 608,
+  "views": 616,
   "ts": "2027-01-02T15:20:45+04:00"
  },
  {
@@ -2440,7 +2440,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 597,
+  "views": 607,
   "ts": "2027-01-02T15:20:19+04:00"
  },
  {
@@ -2451,7 +2451,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 580,
+  "views": 590,
   "ts": "2027-01-02T15:09:48+04:00"
  },
  {
@@ -2462,7 +2462,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 833,
+  "views": 839,
   "ts": "2027-01-02T06:42:54+04:00"
  },
  {
@@ -2473,7 +2473,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 894,
+  "views": 899,
   "ts": "2027-01-02T04:25:08+04:00"
  },
  {
@@ -2484,7 +2484,7 @@
   "video": true,
   "playable": true,
   "duration": "0:23",
-  "views": 891,
+  "views": 897,
   "ts": "2027-01-02T04:16:09+04:00"
  },
  {
@@ -2495,7 +2495,7 @@
   "video": true,
   "playable": true,
   "duration": "0:34",
-  "views": 839,
+  "views": 842,
   "ts": "2027-01-02T04:14:16+04:00"
  },
  {
@@ -2506,7 +2506,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 789,
+  "views": 793,
   "ts": "2027-01-02T03:59:47+04:00"
  },
  {
@@ -2517,7 +2517,7 @@
   "video": true,
   "playable": true,
   "duration": "0:04",
-  "views": 757,
+  "views": 763,
   "ts": "2027-01-02T03:57:49+04:00"
  },
  {
@@ -2528,7 +2528,7 @@
   "video": true,
   "playable": true,
   "duration": "0:03",
-  "views": 696,
+  "views": 703,
   "ts": "2027-01-02T03:57:23+04:00"
  },
  {
@@ -2539,7 +2539,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 661,
+  "views": 667,
   "ts": "2027-01-02T03:54:20+04:00"
  },
  {
@@ -2550,7 +2550,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 662,
+  "views": 669,
   "ts": "2027-01-02T03:53:47+04:00"
  },
  {
@@ -2561,7 +2561,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 669,
+  "views": 676,
   "ts": "2027-01-02T03:40:51+04:00"
  },
  {
@@ -2572,7 +2572,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 686,
+  "views": 692,
   "ts": "2027-01-02T03:40:30+04:00"
  },
  {
@@ -2583,7 +2583,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 748,
+  "views": 752,
   "ts": "2027-01-02T03:26:02+04:00"
  },
  {
@@ -2594,7 +2594,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 738,
+  "views": 742,
   "ts": "2027-01-02T03:24:02+04:00"
  },
  {
@@ -2605,7 +2605,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 723,
+  "views": 726,
   "ts": "2027-01-02T03:22:24+04:00"
  },
  {
@@ -2616,7 +2616,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 727,
+  "views": 730,
   "ts": "2027-01-02T03:18:57+04:00"
  },
  {
@@ -2627,7 +2627,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 731,
+  "views": 734,
   "ts": "2027-01-02T03:14:13+04:00"
  },
  {
@@ -2638,7 +2638,7 @@
   "video": true,
   "playable": true,
   "duration": "0:12",
-  "views": 742,
+  "views": 745,
   "ts": "2027-01-02T03:13:28+04:00"
  },
  {
@@ -2649,7 +2649,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 653,
+  "views": 655,
   "ts": "2027-01-02T03:10:24+04:00"
  },
  {
@@ -2660,7 +2660,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 683,
+  "views": 686,
   "ts": "2027-01-02T03:08:49+04:00"
  },
  {
@@ -2671,7 +2671,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 699,
+  "views": 706,
   "ts": "2027-01-02T03:05:19+04:00"
  },
  {
@@ -2682,7 +2682,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 681,
+  "views": 687,
   "ts": "2027-01-02T03:00:53+04:00"
  },
  {
@@ -2693,7 +2693,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 683,
+  "views": 689,
   "ts": "2027-01-02T02:57:15+04:00"
  },
  {
@@ -2704,7 +2704,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 648,
+  "views": 651,
   "ts": "2027-01-02T02:56:54+04:00"
  },
  {
@@ -2715,7 +2715,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 653,
+  "views": 657,
   "ts": "2027-01-02T02:56:39+04:00"
  },
  {
@@ -2726,7 +2726,7 @@
   "video": false,
   "playable": false,
   "duration": "",
-  "views": 658,
+  "views": 662,
   "ts": "2027-01-02T02:51:30+04:00"
  }
 ]
