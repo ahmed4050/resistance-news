@@ -1,10 +1,26 @@
 [
  {
   "channel": "aawsat",
+  "text": "طهران: خامنئي أمر بمواصلة الحرب",
+  "desc": "أعلنت عمليات هيئة الأركان الإيرانية، السبت، أن المرشد مجتبى خامنئي أمر بمواصلة الهجمات على إسرائيل والمصالح الأميركية، وأنه «لن يكون هناك وقف لإطلاق النار».",
+  "link": "https://aawsat.com/node/5359621",
+  "image": "https://aawsat.com/s3/files/styles/414x217/public/2027-01/1933894.jpeg.webp",
+  "ts": "2027-01-02T22:41:27+04:00"
+ },
+ {
+  "channel": "skynews",
+  "text": "مجتبى خامنئي.. مرشد حكم إيران ولم يره الإيرانيون",
+  "desc": "لأكثر من عقدين، مارس مجتبى خامنئي نفوذه من خلف الكواليس، وحين وصل إلى أعلى منصب في إيران، ظل بعيدا عن الأنظار، حتى جاء إعلان الرئيس الأميركي دونالد ترامب مقتله، بعد أقل من 10 أشهر على اختياره خلفا لوالده.",
+  "link": "https://www.skynewsarabia.com/world/1915305-%D9%85%D8%AC%D8%AA%D8%A8%D9%89-%D8%AE%D8%A7%D9%85%D9%86%D8%A6%D9%8A-%D9%85%D8%B1%D8%B4%D8%AF-%D8%AD%D9%83%D9%85-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%84%D9%85-%D9%8A%D8%B1%D9%87-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%88%D9%86",
+  "image": "https://images.skynewsarabia.com/images/v1/2027/01/02/1915303/95/53/1-1915303.jpg",
+  "ts": "2027-01-02T22:39:32+04:00"
+ },
+ {
+  "channel": "aawsat",
   "text": "إسرائيل تراهن على حملة قصيرة ومكثفة ضد إيران",
   "desc": "بعد ساعات من اندلاع الحرب الثالثة ضد إيران، حدّد رئيس الوزراء الإسرائيلي غادي آيزنكوت أهداف الهجوم الحالي، قائلاً إنها تتمثل في منع إيران من امتلاك قدرات نووية",
   "link": "https://aawsat.com/node/5359620",
-  "image": "https://aawsat.com/s3/files/styles/414x217/public/2027-01/1933609.jpeg.webp",
+  "image": "https://static.srpcdigital.com/styles/414x217/public/2027-01/1933609.jpeg.webp?VersionId=hfJVlhNcFdgk.jGzZr6jLpoSf8wDTvsK",
   "ts": "2027-01-02T22:34:13+04:00"
  },
  {
@@ -44,7 +60,7 @@
   "text": "من هو مجتبى خامنئي الذي أُعلن عن مقتله؟",
   "desc": "الرئيس الأمريكي يعلن مقتل مجتبى خامنئي المرشد الأعلى الإيراني، الذي يعدّ من أكثر الشخصيات غموضاً وتأثيراً داخل دوائر السلطة في إيران.",
   "link": "https://www.bbc.com/arabic/articles/cwykk66k735o?at_medium=RSS&at_campaign=rss",
-  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0680/live/24e14360-1bb1-11f1-b629-09d5e8ce2372.jpg",
+  "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1323/live/d9cd3180-06d9-11f2-a288-bda57e09bef0.jpg",
   "ts": "2027-01-02T22:10:09+04:00"
  },
  {
@@ -355,7 +371,7 @@
   "channel": "rt",
   "text": "وكالة تسنيم: إيران تستهدف السفارة الأمريكية في مسقط (فيديو)",
   "desc": "أفادت وكالة \"تسنيم\" الإيرانية، أن القوات الإيرانية استهدفت السفارة الأمريكية في مسقط عاصمة سلطنة عمان.",
-  "link": "https://rtarabic.com/world/1870427-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B3%D9%82%D8%B7/",
+  "link": "https://rtarabic.com/world/1870427-iran-targets-the-us-embassy-in-muscat/",
   "image": "https://cdnv.russiatoday.com/media/pics/2027.01/thumbnail/6b3932be4c59b749be13198e.jpg",
   "ts": "2027-01-02T20:59:40+04:00"
  },
@@ -555,7 +571,7 @@
   "channel": "rt",
   "text": "إيران تعلن استهداف وتدمير قاعدة أكروتيري في قبرص",
   "desc": "أعلن الحرس الثوري الإيراني، في بيان له، استهداف القوات الأمريكية في قاعدة أكروتيري بقبرص وتدميرها.",
-  "link": "https://rtarabic.com/world/1870413-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D8%A8%D8%B1%D8%B5/",
+  "link": "https://rtarabic.com/world/1870413-iran-announces-targeting-and-destroying-akrotiri-base-in-cyprus/",
   "image": "https://cdnv.russiatoday.com/media/pics/2027.01/thumbnail/6b392f2f42360423cd16b232.jpg",
   "ts": "2027-01-02T20:24:46+04:00"
  },
@@ -582,14 +598,6 @@
   "link": "https://rtarabic.com/world/1870417-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B1%D8%AF-%D8%A8%D8%A8%D9%8A%D8%A7%D9%86-%D8%AD%D8%A7%D8%AF-%D8%B9%D9%84%D9%89-%D8%A2%D8%A8%D9%8A-%D8%A3%D8%AD%D9%85%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA%D9%87-%D9%84%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/",
   "image": "https://cdnv.russiatoday.com/media/pics/2027.01/thumbnail/6b39254d42360427a97c9639.jpg",
   "ts": "2027-01-02T20:18:59+04:00"
- },
- {
-  "channel": "aawsat",
-  "text": "اتصالات مصرية لبحث سبل احتواء التصعيد بالمنطقة",
-  "desc": "أجرى وزير الخارجية المصري بدر عبد العاطي، السبت، اتصالات هاتفية مع وزراء خارجية عدد من الدول الخليجية وسوريا وعدد من الدول الأوروبية، لبحث سبل احتواء التصعيد.",
-  "link": "https://aawsat.com/node/5359574",
-  "image": "https://static.srpcdigital.com/styles/414x217/public/2027-01/1933673.jpeg.webp?VersionId=sL9GT.AyJ6TxITndHwUY5UinMvGn8jfD",
-  "ts": "2027-01-02T20:18:51+04:00"
  },
  {
   "channel": "arabi21",
@@ -1310,14 +1318,6 @@
   "link": "https://www.skynewsarabia.com/middle-east/1915252-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B1%D8%A8%D9%83-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
   "image": "https://images.skynewsarabia.com/images/v2/2027/01/02/1915251/95/53/1-1915251.jpg",
   "ts": "2027-01-02T13:37:35+04:00"
- },
- {
-  "channel": "skynews",
-  "text": "إعلام قبرصي: 3 صواريخ إيرانية أُطلقت باتجاه البلاد",
-  "desc": "أفادت وسائل إعلام قبرصية، السبت، نقلا عن مصادر في وزارة الدفاع القبرصية، برصد 3 صواريخ إيرانية أُطلقت باتجاه قبرص، ما دفع السلطات إلى تفعيل نظام الإنذار المبكر في مدينة ليماسول، في تطور يثير مخاوف من امتداد نطاق المواجهة العسكرية في الشرق الأوسط إلى شرق البحر…",
-  "link": "https://www.skynewsarabia.com/world/1915250-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%82%D8%A8%D8%B1%D8%B5%D9%8A-3-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B7%D9%84%D9%82%D8%AA-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF",
-  "image": "https://images.skynewsarabia.com/images/v2/2024/06/20/1723406/95/53/1-1723406.jpg",
-  "ts": "2027-01-02T13:25:55+04:00"
  },
  {
   "channel": "bbc",
