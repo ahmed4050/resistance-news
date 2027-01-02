@@ -157,3 +157,5 @@ footer strong{color:var(--text)}
   .week{padding:4px 14px}.week>div{grid-template-columns:72px 30px 38px 32px 1fr 32px;gap:8px}
 }
 #focus:empty{display:none}
+.visits{display:flex;flex-wrap:wrap;gap:0 16px}
+.tools .visits span{color:var(--accent);font-weight:600}

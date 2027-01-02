@@ -305,4 +305,28 @@ $('theme').onclick=()=>{
 addEventListener('hashchange',route);route();
 const refresh=()=>{load();weather()};
 refresh();setInterval(refresh,EVERY);
-fetch('https://api.counterapi.dev/v1/news-aggregator-oman/visits/up').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count){$('visits').textContent='عدد الزيارات: '+d.count.toLocaleString(LOC);$('visits').hidden=false}}).catch(()=>{});
+
+/* ---------- عدد الزوار ----------
+   visits: زيارة واحدة لكل متصفح في اليوم.
+   beat: كل صفحة ظاهرة ترسل نبضة كل 30 ثانية، فالزيادة بين نبضتين هي عدد الزوار الآن تقريبًا. */
+const COUNT='https://countapi.mileshilliard.com/api/v1/',KEY='ahmed4050-resistance-news-',BEAT=30000;
+const stats={now:null,total:null};
+async function counter(op,name){const r=await fetch(COUNT+op+'/'+KEY+name);if(!r.ok)throw new Error(r.status);const n=Number((await r.json()).value);if(!Number.isFinite(n))throw new Error('value');return n}
+function drawStats(){
+  const t=[stats.now&&'الزوار الآن: '+stats.now.toLocaleString(LOC),stats.total&&'إجمالي الزيارات: '+stats.total.toLocaleString(LOC)].filter(Boolean);
+  document.querySelectorAll('.visits').forEach(e=>{e.replaceChildren(...t.map(x=>el('span','',x)));e.hidden=!t.length});
+}
+async function visit(){
+  const today=new Date().toLocaleDateString('en-CA'),first=store.get('visit')!==today;
+  try{stats.total=await counter(first?'hit':'get','visits');if(first)store.set('visit',today);stats.now=stats.now||1;drawStats()}catch(e){}
+}
+let last=null;
+async function beat(){
+  if(document.hidden){last=null;return}
+  try{
+    const v=await counter('hit','beat'),t=Date.now();
+    if(last&&v>last.v){stats.now=Math.max(1,Math.round((v-last.v)*BEAT/(t-last.t)));drawStats()}
+    last={v,t};
+  }catch(e){last=null}
+}
+visit();beat();setInterval(beat,BEAT);setInterval(visit,EVERY);
