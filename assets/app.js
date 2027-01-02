@@ -4,7 +4,7 @@ const SOURCES={aljazeera:'الجزيرة',bbc:'BBC عربي',skynews:'سكاي �
   PressTV:'Press TV',MiddleEastMonitor:'Middle East Monitor',suppressednews:'Suppressed News','YouTube-AlAouni':'عبد الحميد العوني'};
 const FOCUS='موقع يركّز على أخبار المقاومة والمنطقة';
 const TABS={resistance:{title:'أخبار المقاومة والمنطقة'},telegram:{title:'من تيليجرام'},news:{title:'كل الأخبار'}};
-const SITE='https://ahmed4050.github.io/resistance-news/', MAX_PICKS=10;
+const SITE=location.origin+location.pathname, MAX_PICKS=10;
 const PAGE=24, LOC='ar-u-nu-latn-ca-gregory', EVERY=300000;
 const $=id=>document.getElementById(id);
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
