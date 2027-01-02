@@ -53,14 +53,24 @@ def parse_message(el):
     return txt
 
 
+def parse_count(s):
+    """'950' -> 950, '1.2K' -> 1200, '3M' -> 3000000"""
+    m = re.fullmatch(r"([\d.,]+)\s*([KMkm]?)", s.strip())
+    if not m:
+        return None
+    try:
+        n = float(m.group(1).replace(",", ""))
+    except ValueError:
+        return None
+    return int(round(n * {"": 1, "K": 1000, "M": 1000000}[m.group(2).upper()]))
+
+
 def parse_views(el):
     vm = el.select_one(".tgme_widget_message_views")
     if vm:
-        v = vm.get_text(strip=True).replace(",", "").replace(".", "")
-        try:
-            return int(v)
-        except Exception:
-            pass
+        v = parse_count(vm.get_text(strip=True))
+        if v is not None:
+            return v
     reactions = el.select(".tgme_widget_message_reaction span")
     if reactions:
         total = 0
@@ -78,6 +88,8 @@ def parse_telegram_page(html, channel):
     messages = soup.select(".tgme_widget_message_wrap")
     items = []
     for msg in messages:
+        if msg.select_one(".service_message"):  # "pinned a photo" وما شابه
+            continue
         text_el = msg.select_one(".tgme_widget_message_text, .js-message_text")
         if not text_el:
             continue
@@ -85,17 +97,17 @@ def parse_telegram_page(html, channel):
         if not text:
             continue
         views = parse_views(msg)
-        time_el = msg.select_one("time[datetime]")
-        time_str = ""
-        if time_el:
-            dt = time_el.get("datetime", "")
-            if len(dt) >= 16:
-                time_str = dt[11:16]
+        # الوقت الكامل موجود في الصفحة، فلا حاجة لتخمين التاريخ
+        time_el = msg.select_one(".tgme_widget_message_date time[datetime]") or msg.select_one("time[datetime]")
+        published = time_el.get("datetime", "") if time_el else ""
+        post_el = msg.select_one("[data-post]")
+        link = f"https://t.me/{post_el['data-post']}" if post_el else ""
         items.append(OrderedDict([
             ("channel", channel),
             ("text", text[:1200]),
-            ("time", time_str),
+            ("link", link),
             ("views", views),
+            ("pubDate", published),
             ("source", "telegram"),
         ]))
     return items
@@ -121,11 +133,15 @@ def parse_rss(url, name):
             continue
         pub = (it.findtext("pubDate") or
                it.findtext("published") or
-               it.findtext("dc:date") or "")
+               it.findtext("{http://purl.org/dc/elements/1.1/}date") or "")
+        link = (it.findtext("link") or "").strip()
+        if not link:
+            atom = it.find("{http://www.w3.org/2005/Atom}link")
+            link = atom.get("href", "") if atom is not None else ""
         items.append(OrderedDict([
             ("channel", name),
             ("text", title[:1200]),
-            ("time", ""),
+            ("link", link),
             ("views", 0),
             ("pubDate", pub),
             ("source", "rss"),
@@ -136,67 +152,29 @@ def parse_rss(url, name):
 
 # ---------- Date assignment ----------
 
+DAY_NAMES = ["الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
+MONTH_NAMES = [
+    "", "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
+    "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"
+]
+
+
 def assign_dates(items):
-    now = datetime.now(ARABIC_TZ)
-    current_date = now.date()
-    last_hour = {}
-    per_channel_dates = {}
-
-    day_names = ["الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد"]
-    month_names = [
-        "", "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
-        "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"
-    ]
-
+    """يحوّل وقت النشر الأصلي إلى ts و date و time. الخبر بلا وقت صالح يُستبعد."""
+    out = []
     for item in items:
-        if item.get("source") == "rss":
-            dt = parse_rss_date(item.get("pubDate", ""))
-            if dt:
-                d = dt.astimezone(ARABIC_TZ).date()
-                t = dt.astimezone(ARABIC_TZ).strftime("%H:%M")
-                item["date"] = f"{day_names[d.weekday()]} {d.day} {month_names[d.month]} {d.year}"
-                item["sort_key"] = dt.astimezone(ARABIC_TZ).isoformat()
-                item["time"] = t
-            else:
-                item["date"] = f"{day_names[now.weekday()]} {now.day} {month_names[now.month]} {now.year}"
-                item["sort_key"] = now.isoformat()
-            item.pop("pubDate", None)
+        raw = item.pop("pubDate", "") or item.get("ts", "") or item.pop("sort_key", "")
+        dt = parse_rss_date(raw)
+        if dt is None:
             continue
-
-        if item.get("source") == "youtube":
-            continue
-
-        ch = item["channel"]
-        if ch not in last_hour:
-            last_hour[ch] = 99
-            per_channel_dates[ch] = now.date()
-
-        t = item.get("time", "")
-        h = 12
-        if t:
-            try:
-                h = int(t[:2])
-            except Exception:
-                h = 12
-
-        cd = per_channel_dates[ch]
-        lh = last_hour[ch]
-        if lh < 99 and h > 12 and lh < 6:
-            cd -= timedelta(days=1)
-        elif lh < 99 and h > lh + 4:
-            cd -= timedelta(days=1)
-
-        last_hour[ch] = h
-        per_channel_dates[ch] = cd
-
-        d = cd
-        item["date"] = f"{day_names[d.weekday()]} {d.day} {month_names[d.month]} {d.year}"
-        item["sort_key"] = datetime(d.year, d.month, d.day,
-                                    int(t[:2]) if t else 12,
-                                    int(t[3:5]) if t else 0,
-                                    tzinfo=ARABIC_TZ).isoformat()
-
-    return items
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        dt = dt.astimezone(ARABIC_TZ)
+        item["ts"] = item["sort_key"] = dt.isoformat()
+        item["date"] = f"{DAY_NAMES[dt.weekday()]} {dt.day} {MONTH_NAMES[dt.month]} {dt.year}"
+        item["time"] = "" if item.get("day_only") else dt.strftime("%H:%M")
+        out.append(item)
+    return out
 
 
 def parse_rss_date(s):
@@ -234,32 +212,55 @@ def is_arabic(text):
     return bool(_ARABIC_RE.search(text))
 
 
+def _google_gtx(text):
+    r = requests.get("https://translate.googleapis.com/translate_a/single",
+                     params={"client": "gtx", "sl": "auto", "tl": "ar", "dt": "t", "q": text},
+                     headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    return "".join(part[0] for part in r.json()[0] if part and part[0])
+
+
+# تُجرَّب بالترتيب، والخدمة التي تفشل 3 مرات متتالية تُترك حتى التشغيل القادم
+_ENGINES = [("deep-translator", lambda t: _translator.translate(t)), ("gtx", _google_gtx)]
+_engine_failures = {}
+
+
 def translate_to_arabic(text):
+    """يعيد الترجمة العربية، أو None إن فشلت كل الخدمات."""
     if text in _translation_cache:
         return _translation_cache[text]
-    try:
-        result = _translator.translate(text)
-        _translation_cache[text] = result
-        time.sleep(0.3)
-        return result
-    except Exception as e:
-        print(f"  Translation error: {e}")
-        _translation_cache[text] = text
-        return text
+    for name, engine in _ENGINES:
+        if _engine_failures.get(name, 0) >= 3:
+            continue
+        try:
+            result = (engine(text) or "").strip()
+            if not is_arabic(result):
+                raise ValueError("result is not Arabic")
+            _engine_failures[name] = 0
+            _translation_cache[text] = result
+            time.sleep(0.3)
+            return result
+        except Exception as e:
+            _engine_failures[name] = _engine_failures.get(name, 0) + 1
+            print(f"  Translation error ({name}): {e}")
+    return None
 
 
 def translate_english_items(items):
-    count = 0
+    done = failed = 0
     for item in items:
         txt = item["text"]
-        if not is_arabic(txt):
-            ar = translate_to_arabic(txt)
-            if ar and ar != txt:
-                item["text"] = ar
-                item["translated"] = True
-                count += 1
-    if count:
-        print(f"  Translated {count} English items to Arabic")
+        if is_arabic(txt) or not re.search(r"[A-Za-z]{3}", txt):
+            continue
+        ar = translate_to_arabic(txt)
+        if ar:
+            item["original"] = txt
+            item["text"] = ar
+            item["translated"] = True
+            done += 1
+        else:
+            failed += 1
+    print(f"  Translation: {done} Arabic, {failed} left in the original language")
     return items
 
 
@@ -274,6 +275,12 @@ def load_existing():
 
 
 def main():
+    existing = load_existing()
+    # ترجمات التشغيل السابق، حتى لا يُترجم الخبر نفسه كل 10 دقائق
+    for item in existing:
+        if item.get("translated") and item.get("original"):
+            _translation_cache[item["original"]] = item["text"]
+
     all_news = []
     seen = set()
     fetched_sources = set()
@@ -323,7 +330,6 @@ def main():
         print("All sources failed to fetch. Keeping existing news.json.")
         return
 
-    existing = load_existing()
     for item in existing:
         ch = item.get("channel", "")
         if ch in (TELEGRAM_CHANNELS + [f["name"] for f in RSS_FEEDS]) and ch not in fetched_sources:
@@ -363,6 +369,7 @@ def main():
     for item in all_news:
         item.pop("sort_key", None)
         item.pop("source", None)
+        item.pop("day_only", None)
 
     all_news = translate_english_items(all_news)
 

@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -28,10 +32,15 @@ jobs:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: python fetch_news.py
 
+      - name: Fetch general news
+        if: always()
+        run: python fetch_general.py
+
       - name: Commit & push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -m "auto-update news $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase --autostash
           git push

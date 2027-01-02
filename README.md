@@ -68,6 +68,12 @@
 └─────────────────┘
 ```
 
+## 🧩 أقسام الموقع
+
+- **الأخبار**: 9 مصادر عربية عبر `fetch_general.py` وتُحفظ في `general.json`
+- **المقاومة**: `fetch_news.py` و`fetch_youtube.py` وتُحفظ في `news.json`
+- **الطقس**: ولايات سلطنة عُمان من Open-Meteo مباشرة في المتصفح
+
 ## 🚀 التشغيل
 
 ```bash
@@ -78,7 +84,8 @@ git clone https://github.com/ahmed4050/resistance-news.git
 pip install -r requirements.txt
 
 # تشغيل يدوياً
-python scraper.py
+python fetch_news.py
+python fetch_general.py
 ```
 
 ## ⚙️ الإعدادات

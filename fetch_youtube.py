@@ -37,13 +37,6 @@ _NS = {
     "yt": "http://www.youtube.com/xml/schemas/2015",
 }
 
-DAY_NAMES = ["الأحد", "الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"]
-MONTH_NAMES = [
-    "", "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
-    "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر",
-]
-
-
 def get_latest_videos(n=MAX_VIDEOS):
     try:
         r = requests.get(RSS_URL, headers=HEADERS, timeout=30)
@@ -74,6 +67,7 @@ def get_latest_videos(n=MAX_VIDEOS):
             "title": title,
             "view_count": 0,
             "upload_date": upload_date,
+            "published": published,
             "link": href,
         })
         if len(out) >= n:
@@ -164,6 +158,8 @@ def build_youtube_items():
     for v in videos:
         vid = v["id"]
         if vid in cache:
+            if v.get("published"):
+                cache[vid]["published"] = v["published"]
             continue
         url = v.get("link") or f"https://www.youtube.com/watch?v={vid}"
         transcript = get_transcript(vid)
@@ -173,6 +169,7 @@ def build_youtube_items():
             "url": url,
             "views": v.get("view_count", 0),
             "upload_date": v.get("upload_date", ""),
+            "published": v.get("published", ""),
             "has_transcript": bool(transcript),
             "summary": summary,
         }
@@ -193,15 +190,15 @@ def build_youtube_items():
                 data["summary"] = summarize_video(data.get("title", ""), transcript)
                 save_cache(cache)
         d = _date_from_upload(data.get("upload_date", "")) or now
-        date_str = f"{DAY_NAMES[d.weekday()]} {d.day} {MONTH_NAMES[d.month]} {d.year}"
+        published = data.get("published", "")
         items.append({
             "channel": OUTPUT_CHANNEL,
             "text": data.get("summary") or data.get("title", ""),
             "link": data.get("url", ""),
             "views": data.get("views", 0),
-            "time": "",
-            "date": date_str,
-            "sort_key": d.isoformat(),
+            "pubDate": published or d.isoformat(),
+            "sort_key": published or d.isoformat(),
+            "day_only": not published,
             "source": "youtube",
         })
 
